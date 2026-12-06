@@ -7,8 +7,8 @@ In conversations I held in August–September 2026 for an earlier project on the
 
 ## Method
 1. Keyword search of each trial's eligibility text: inclusion rules mentioning a documented, physician or clinic diagnosis, a diagnosis code, a referral or self-report; exclusion rules naming a related condition (ME/CFS, fibromyalgia, POTS or dysautonomia, mast cell activation, Ehlers-Danlos, Lyme or post-treatment Lyme).
-2. Each matching rule was read and coded by an AI model (Claude, model claude-opus-5-5). A blind check of 20 randomly chosen rules, answered without seeing the AI's codes (with help from GPT 6.2 Astra Medium (OpenAI)) and with differences resolved by me, confirmed the AI's code for 19 of 20; the errors were corrected (details: `CHECK_V2_RESULTS.md`). Rules about proof of the COVID infection itself (a positive test) were left out; the pilot report already covers them.
-3. Lyme trials are not counted below: their documentation rules (rash or positive blood test) are already modeled in the pilot report.
+2. Each matching rule was read and coded by an AI model (Claude, model claude-opus-5-5). A blind check of 20 randomly chosen rules, answered without seeing the AI's codes (with help from GPT 6.2 Astra Medium (OpenAI)) and with differences resolved by me, confirmed the AI's code for 19 of 20; the errors were corrected (details: `CHECK_V2_RESULTS.md`). Rules about proof of the COVID infection itself (a positive test) were left out; the registry report already covers them.
+3. Lyme trials are not counted below: their documentation rules (rash or positive blood test) are already modeled in the registry report.
 
 ## Results
 

@@ -1,8 +1,8 @@
-# Hand check of the keyword screen (Long COVID and ME/CFS), 2026-12-03
+# Check of the keyword screen against full-record AI coding (Long COVID and ME/CFS), 2026-12-03
 
 **Sample.** A random sample (seed 20261203) of 40 Long COVID trials and 30 ME/CFS trials, taken from `out/trials_flags.csv` and listed in `out/hand_sample_lc_me.csv`.
 
-**Coding.** A separate Claude agent (claude-opus-5-5) coded every record blind: it read the full eligibility text and did not see the keyword flags. Every code of 1 or "unclear" carries a word-for-word quote, and a script checked each quote against its source. The codes are in `HAND_CODED_LC_ME.csv`.
+**Coding.** A separate Claude agent (claude-opus-5-5) coded every record blind: it read the full eligibility text and did not see the keyword flags. Every code of 1 or "unclear" carries a word-for-word quote, and a script checked each quote against its source. The codes are in `CODED_FULL_LC_ME.csv`.
 
 **Off-topic records.** 11 of the 70 records are not about the target condition. One is in the Long COVID set. Ten are in the ME/CFS set: bodily distress, lymphoma survivors, post-ICU, fibromyalgia-led and mixed imaging studies. Because the registry search pulls these in, the keyword denominators overstate the number of on-topic trials, by about a third for ME/CFS. The rates below count on-topic trials only: 39 Long COVID and 20 ME/CFS.
 

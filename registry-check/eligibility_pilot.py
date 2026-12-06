@@ -6,7 +6,7 @@ Run: python -I eligibility_pilot.py
 Standard library only. Writes to out/ next to this script.
 
 Flags are a keyword screen of the registry text; a hand check of a sample follows
-(HAND_CHECK.md). Numbers attached to flags come from Johnson et al., Healthcare 2025;13(1):20
+(KEYWORD_SCREEN_CHECK.md). Numbers attached to flags come from Johnson et al., Healthcare 2025;13(1):20
 (persistent Lyme registry, self-reported); they are MODELED shares for that registry, not
 predictions for any trial.
 """
@@ -137,7 +137,7 @@ def main():
         w.writeheader()
         w.writerows(out)
 
-    # Summary: share of trials per group with each flag (keyword screen; see HAND_CHECK.md).
+    # Summary: share of trials per group with each flag (keyword screen; see KEYWORD_SCREEN_CHECK.md).
     with open(OUT / "summary.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["group", "rule", "trials_flagged", "trials_in_group", "percent"])

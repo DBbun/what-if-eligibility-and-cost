@@ -1,6 +1,6 @@
 """Modeled eligible share for registered persistent-Lyme treatment trials (pilot).
 
-For each trial's hand-coded rules (HAND_CODED_LYME.csv), the share of people with persistent
+For each trial's coded rules (coded in full by an AI model) (CODED_FULL_LYME.csv), the share of people with persistent
 Lyme in the MyLymeData registry who would pass the rules that Johnson et al. measured
 (Healthcare 2025;13(1):20, Table 2, persistent Lyme column). MODELED, not observed: one
 self-selected, self-reported registry; rules multiplied as if independent, except where the
@@ -57,7 +57,7 @@ XENO = {"NCT02446626", "NCT01143558"}  # diagnostic xenodiagnosis studies, not t
 
 
 def main():
-    rows = [r for r in csv.DictReader(open(HERE / "HAND_CODED_LYME.csv", encoding="utf-8"))
+    rows = [r for r in csv.DictReader(open(HERE / "CODED_FULL_LYME.csv", encoding="utf-8"))
             if r["relevance"] == "IN" and r["nct"] not in XENO]
     out = []
     for r in rows:
