@@ -4,6 +4,8 @@ Free materials for study teams, review boards and funders, to see who a study's 
 
 It is an independent project by Uri Kartoun, PhD (DBbun LLC, Cambridge, MA), entered in the NIH **Advancing the Inclusion of People with Disabilities in Clinical Research Challenge**. It is not funded or endorsed by NIH or any other federal source. Drafts for comment; each document is a tagged PDF with a Word version.
 
+Archived on Zenodo: https://doi.org/10.5281/zenodo.24890643 (this DOI always points to the latest version).
+
 ## What's here
 
 | File or folder | What it is |
