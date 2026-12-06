@@ -1,0 +1,14 @@
+NCT07559994 | Long COVID | Diagnostic and Clinical Management of Non-Obstructive Myocardial Ischemia in Patients With Long Covid-19 Syndrome and New Onset Chest Pain
+
+Inclusion Criteria:
+
+\- All patients with the history of SARS-CoV-2 infection, either with acute infection confirmed by PCR or antigen testing, or with past infection demonstrated by serological testing, with symptoms suggestive of LCS such as post exertional malaise, persistent fatigue, difficulty concentrating or shortness of breath who present with typical angina or angina equivalent chest pain starting after SARS-CoV2 infection
+
+Exclusion Criteria:
+
+* Previously been diagnosed with coronary artery disease
+* Severe left ventricular systolic dysfunction (LVEF) \< 30%
+* Any moderate to severe concomitant structural heart disease (e.g. moderate to severe valvular heart abnormalities, severe left ventricular hypertrophy)
+* Severely reduced renal function (glomerular filtration rate \< 30 ml/min/1.73m2)
+* Contraindications to the administration of Adenosine or Acetylcholine
+* A life expectancy of less than 2 years

@@ -1,0 +1,21 @@
+NCT05855369 | Long COVID | Study of Chemosensory Enhancement Through Neuromodulation Training (SCENT for Long COVID)
+
+Inclusion Criteria:
+
+* treatment-seeking for COVID-related persistent SL (anosmia, hyposmia, phantosmia or parosmia)
+* at least 1-month from SARS-coV-2 PCR-positive and/or rapid home-positive tests
+* normal sense of smell prior to COVID
+* naïve to both smell training (ST) and trigeminal nerve stimulation (TNS)
+* able to comprehend English and provide informed consent
+
+Exclusion Criteria:
+
+* history of head injury (e.g. sport, accident, combat blast)
+* sinonasal condition (e.g. upper respiratory infection, rhinosinusitis, polyps)
+* neurological disorder (e.g. epilepsy, neurodegenerative disorder, narcolepsy)
+* serious mental illness (e.g. schizophrenia, bipolar, or other psychotic disorder)
+* suicidal ideation within the last month
+* current (≤6 months) heavy cigarette smoker (heavy defined as ≥ 10 pack-years)
+* oral/nasal steroids or other intranasal medications within the last month
+* immunomodulatory medications
+* pregnant or trying to become pregnant

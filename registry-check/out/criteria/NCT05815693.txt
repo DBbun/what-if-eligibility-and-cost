@@ -1,0 +1,12 @@
+NCT05815693 | Long COVID | Cognitive-behavioral Therapy for Mental Disorder in COVID-19 Survivors
+
+Inclusion Criteria:
+
+* Intensive care survivors
+* Surviving COVID-19 patients
+* Patients with Chronic Pain Anxiety Depression and/or Insomnia in drug therapy
+
+Exclusion Criteria:
+
+* Patients with Chronic Pain Anxiety Depression and/or Insomnia NOT in drug therapy
+* Patients not hospitalized in intensive care for COVID-19

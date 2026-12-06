@@ -1,0 +1,14 @@
+NCT05633472 | Long COVID | The Roles of Vitamin D and Microbiome in Children With Post-acute COVID-19 Syndromes (PACS) and Long COVID
+
+Inclusion Criteria:
+
+1. Children aged 0-18 years
+2. The child sought/needed primary or secondary medical care for COVID-19
+3. Laboratory (RT-PCR, COVID-19 antigen tests or SARS-CoV-2 antibody testing) or physician confirmed SARS-CoV-2 infection based on classic clinical symptoms and/or ground-glass opacification on CT imaging.
+4. 28 days - 3 months from the onset of COVID-19 symptoms
+5. Parent's/carer's/guardians consent to participate
+
+Exclusion Criteria:
+
+1. Recruit patients who have used antibiotics, systemic steroids, and immunosuppressants in the previous month.
+2. Patients with C1 esterase inhibitor deficiency, lymphocytopenia, thrombocytopenia, severe diseases involving heart, liver, or kidney, metabolic disease, or autoimmune disease.

@@ -1,0 +1,12 @@
+NCT02374112 | ME/CFS | Creatine Supplementation in Chronic Fatigue Syndrome
+
+Inclusion Criteria:
+
+* older than 18 years
+* fulfilled CDC criteria for CFS
+
+Exclusion Criteria:
+
+* psychiatric co-morbidity
+* use of dietary supplement within 4-weeks prior to the study commencing
+* pregnancy

@@ -1,0 +1,22 @@
+NCT06560554 | Long COVID | Evaluating the Effects of a Fermented Diet on Microbiome Diversity in Individuals With Long COVID
+
+Inclusion Criteria:
+
+1. Adult (\> 18 years old)
+2. Patients who have long COVID symptoms
+
+   a. Long COVID will be defined as: i. A previously documented COVID + infection within the last year ii. A presence of neurological symptoms that started within 4 weeks of the COVID infection (fatigue, difficulty concentrating, depression, anxiety) as per CDC definition of Long Covid.
+3. Own a smart device capable of downloading a food logging application. Able to understand and document informed consent
+4. Seen in the Mayo Clinic long-COVID Clinic within the Department of General Internal Medicine
+
+Exclusion Criteria:
+
+1. History of dementia, moderate or severe cognitive dysfunction, developmental delay, psychotic disorders such as schizophrenia
+2. Unable to tolerate oral foods
+3. Potential contraindications to a fermented food diet (chronically immunosuppressed including organ transplant recipients)
+4. Neutropenic as listed in the "active problems" list in the EMR
+5. Undergoing chemotherapy at the time of consent
+6. Taking MAOIs at the time of consent.
+7. Active uncontrolled inflammatory bowel disease including ulcerative colitis, Crohn's disease, indeterminate colitis, irritable bowel syndrome (moderate or severe), infectious gastroenteritis, colitis or gastritis, Clostridium difficile infection (recurrent), malabsorptive diseases (such as Celiac disease), major surgery of the GI tract with the exception of cholecystectomy and/or appendectomy in the past 5 years, or any major bowel resection at any time.
+8. A reported consumption of 2 servings of probiotic fermented food per day in their normal baseline diet.
+9. Pregnancy

@@ -1,0 +1,23 @@
+NCT03496961 | ME/CFS | Yan Nian Jiu Zhuan Fa Improve Chronic Fatigue Syndromes
+
+Inclusion criteria:
+
+The occurrence of four or more of the following symptoms:
+
+* Subjective memory impairment
+* Tender lymph nodes
+* Muscle pain
+* Joint pain
+* Headache
+* Unrefreshing sleep
+* Post-exertion malaise lasting for more than 24 hours
+
+Exclusion criteria:
+
+* Active, unresolved, or suspected medical disease
+* Psychotic, melancholic or bipolar depression (but not uncomplicated major depression)
+* Psychotic disorders
+* Dementia
+* Anorexia or bulimia nervosa
+* Alcohol or other substance misuse
+* Severe obesity.

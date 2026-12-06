@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use the guide, the checked facts, the method note, the registry check or the cost what-if, please cite them as below."
+title: "Who the Rules Leave Out: what-if tools on eligibility and cost, a guide for study teams, and a check of registered trials' eligibility rules"
+type: software
+authors:
+  - family-names: Kartoun
+    given-names: Uri
+    orcid: "https://orcid.org/0000-0003-0988-8037"
+    affiliation: "DBbun LLC"
+    email: uri.kartoun@dbbun.com
+  - name: "DBbun LLC"
+    city: Cambridge
+    region: MA
+    country: US
+    website: "https://dbbun.com"
+repository-code: "https://github.com/DBbun/what-if-eligibility-and-cost"
+url: "https://github.com/DBbun/what-if-eligibility-and-cost"
+license: CC-BY-4.0
+version: "0.1.0"
+date-released: "2026-12-06"
+keywords:
+  - disability
+  - eligibility criteria
+  - clinical trials
+  - Long COVID
+  - ME/CFS
+  - Lyme disease
+  - research participation
+  - participant costs
+abstract: >-
+  Drafts for study teams and review boards: a 2-page guide with ten checks before
+  finalizing eligibility rules, checked facts for five what-if tools built from
+  published papers, a method note, a check of the eligibility rules of 610 registered
+  Long COVID, ME/CFS and Lyme trials with a blind check of 40 coded rules, and a
+  what-if for the cost of one research visit to the participant.

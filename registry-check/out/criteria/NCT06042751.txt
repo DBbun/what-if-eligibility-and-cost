@@ -1,0 +1,13 @@
+NCT06042751 | Long COVID | Psychosomatic, Physical Activity or Both for Post-covid19 Syndrom
+
+Inclusion Criteria:
+
+* Patients aged over 18 and
+* diagnosed post-Covid-19 syndrome: (positive PCR or antibody test) and Fatigue Assessment Scale (FAS) ≥ 22 points
+
+Exclusion Criteria:
+
+* Current participation in another intervention study
+* Illnesses or functional disorders that potentially explain the fatigue symptoms otherwise
+* Any illness or impairment that the examining physician judges to preclude participation in a physical training intervention
+* Suicidality or severe mental illness (e.g. mania, acute phase of schizophrenia) that requires acute treatment.

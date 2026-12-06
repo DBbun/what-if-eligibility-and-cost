@@ -1,0 +1,5 @@
+NCT05094622 | Long COVID | Physical Training in Patients With POTS After Covid-19
+
+Inclusion Criteria: Adult patients (\>18 years) diagnosed with postural orthostatic tachycardia syndrome after Covid-19.
+
+Exclusion Criteria: Patient not able to perform the intervention due to cognitive or physical dysfunction, Already on-going physical intervention.

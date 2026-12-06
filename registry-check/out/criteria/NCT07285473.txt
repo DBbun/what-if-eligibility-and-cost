@@ -1,0 +1,19 @@
+NCT07285473 | ME/CFS | Low-Dose Naltrexone For ME/CFS: Dose-Finding
+
+Inclusion Criteria:
+
+* Between ages of 18 and 65
+* Living in Alabama
+* Meets ME-ICC criteria
+
+Exclusion Criteria:
+
+* Abnormal hepatic function
+* Abnormal renal function
+* Abnormal complete blood count
+* Evidence of active or chronic systemic infection
+* A1C \> 9.0%
+* Current opioid analgesic use
+* Pregnant or plans to become pregnant during the study participation period
+* Auto-immune disorder
+* Enrolled in other experimental treatment study

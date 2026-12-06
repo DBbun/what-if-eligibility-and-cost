@@ -1,0 +1,11 @@
+NCT02499302 | ME/CFS | Mental Training for CFS Following EBV Infection in Adolescents
+
+Inclusion Criteria:
+
+* Participant in the research project CEBA (Chronic fatigue following acute Epstein-Barr virus infection in adolescents, NCT02335437)
+* Chronic fatigue at 6 months (a sum score of dichotomized responses ≥ 4 on the Chalder Fatigue questionnaire)
+
+Exclusion Criteria:
+
+* Other illnesses that might explain the fatigue
+* Bedridden

@@ -1,0 +1,20 @@
+NCT06211686 | Long COVID | The Effectiveness of a Health Promotion Program for Older People With Post-Covid-19 Sarcopenia
+
+Inclusion Criteria:
+
+* Older people with post-COVID-19 sarcopenia aged more than and equal 60 years
+* No disabilities
+* Able to read, write and communicate Thai langue
+* Live in Bangkok
+* Moderate post-covid-19 state defined by Thai version of the COVID-19 Yorkshire Rehabilitation Scale
+* No soy protein allergy
+* Sign inform consent
+
+Exclusion Criteria:
+
+* Severe post-covid-19 state defined by Thai version of the COVID-19 Yorkshire Rehabilitation Scale and complicated health problems
+* Disabilities
+* Unable to read, write and communicate Thai langue
+* Soy protein allergy
+* CKD 4 and CKD 5
+* Deny or withdraw from project

@@ -1,0 +1,19 @@
+NCT06441955 | Long COVID | Covid-19 Long Haul Preventative and Health Promotion Care Clinical Trial Acceleration Program.
+
+Inclusion Criteria:
+
+* Inclusion of Men, Women, and Minorities
+* Participants must be at least 18 years old.
+* Participants must have a positive COVID-19 diagnosis or clinical diagnosis of COVID-19
+* Participants must have experienced persistent symptoms after recovering from the acute phase of the illness.
+* Participants must be willing to provide informed consent to participate in the study.
+* Participants must be able to communicate effectively in English or have a translator available.
+* Participants must be able to attend follow-up appointments as required by the study protocol.
+* Participants must not have any medical conditions or take any medications that could interfere with the study results.
+
+Exclusion Criteria:
+
+* \>18 years of age
+* Medical History of Myocarditis
+* Medical History of Pericarditis
+* Medical History of Severe renal impairment (eGFR \<30 mL/min).

@@ -1,0 +1,18 @@
+NCT05092516 | Long COVID | Home-based Brain Stimulation Treatment for Post-acute Sequelae of COVID-19 (PASC)
+
+Inclusion Criteria:
+
+* Ability to provide informed consent
+* A diagnosis of PASC as indicated by past COVID-19 infection, and persistent symptoms, including 'brain fog', confusion, short-term memory deficits, trouble concentrating, delirium, difficulties in multitasking.
+
+Exclusion Criteria:
+
+* History of epilepsy
+* Metallic implants in the head and neck,
+* Brain stimulators
+* Pacemakers
+* Pregnancy
+* Active substance dependence (except for tobacco)
+* Premorbid major neurological illness
+* Severe mental illness (e.g., bipolar disorder, schizophrenia)
+* Attention Deficit Hyperactivity Disorder

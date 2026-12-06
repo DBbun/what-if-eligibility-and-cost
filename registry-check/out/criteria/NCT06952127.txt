@@ -1,0 +1,20 @@
+NCT06952127 | Long COVID | Feasibility and Preliminary Efficacy of a Group-based Telerehabilitation Program in People With Post-COVID-19 Sequelae (TEPCO).
+
+Inclusion Criteria:
+
+* adult patients (≥18 years)
+* confirmed SARS-CoV-2 infection defined by positive polymerase chain reaction (PCR) testing and/or antigen test results
+* referred to the pneumology clinic for a modified British Medical Research Council (mMRC) dyspnea score of 2-3 after a minimum of eight weeks of infection
+* VO₂max of less than 80% of the predicted value
+* receiving a medical prescription for rehabilitation following initial assessment by a pulmonologist
+* being able to walk independently
+* providing informed consent
+* having a good internet connection (i.e., a minimum download speed of 4 Mbps and an upload speed of 4 Mbps)
+* being in possession of a computer or tablet equipped with a camera enabling videoconferencing.
+
+Exclusion Criteria:
+
+* requiring in-hospital rehabilitation at discharge
+* evidence of medical instability (i.e., moderate or severe cardiac disease, ischemic or severe hemorrhagic stroke, or neurodegenerative disease, unstable fracture)
+* history of severe cognitive or mental impairment
+* already enrolled in another rehabilitation program

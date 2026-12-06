@@ -1,0 +1,27 @@
+NCT05918965 | Long COVID | Vagus Stimulation in Female Long COVID Patients.
+
+Inclusion Criteria:
+
+* Female patients with Long COVID (history, physical examination, findings)
+* age 18-70 years
+* signed informed consent
+
+Exclusion Criteria:
+
+* Hearing aid implants (cochlear implants)
+* surgical transection of the vagus nerve
+* Malignancies
+* autoimmune diseases
+* orthopedic diseases
+* rheumatological diseases
+* neurological diseases
+* postoperative, fresh injuries to the ear
+* febrile diseases
+* inflammations
+* psychiatric diseases
+* pacemakers
+* implanted cardioverter and defibrillators (ICDs)
+* seizure disorders
+* Meniere's disease
+* negative experience with electrotherapy
+* insufficient knowledge of the German language

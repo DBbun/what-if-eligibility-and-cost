@@ -1,0 +1,17 @@
+NCT06643299 | Long COVID | Probiotic Use for Recovery Enhancement From Long COVID-19
+
+Inclusion Criteria:
+
+* Age ≥18 years who report Long COVID with persistent symptoms at the time of study initiation
+
+Exclusion Criteria:
+
+* No longer have symptoms consistent with LC
+* Are unable to take the study medication daily
+* Are currently pregnant or planning to become pregnant over the course of the study
+* Are currently breastfeeding
+* Have been diagnosed with an immune-compromising condition
+* Are currently taking immunosuppressants
+* Do not speak English as a primary language
+* Are regularly taking probiotics
+* Are enrolled in another Long COVID study with an intervention

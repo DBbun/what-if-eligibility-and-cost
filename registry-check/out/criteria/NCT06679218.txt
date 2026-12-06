@@ -1,0 +1,16 @@
+NCT06679218 | Long COVID | Improving Health Status in COVID-19 Long-Hauler
+
+Inclusion Criteria:
+
+* Patients of both sexes.
+* Agreed to participate.
+* Post COVID-19 condition patients meeting the WHO definition for this disease.
+* Sedentary patients according to the cut-off point of the International Physical Activity Questionnaire (IPAQ).
+
+Exclusion Criteria:
+
+* Pulmonary, cardiac, neurological, vascular, or orthopaedic pathologies that could limit the execution of the evaluation and intervention.
+* Cognitive impairment that prevented them from understanding and answering the questionnaires.
+* Patients suffering from a reinfection with SARS-CoV-2.
+* Patients with a history of severe or critical COVID-19 disease severity.
+* Patients participating in other studies.

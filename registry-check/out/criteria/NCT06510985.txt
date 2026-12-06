@@ -1,0 +1,29 @@
+NCT06510985 | Long COVID | Transcutaneous Vagus Nerve Stimulation (tVNS) for Improved Recovery After Exertion.
+
+Inclusion Criteria:
+
+* individuals who have previously tested positive for SARS-CoV-2 infection (preferred PCR-Test) or have a medically confirmed history of COVID-19 (preferred SARS-CoV-2 Antibody-test) and have persistent symptoms (including Post-COVID) .
+* clinical diagnoses made by physician: individuals are included with at least one persistent symptom for at least 4 weeks (Long-COVID) or at least 8 weeks (Post-COVID) following the SARS-CoV-2 infections, such as fatigue, shortness of breath, brain fog, headaches, irritability, cognitive difficulties, muscle or joint pain, sleep disturbances, etc.
+* Participants should not have an alternative explanation for their persistent symptoms, ruling out other medical or psychiatric conditions.
+
+Exclusion Criteria:
+
+* lack of capacity for consent
+* insufficient German language skills: Participants must have sufficient (B2 German) language skills to understand the informed consent form, study procedures, and questionnaires.
+* Intensive Care Unit treatment during COVID-19 infection
+* BMI \> 18.5 \& BMI \< 30 kg/m2
+
+Lifetime (according to DSM 5):
+
+* brain injury, stroke, epilepsy, or history of seizures
+* schizophrenia
+* bipolar disorder
+* severe substance use disorders, except tobacco
+* cardiac arrhythmia, coronary heart disease
+* 12-month prevalence: pregnancy or nursing
+
+Additional exclusion criteria for a safe application of tVNS:
+
+* active implant (pacemaker, cochlear implant, implanted electrode device) and cerebral shunts
+* required permanent use of left-sided hearing aid
+* ear infections, open wounds, or impaired skin at electrode sites

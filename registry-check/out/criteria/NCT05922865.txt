@@ -1,0 +1,18 @@
+NCT05922865 | Long COVID | The Effect of Smart Sensor Combined With APP for Individualized Precise Exercise Training in Long Covid-19
+
+Inclusion Criteria:
+
+* symptoms last at least one month after recovery
+* without physical impairment
+* understood verbal or non-verbal communication
+* normal cognitive function
+* were willing to participate in the study and accept random allocation
+
+Exclusion Criteria:
+
+* diagnosed with transient ischemic attack or stroke
+* had neuromuscular injury or surgery in the lower limbs in the past six months
+* had heart rhythm regulator
+* hospitalized during training
+* had aggravated symptoms due to infection again
+* had participated in other clinical trials or received other alternative treatments

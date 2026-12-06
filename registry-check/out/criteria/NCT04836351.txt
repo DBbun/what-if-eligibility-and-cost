@@ -1,0 +1,12 @@
+NCT04836351 | Long COVID | Rehabilitation for Patients With Persistent Symptoms Post COVID-19
+
+Inclusion Criteria:
+
+* persistent symptoms minimum 2 months post COVID-19 infection
+* reduced exercise capacity level
+* symptoms of dyspnea and/or fatigue
+
+Exclusion Criteria:
+
+* diseases where exercise is contraindicated (e.g. unstable angina pectoris)
+* drug abuse, severe mental illness where treatment in groups are contraindicated.

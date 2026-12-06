@@ -1,0 +1,15 @@
+NCT03584919 | Lyme | Comparison of Doxycycline and Cefuroxime Axetil in Erythema Migrans
+
+Inclusion Criteria:
+
+* typical solitary erythema migrans as defined by the United States Centers for Disease Control and Prevention. In addition, patients with skin lesion \<5 cm in diameter were also included if they recalled a recent tick bite at the site of the skin lesion, had a symptom-free interval between the bite and the onset of the lesion, and reported an expanding skin lesion prior to diagnosis.
+
+Exclusion Criteria:
+
+* Lyme disease previously
+* pregnancy or lactation
+* immunocompromised
+* serious adverse reaction to a beta-lactam or tetracycline drug in the past
+* received an antibiotic with known anti-borrelial activity within 10 days
+* multiple erythema migrans lesions
+* presence of an extracutaneous manifestation of Lyme disease

@@ -1,0 +1,16 @@
+NCT07397130 | Long COVID | Inspiratory Muscle Pressure and Diaphragmatic Strength in Women With Long COVID-19: A Pressure Biofeedback-Guided Training Study
+
+Inclusion Criteria:
+
+* Female patients treated at Persahabatan Hospital.
+* History of COVID-19 infection.
+* Attending the Pulmonology Clinic and/or the Medical Rehabilitation Clinic at Persahabatan Hospital.
+* Willing to participate in indirect diaphragmatic training using pressure biofeedback for four consecutive weeks.
+* Willing to participate as research subjects.
+
+Exclusion Criteria:
+
+* Female patients not treated at Persahabatan Hospital
+* No history of COVID-19 infection
+* Not participating in indirect diaphragmatic training using pressure biofeedback for four consecutive weeks
+* Presence of other pulmonary disease such as tuberculosis, chronic obstructive pulmonary disease, or asthma

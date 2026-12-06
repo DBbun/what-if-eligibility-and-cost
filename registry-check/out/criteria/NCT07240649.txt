@@ -1,0 +1,10 @@
+NCT07240649 | Long COVID | Emerging Indications for Hyperbaric Oxygen Treatment
+
+Inclusion Criteria:
+
+* Patients referred for HBOT with an emerging indication
+
+Exclusion Criteria:
+
+* Contraindication to hyperbaric oxygen treatment (untreated seizures, pneumothorax, significant pulmonary airspace pathology that might lead to pulmonary barotrauma, unmanageable confinement anxiety, chronic obstructive pulmonary disease with CO2 retention)
+* Pregnant persons

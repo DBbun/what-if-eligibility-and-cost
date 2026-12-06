@@ -1,0 +1,9 @@
+NCT05739552 | Long COVID | Telerehabilitation in the Post-COVID-19 Patient (TRIALS)
+
+Inclusion Criteria:
+
+* Adult patients admitted to a rehabilitation facility for functional recovery in disabling motor and/or respiratory outcomes of severe acute respiratory syndrome COronaVirus 2 (SARS-CoV2) infection and residing in cross-border regions with a low density of rehabilitation offerings.
+
+Exclusion Criteria:
+
+* Psychiatric disorders/cognitive impairments that do not allow proper use of tablets and breathing training devices.

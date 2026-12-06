@@ -1,0 +1,25 @@
+NCT05289154 | Long COVID | Acupressure and Qigong in Chronic Fatigue Post COVID-19.
+
+Inclusion Criteria:
+
+1. diagnosis of chronic fatigue (after SARS-CoV2 infection)
+2. with at least 3 of 7 criteria at time of study inclusion: sleeping disorder, headaches, joint pain/muscle pain, anxiety/depression, memory impairment/ concentration problems, anosmia, exercise intolerance.
+3. acute SARS-CoV2 infection at least 12 weeks ago
+4. age 18-60 years
+5. visual analogue scale (0-100 mm) physical resilience of maximum 60 mm
+6. SF-36 physical function of maximum 65
+7. technically equipped to participate in the online intervention and willing to follow the study procedure, acupressure and Qigong to perform the exercise series at home
+8. written informed consent available.
+
+Exclusion Criteria:
+
+1. fatigue already present before the SARS-CoV2 infection
+2. other underlying diseases leading to symptoms of chronic fatigue, such as major depression, oncological diseases, multiple sclerosis, fibromyalgia and drug abuse
+3. other serious underlying diseases, such as severe pulmonary, cardiac, psychiatric or infectious diseases, which could interfere with study participation or affect the results
+4. ongoing opioid therapy or opioid therapy in the week prior to study entry
+5. chronic use of cannabinoids before or during the study.
+6. start of psychotherapy or interruption of ongoing therapy during study participation
+7. female participants: pregnancy or breastfeeding
+8. participation in another clinical intervention study during study participation
+9. ongoing pension procedure or planned claiming of a pension procedure due to disability
+10. planned inpatient rehabilitation measures during study participation due to PostCOVID-19 -

@@ -1,0 +1,13 @@
+NCT05846126 | Long COVID | Digital Multimodal Rehabilitation for People With Post-acute COVID-19 Syndrome.
+
+Inclusion Criteria:
+
+* Over 18 years old.
+* Participants with a diagnosis of COVID-19 presenting persistent neurological symptoms at least 12 weeks after acute infection.
+* They will have cognitive complaints
+* Consent from a physician to engage in an exercise intervention
+
+Exclusion Criteria:
+
+* Established diagnosis before COVID-19 disease of psychiatric, neurological, developmental disorder, or systemic pathologies are known to cause cognitive deficits.
+* Motor or sensory alterations that impede the rehabilitation program.

@@ -1,0 +1,14 @@
+NCT06142240 | Long COVID | Efficacy of Two Therapeutic Exercise Modalities for Patients With Persistent COVID
+
+Inclusion Criteria:
+
+* Adult patients diagnosed with LongCOVID19 or persistent COVID19.
+* Agree to participate and sign the informed consent form.
+
+Exclusion Criteria:
+
+* Patients with comorbidities associated with having fatigue (e.g. cancer survivors, severe cardiovascular or respiratory disease prior to persistent COVID).
+* Taking medication of drugs that may interfere with the perception of fatigue.
+* Patients with mental disorders or cognitive impairment prior to persistent COVID.
+* Patients who regularly practice intense sports (\>4h/week).
+* Any illness that may condition understanding and compliance with the study.

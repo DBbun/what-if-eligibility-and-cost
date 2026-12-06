@@ -1,0 +1,18 @@
+NCT06156202 | Long COVID | Evaluating a Comprehensive Multimodal Outpatient Rehabilitation Program for PASC Program to Improve Functioning of Persons Suffering From Post-COVID-19 Syndrome: A Randomized Controlled Trial
+
+Inclusion Criteria:
+
+* 18 years if age or older
+* English or Spanish speaking
+* Previously tested positive for COVID
+* Still having symptoms not explained by any other etiologies
+* Cognitive impairment
+* Fatigue
+
+Exclusion Criteria:
+
+* Participation in another clinical trial
+* Score greater than 12 on the fatigue scale
+* Score greater than 30 on the memory/thinking scale
+* Severe cognitive impairment (i.e. Alzheimer's, Dementia)
+* Mental or physical inability to participate in the program

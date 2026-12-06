@@ -1,0 +1,16 @@
+NCT04378634 | ME/CFS | Epigenetics of Post-exertional Malaise in Patients With ME/CFS
+
+Inclusion Criteria:
+
+* diagnosis of ME/CFS established by a MD experienced in the field of internal medicine and ME/CFS - according to the published international criteria developed by the Canadian Consensus Criteria (CCC);
+* age between 18 and 70 years old;
+* body mass index (BMI) below 30 (no obesity).
+
+Exclusion Criteria:
+
+* presence of other neurological disorders (Parkinson's disease, Multiple Sclerosis, etc);
+* presence of systemic disorders (lupus erythematosus, rheumatoid arthritis, etc.);
+* presence or history of cardiac disorders (coronary heart disease, history of heart failure, etc);
+* presence or history of cancer;
+* presence or history of neuropathic pain (e.g. pain related to herpes zoster virus);
+* pregnancy;

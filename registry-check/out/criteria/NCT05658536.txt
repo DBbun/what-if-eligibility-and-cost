@@ -1,0 +1,14 @@
+NCT05658536 | Long COVID | The COPE Study: Pilot Intervention to Improve Symptom Self-management and Coping in Adults With Post COVID-19
+
+Inclusion Criteria:
+
+1. Age ≥ 18 years
+2. Resident of Washington state
+3. Diagnosis of a Post-COVID condition
+4. Able to read, speak, and understand English
+5. Availability of a telephone and internet access
+
+Exclusion Criteria:
+
+1. Severe cognitive impairment
+2. Currently receiving other psychosocial treatments primarily for any Post-COVID symptom(s) or problem(s)

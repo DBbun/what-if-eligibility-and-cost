@@ -1,0 +1,9 @@
+NCT05178225 | Long COVID | Spa Rehabilitation, Antioxidant and Bioenergetic Supportive Treatment of Patients With Post-Covid-19 Syndrome
+
+Inclusion Criteria:
+
+* patients with post-COVID-19 syndrome, 3-6 months after hospitalization
+
+Exclusion Criteria:
+
+* no COVID-19 patients

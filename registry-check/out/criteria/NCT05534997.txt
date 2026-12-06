@@ -1,0 +1,26 @@
+NCT05534997 | Long COVID | Rehabilitation Therapy for Post COVID 19 Chronic Fatigue Syndrome
+
+Inclusion Criteria:
+
+* 60 post covid patients (6 months recovery after last negative PCR diagnosis)
+* Patients will be selected using the Oxford diagnostic criteria for CFS which required disabling fatigue to be the primary problem, in the absence of an exclusionary medical or psychiatric diagnosis. Patients will fulfil the following criteria for CFS :
+
+  * fatigue as a principal symptom.
+  * fatigue definite onset that is not life long.
+  * fatigue should have been present for a minimum of 6 months during which it was present for more than 50% of the time.
+  * Other symptoms may be present, particularly myalgia, mood and sleep disturbance.
+* Both sexs will be included
+* Body mass index range from (18.5 to 24.9 kg/m2)
+* Patients' age range will be 18 to 34 years old .
+* Presence of significant fatigue since COVID-19.
+* Able to understand and willing to sign a written informed consent document.
+* Willing and able to complete study procedures.
+
+Exclusion Criteria:
+
+* On medications that would influence exercise performance such as beta blockers or antiretroviral therapy
+* Enrolled in another interventional clinical research trial
+* Pregnancy
+* Significant hepatic or renal dysfunction
+* History or cardiac condition as determined by National Institutes of Health (NIH) cardiology to be unsafe for exercise participation (e.g. ischemic heart disease, right- or left-sided heart failure, cor pulmonale or pulmonary hypertension, dilated or hypertrophic cardiomyopathy or non-idiopathic cardiomyopathy)
+* Patients with a current diagnosis of schizophrenia, manic depressive illness, substance abuse, eating disorder or proven organic brain disease.

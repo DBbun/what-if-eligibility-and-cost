@@ -1,0 +1,16 @@
+NCT05703074 | Long COVID | Mental Intervention and Nicotinamide Riboside Supplementation in Long Covid
+
+Inclusion Criteria:
+
+* Undergone acute COVID-19, confirmed EITHER by a positive PCR-test OR a positive self-test combined with confirmatory antibody-pattern in blood.
+* Persistent symptoms at least 6 months following acute COVID-19 without symptom-free interval.
+* Functional disability to an extent that impacts negatively on normal activities (such as work attendance, physical exercise, social activities, etc.)
+* Informed consent
+
+Exclusion Criteria:
+
+* Other chronic illnesses, demanding life situations or concomitant drug use/substance abuse that is considered a plausible cause of persistent symptoms and associated disability
+* Sustained organ damage (lung, heart, brain) following acute, serious Covid-19
+* Pregnancy.
+* Bedridden
+* Insufficient command of Norwegian

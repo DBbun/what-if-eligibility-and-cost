@@ -1,0 +1,19 @@
+NCT05676047 | Long COVID | Cognitive Rehabilitation for Long COVID
+
+Inclusion Criteria:
+
+* Is a community-dwelling adults
+* Is age 18 years or older
+* Self-identifies as a fluent English speaker
+* Have a history of COVID symptoms as listed on the Government of Canada COVID information website, a positive antigen or polymerase chain reaction (PCR) test, or both
+* Have cognitive symptoms that have persisted a minimum of 12 weeks after contracting COVID
+* Have cognitive symptoms attributable to COVID and not to other intervening diagnoses associated with cognitive dysfunction (e.g., psychosis, concussion), or medications with negative effects on cognitive function
+* Have no previous history of a diagnosis of a neurological disorder affecting thinking (e.g., dementia)
+* Are able to participate in 3 one-hour sessions per week for 4-6 weeks
+* Are not in active behavioural treatment for a substance-use or mental-health disorder, or in cognitive rehabilitation provided by a registered health professional (e.g., speech-language pathologist or occupational therapist)
+* Can access an electronic device with internet access and capability for Zoom videoconferencing
+
+Exclusion Criteria:
+
+* A score of less than 20 on the Montreal Cognitive Assessment (MoCA), which indicates a risk for dementia.
+* Cannot identify at least 3 problems on the Common Cognitive Complaints after Concussion Questionnaire (C4), as there would be insufficient areas for intervention.

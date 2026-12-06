@@ -1,0 +1,27 @@
+NCT04898205 | Long COVID | Cardiopulmonary Rehabilitation in COVID-19 Longhaulers
+
+Inclusion Criteria:
+
+* Between the ages of 18-60
+* Contracted COVID-19 between February - July 2020
+* Has been clinician-diagnosed with COVID-19 based on PCR/antigen testing, antibody testing, or clinical symptoms
+* Is currently experiencing one or more of the following symptoms, which began only after contracting COVID-19 : dyspnea, cough, chest pain, tachycardia or other arrhythmias, hypertension, hypotension, blood pressure lability, oxygen desaturation, exercise/activity intolerance, fatigue, or dizziness.
+* Has been cleared by a physician for exercise and supplemental oxygen.
+* Has the capacity to provide written, informed consent
+* Able to complete questionnaires in English
+
+Exclusion Criteria:
+
+* History of any of the following per the American College of Sports Medicine exercise testing guidelines (American College of Sports Medicine et al., 2018) to be determined during a screening consultation:
+
+  1. Acute myocardial infarction within the past two days
+  2. Ongoing unstable angina
+  3. Uncontrolled cardiac arrhythmias
+  4. Active endocarditis
+  5. Symptomatic severe aortic stenosis
+  6. Decompensated heart failure
+  7. Active pulmonary embolism, pulmonary infarction, or deep venous thrombosis
+  8. Active myocarditis or pericarditis
+  9. Acute aortic dissection
+  10. Physical disability that precludes safe and adequate testing
+* Participants who demonstrate orthostatic intolerance or oxygen desaturation (\<90%) during the exercise tolerance test will no longer be eligible for the study because it is not safe for them to exercise on a treadmill.

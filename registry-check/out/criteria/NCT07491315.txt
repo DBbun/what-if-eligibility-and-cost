@@ -1,0 +1,15 @@
+NCT07491315 | ME/CFS | Is Post-exertional Symptom Exacerbation Specific to Patients With Myalgic Encephalomyelitis / Chronic Fatigue Syndrome? A Study Comparing Patients With Myalgic Encephalomyelitis / Chronic Fatigue Syndrome and Patients With Cardiac Diseases Who Underwent an Exercise Test.
+
+Inclusion Criteria:
+
+* Aged ≥ 18 years
+* For patients with Myalgic Encephalomyelitis / Chronic Fatigue Syndrome (ME/CFS): Clinical diagnosis of Myalgic Encephalomyelitis / Chronic Fatigue Syndrome according to the International Consensus Criteria (ICC) 2011.
+* For patients with cardiac diseases : patients referred for an exercise test in the cardiology department for one of the following indications: palpitations, hypertension, exertional dyspnea, chest pain, cornoray artery disease and presence of moderate to severe fatigue defined as a Numerical Rating Scale (NRS) \> 3/10 during the last 8 days and no diagnosis of Myalgic Encephalomyelitis / Chronic Fatigue Syndrome.
+* Ability to use a computer or digital device required to complete online questionnaires.
+* Having given free and informed written consent
+
+Exclusion Criteria:
+
+* Pregnant or breastfeeding woman
+* Persons deprived of their liberty by a judicial or administrative decision.
+* Persons who are subject to a legal protection measure or who are unable to express their consent.

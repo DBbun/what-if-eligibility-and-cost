@@ -1,0 +1,14 @@
+NCT05641116 | Lyme | Effectiveness of an Intervention Combining Adapted Physical Activity and Therapeutic Education in Patients With Chronic Symptoms Attributed to Lyme Borreliosis.
+
+Inclusion Criteria:
+
+* Patient referred to the reference center for tick-borne diseases by his attending physician
+* Duration of symptoms \>6 months
+* At the end of the initial assessment, the diagnosis of functional somatic disorders is retained after consensus between the physicians
+* Patient practicing less than 150 minutes of regular physical activity per week (WHO recommendations)
+
+Exclusion Criteria:
+
+* Patients with cardiac or respiratory pathologies that contraindicate the practice of physical activity physical activity
+* Important comorbidities contraindicating the practice of physical activity: associated cardiac pathologies associated cardiac pathologies (severe rhythm disorders such as rapid atrial fibrillation), respiratory pathologies respiratory pathologies (obstructive or severe restrictive respiratory insufficiency), disabling joint pathologies joint pathologies (gonarthrosis or coxarthrosis limiting training on a treadmill or on a high-intensity bicycle). intensity cycling).
+* Patients under guardianship or curatorship

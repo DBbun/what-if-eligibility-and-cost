@@ -1,0 +1,18 @@
+NCT04038346 | Lyme | Symptomatic Management of Lyme Arthritis
+
+Inclusion Criteria:
+
+* Arthritis
+* Undergoing Lyme disease testing (Lyme test positive)
+
+Exclusion Criteria:
+
+* Patients will be secondarily withdrawn from analysis and instructed to stop study medication if their Lyme test is negative.
+
+Underlying diagnosis of rheumatoid or recurrent arthritis Already on scheduled NSAIDs
+
+Anything that restricts the prescription of naproxen or acetaminophen:
+
+* Hypersensitivity to naproxen (for example: anaphylactic reactions, serious skin reactions) or any component of the formulation; history of aspirin induced asthma, urticaria, or allergic-type reactions after taking aspirin or other NSAIDs, underlying kidney or liver impairment
+* Already taking daily NSAIDs (naproxen or ibuprofen) or daily acetaminophen
+* Hypersensitivity to acetaminophen or any component of the formulation; severe liver impairment or severe active liver disease

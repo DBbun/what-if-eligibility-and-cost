@@ -1,0 +1,15 @@
+NCT05130736 | ME/CFS | Rehabilitation Robot in Patients With Post-Coronavirus Disease (COVID-19) Fatigue Syndrome
+
+Inclusion Criteria:
+
+\- patients discharged from Intensive Care Units after undergone ventilator therapy due to COVID-19
+
+Exclusion Criteria:
+
+* active medical condition (infections; tumors; rheumatological, metabolic, endocrine, autoimmunological, cardiovascular diseases)
+* bipolar disorder
+* dementia
+* nutritional disorders
+* addiction to alcohol or psychoactive substances
+* severe obesity
+* overtraining

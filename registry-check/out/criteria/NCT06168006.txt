@@ -1,0 +1,11 @@
+NCT06168006 | Long COVID | Exercise Training Using an App on Physical Cardiovascular Function Individuals With Post-covid-19 Syndrome
+
+Inclusion Criteria:
+
+* Laboratory diagnosis of COVID-19
+* Fatigue ≥ 8 points on the Chalder Scale and/or dyspnea 2-4 on the Modified Medical Research Council
+* Have access to a smartphone
+* Have no contraindications for exercise practice
+* Have ability to sit and stand and maintain balance while standing
+* Have preserved cognitive function
+* Have no risk of falls according to the Morse Fall Scale

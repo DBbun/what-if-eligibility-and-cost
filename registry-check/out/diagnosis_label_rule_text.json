@@ -1,0 +1,992 @@
+{
+ "NCT04435002": {
+  "inc": [],
+  "exc": [
+   "* Fibromyalgia"
+  ],
+  "n_chars": 14
+ },
+ "NCT04741841": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Clinical diagnosis of myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) at Stora Sko\u0308ndals Neurological Rehabilitation Clinic"
+  ],
+  "exc": [],
+  "n_chars": 156
+ },
+ "NCT04842448": {
+  "inc": [
+   "Inclusion Criteria:",
+   "4. Diagnosed with Long COVID, PACS, PCS (ICD-10 U09.9)",
+   "6. Documented informed consent according to GCP and national regulations"
+  ],
+  "exc": [],
+  "n_chars": 145
+ },
+ "NCT04880161": {
+  "inc": [],
+  "exc": [
+   "3. History of Chronic Fatigue Syndrome prior to COVID-19 infection."
+  ],
+  "n_chars": 67
+ },
+ "NCT04944121": {
+  "inc": [],
+  "exc": [
+   "* Previous diagnosis of chronic fatigue syndrome, fibromyalgia, lupus, Sjogren's syndrome, or postural orthostatic tachycardia syndrome (POTS)"
+  ],
+  "n_chars": 142
+ },
+ "NCT04983394": {
+  "inc": [],
+  "exc": [
+   "* have widespread pain such as fibromyalgia syndrome"
+  ],
+  "n_chars": 52
+ },
+ "NCT04997395": {
+  "inc": [
+   "Inclusion Criteria:",
+   "2. Long COVID diagnosis, confirmed by either GP triage clinic or attendance and assessment by a Long COVID clinic. Self-diagnosed Long COVID will not be included in the study. It is expected that in order to have a coded diagnosis of long Covid, the participant will have undertaken the relevant clinical assessment and investigations as recommended by the NICE guidance on Long COVID. https://www.nice.org.uk/guidance/ng188"
+  ],
+  "exc": [],
+  "n_chars": 443
+ },
+ "NCT05012826": {
+  "inc": [],
+  "exc": [
+   "comprise conditions in which fatigue is also a major complain such as suspected or diagnosed chronic and/or neurological diseases (e.g., Parkinson's disease, amyotrophic lateral sclerosis, Alzheimer's disease); pre-existing, chronic diseases affecting the musculoskeletal system (e.g., fibromyalgia)."
+  ],
+  "n_chars": 300
+ },
+ "NCT05040893": {
+  "inc": [],
+  "exc": [
+   "7. Pre-existing diagnosis of a post-viral fatigue syndrome, myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) or fibromyalgia."
+  ],
+  "n_chars": 136
+ },
+ "NCT05047952": {
+  "inc": [],
+  "exc": [
+   "* Pre-existing conditions that may cause cognitive impairment, or symptoms similar to those seen in post-COVID-19 condition (e.g., major neurocognitive disorder, schizophrenia, chronic fatigue syndrome \\[CFS\\]/ encephalitis meningitis \\[EM\\]), as assessed by Mini International Neuropsychiatric Interview (MINI) 7.0.2."
+  ],
+  "n_chars": 318
+ },
+ "NCT05096884": {
+  "inc": [],
+  "exc": [
+   "4. Currently being treated for pre-existing neurally mediated hypotension/syncope or known dysautonomia."
+  ],
+  "n_chars": 104
+ },
+ "NCT05104749": {
+  "inc": [],
+  "exc": [
+   "* Diagnosis of Chronic Fatigue Syndrome, Fibromyalgia, or Lyme disease prior to Covid-19",
+   "* Initiation of another treatment for Long Covid within the past 2 months"
+  ],
+  "n_chars": 161
+ },
+ "NCT05107440": {
+  "inc": [],
+  "exc": [
+   "* A diagnosis of a post-viral syndrome including myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) that pre-dates COVID-19."
+  ],
+  "n_chars": 133
+ },
+ "NCT05126563": {
+  "inc": [
+   "Inclusion Criteria:",
+   "A study participant will be eligible for inclusion in this study only if all the following criteria apply:",
+   "2\\. Participants in the study have proof of Post COVID-19 Syndrome in their medical records.",
+   "3\\. Study participants must have been diagnosed with Chronic post-COVID-19 syndrome for at least twelve weeks before enrollment in the clinical trial."
+  ],
+  "exc": [
+   "* history of chronic fatigue syndrome",
+   "* subjects with fatigue symptoms due to fibromyalgia, arthritic disorders, inflammatory and rheumatological disorders"
+  ],
+  "n_chars": 521
+ },
+ "NCT05128292": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Patients were potentially eligible if they were female, aged 18 years or older, and had a confirmed diagnosis of ME/CFS by a specialist according to the 1994 CDC/Fukuda criteria"
+  ],
+  "exc": [],
+  "n_chars": 198
+ },
+ "NCT05139979": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Laboratory-confirmed (PCR) history of Covid-19 infection.",
+   "* Long Covid condition diagnosis by a physician."
+  ],
+  "exc": [],
+  "n_chars": 126
+ },
+ "NCT05199233": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Identified with one of 3 Post-Covid Syndrome (PASC) phenotypes at Mayo Clinic Rochester.",
+   "* Not pregnant by subject self-report at time of consent."
+  ],
+  "exc": [],
+  "n_chars": 166
+ },
+ "NCT05218174": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Self-reported history of COVID-19 diagnosis",
+   "* Self-reported ongoing symptoms of PASC \\>4 weeks after initial infection"
+  ],
+  "exc": [],
+  "n_chars": 138
+ },
+ "NCT05228899": {
+  "inc": [],
+  "exc": [
+   "11. History of chronic fatigue syndrome, fibromyalgia, and arthritic disorders prior to COVID-19 infection."
+  ],
+  "n_chars": 107
+ },
+ "NCT05254301": {
+  "inc": [],
+  "exc": [
+   "* Patient currently suffers from any other disease beside long COVID that could explain the symptoms (e.g., fibromyalgia, Sj\u00f6gren disease, severe anaemia...)"
+  ],
+  "n_chars": 157
+ },
+ "NCT05289154": {
+  "inc": [],
+  "exc": [
+   "2. other underlying diseases leading to symptoms of chronic fatigue, such as major depression, oncological diseases, multiple sclerosis, fibromyalgia and drug abuse"
+  ],
+  "n_chars": 164
+ },
+ "NCT05422924": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* COVID diagnosed (PCR positivity) \\>12 weeks at time of screening and have persistent symptoms.",
+   "* People with long COVID syndrome diagnosis enrolled in the Kaye Edmonton Clinic."
+  ],
+  "exc": [],
+  "n_chars": 196
+ },
+ "NCT05430152": {
+  "inc": [],
+  "exc": [
+   "6. Confirmed ME/CFS or FM existing prior to SARS-CoV-2 infection"
+  ],
+  "n_chars": 64
+ },
+ "NCT05453188": {
+  "inc": [],
+  "exc": [
+   "* Diagnosis or symptoms of dysautonomia"
+  ],
+  "n_chars": 39
+ },
+ "NCT05472090": {
+  "inc": [],
+  "exc": [
+   "* The patient has been diagnosed with a complex regional pain syndrome, fibromyalgia, failed back surgery syndrome, persistent or prevalent pain symptoms related to systemic disease (eg, diabetic peripheral neuropathy, post-herpetic neuropathy), untreated hyperparathyroidism, or a history of prior surgery, trauma, organ or tissue damage, or other source of pain that, in the Investigator's opinion, would confound or interfere with the assessment of the patient's symptoms or require excluded therapies during the patient's study participation."
+  ],
+  "n_chars": 546
+ },
+ "NCT05497089": {
+  "inc": [],
+  "exc": [
+   "* Major psychiatric conditions including but not restricted to (e.g. attention deficit/hyperactivity disorder, substance use disorder, schizophrenia documented in patient history or diagnosed using M.I.N.I), at the discretion of the site investigator, these do not refer to patients with typical mild to moderate symptoms of depression and anxiety associated with PASC",
+   "* Neurological signs and symptoms including change in level of consciousness, seizures, movement disorders or focal neurological deficits, disorders of the central nervous system with tissue damage or a pre-COVID-19 diagnosis of Chronic Fatigue Syndrome documented in the patient history or diagnosed during the neurological examination"
+  ],
+  "n_chars": 704
+ },
+ "NCT05592418": {
+  "inc": [],
+  "exc": [
+   "18. History of Chronic Fatigue Syndrome prior to COVID-19 infection.",
+   "19. History of fibromyalgia prior to COVID-19 infection."
+  ],
+  "n_chars": 124
+ },
+ "NCT05595369": {
+  "inc": [],
+  "exc": [
+   "4. Known diagnosis of chronic Lyme disease with persistent symptoms, sequelae, or related therapy"
+  ],
+  "n_chars": 97
+ },
+ "NCT05616806": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Diagnosis (self-reported) of COVID-19",
+   "* Diagnosis (self-reported) of Long-COVID symptom(s)"
+  ],
+  "exc": [],
+  "n_chars": 110
+ },
+ "NCT05629793": {
+  "inc": [],
+  "exc": [
+   "* Other pathologies with dysautonomia.",
+   "* Other pathologies with dysautonomia."
+  ],
+  "n_chars": 76
+ },
+ "NCT05633407": {
+  "inc": [],
+  "exc": [
+   "1. Diagnosis of or receiving treatment for the following conditions before COVID-19: peripheral neuropathy, POTS, myalgic encephalomyelitis encephalitis/chronic fatigue syndrome, Ehlers Danlos syndrome confirmed by genetic testing, autonomic neuropathy, multiple sclerosis, stroke, spinal cord injury, or any known lesions in the central nervous system by imaging or neurological exam",
+   "3. Known autoimmune disease that, in the investigator's judgment, would interfere with an accurate assessment of clinical symptoms of post-COVID-19 POTS or puts the participant at undue risk"
+  ],
+  "n_chars": 574
+ },
+ "NCT05648695": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Diagnosis of Fibromyalgia meeting ACR 1990/20101,2 criteria, made by a physician, documented by a clinical report.",
+   "* Diagnosis of Fibromyalgia made at least 12 months ago",
+   "* Able to complete the study questionnaires."
+  ],
+  "exc": [],
+  "n_chars": 234
+ },
+ "NCT05668091": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Prior SARS-CoV-2 infection is required. Documented confirmation of previous COVID-19 infection from either a documented positive PCR test and/or medical records from a healthcare provider (HCP) that coincides with the diagnosis of long-COVID from a healthcare provider.",
+   "Surveys and Health Records",
+   "\u2022 Have connected health records and completed baseline surveys so assessments can be made before randomization of eligibility for the trial. Documentation in the subject's medical record of a physical examination, including vital signs measurement, by a HCP performed after the onset of post-COVID symptoms or within 3 months prior to randomization, whichever is more recent, is required.",
+   "Usual Source of Care \u2022 Have a usual source of medical care with medical record documentation as required above. (The purpose is to have a health care provider who can be notified of their involvement in the trial and can be a source of care for any adverse effects.)"
+  ],
+  "exc": [
+   "* Any concomitant prior chronic condition that has caused debilitating symptoms, even if episodic, such as myalgic encephalomyelitis/chronic fatigue syndrome, chronic Lyme disease, multiple sclerosis, fibromyalgia, mast cell activation disorder, and small fiber neuropathy, postural orthostatic tachycardia syndrome, lupus erythematosus, and others or any prior condition associated with immune dysfunction.",
+   "* Unwillingness to abstain from participating in another interventional clinical study with an investigational compound or device, including those for long COVID therapeutics, through 90 days. (People may be concurrently enrolled in observational studies in general; including the Yale LISTEN study.)"
+  ],
+  "n_chars": 1677
+ },
+ "NCT05669261": {
+  "inc": [
+   "Inclusion Criteria:",
+   "3. Documentation of a positive COVID-19 polymerase chain reaction (PCR) test or strong history of SARS-CoV-2 exposure with positive supportive serology",
+   "5. Individuals with established diagnosis of PASC",
+   "10. Female participant who are not of childbearing potential (i.e,. must meet at least one (1) of the following criteria): have undergone a hysterectomy and/or bilateral oophorectomy, or ovarian failure ."
+  ],
+  "exc": [
+   "8. Prior history of postural orthostatic tachycardia syndrome predating diagnosis of SARS-CoV2 infection"
+  ],
+  "n_chars": 527
+ },
+ "NCT05681455": {
+  "inc": [],
+  "exc": [
+   "* Previous musculoskeletal disease (rheumatoid arthritis, sympathetic-reflex dystrophy, fibromyalgia)."
+  ],
+  "n_chars": 102
+ },
+ "NCT05697042": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* patients referred to the UC Health Integrated Medicine Clinic for long COVID"
+  ],
+  "exc": [],
+  "n_chars": 97
+ },
+ "NCT05697640": {
+  "inc": [],
+  "exc": [
+   "* Pre-COVID history of chronic fatigue syndrome or other fatigue syndromes that are due to associated diseases (e.g., cancer, autoimmune diseases \\[patients with a preexisting Hashimoto thyroiditis and/or fibromyalgia without fatigue syndromes can be included\\])"
+  ],
+  "n_chars": 262
+ },
+ "NCT05719493": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* People aged 18-65, recent diagnosis of Fibromyalgia (M79.1) (\\<10 years), or diagnosis of Fibromyalgia and Chronic Fatigue Syndrome (M79 .7 and G93.3), with availability, motivation and interest in the intervention."
+  ],
+  "exc": [],
+  "n_chars": 236
+ },
+ "NCT05741112": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Has a self/and or physician diagnosis of:",
+   "* ME/CFS (myalgic encephalomyelitis / chronic fatigue syndrome, self-diagnosis based on IOM criteria), and/or"
+  ],
+  "exc": [],
+  "n_chars": 171
+ },
+ "NCT05749757": {
+  "inc": [],
+  "exc": [
+   "* Previously diagnosed hypothyroidism or chronic fatigue syndrome."
+  ],
+  "n_chars": 66
+ },
+ "NCT05765591": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Individuals \u226518 years old with a post-acute COVID-19 syndrome diagnosis provided by a physician."
+  ],
+  "exc": [
+   "* Patients with preexisting disorders to the acute SARS-CoV-2 infection that displayed an important clinical overlap with PACS i.e., fibromyalgia (FM), chronic fatigue syndrome, chronic pain, and generalized anxiety disorder and/or depression that required pharmacological treatment. Patients with chronic debilitating conditions that required active treatment were also excluded i.e. cancer, chronic viral infections, systemic autoimmune diseases, epilepsy, uncontrolled endocrine disorders, etc. Patients with fear of water, incontinence, severe venous insufficiency, physical disabilities that hindered performance of balneotherapy/aquatic exercises, and those who reported a tendency for symptomatic low blood pressure were also excluded."
+  ],
+  "n_chars": 859
+ },
+ "NCT05851846": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* The inclusion criteria will be:",
+   "2. Be a patient in the Miami VA post COVID clinic",
+   "4. Report moderate fatigue as defined by the clinically obtained surveys in the post COVID clinic. The rationale for this inclusion criteria is that 85% of our post COVID patient report fatigue and fatigue is a target outcome can be followed.",
+   "5. A probable or confirmed diagnosis of acute COVID-19 infection as per WHO guidelines.",
+   "6. Have no evidence of cardiac or pulmonary end organ damage, as per WHO definition. We will define not having end organ damage as a normal ejection fraction on echocardiogram and no pulmonary infiltrates on a non-contrast computed tomography (CT) of the chest during the work-up of the long COVID clinic."
+  ],
+  "exc": [],
+  "n_chars": 735
+ },
+ "NCT05894629": {
+  "inc": [],
+  "exc": [
+   "* Having a diagnosis of fibromyalgia prior to Covid-19 infection.",
+   "* Patients with other clinical conditions that may aggravate chronic spine pain (chronic fatigue syndrome, fibromyalgia and complex regional pain syndrome)."
+  ],
+  "n_chars": 221
+ },
+ "NCT05911009": {
+  "inc": [],
+  "exc": [
+   "1. Postural Orthostatic Tachycardia Syndrome existing prior to the initial SARS CoV 2 infection leading to long COVID, as per medical history. History or evidence of any clinically significant cardiovascular disease.",
+   "* Respiratory disorders (e.g., asthma-like) that first appear with long COVID.",
+   "4. Any history of any other chronic neurological, or psychological disease such as, but not limited to, chronic fatigue syndrome, fibromyalgia, lupus, Sjogren's syndrome."
+  ],
+  "n_chars": 464
+ },
+ "NCT05911906": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Previously confirmed or suspected SARS-CoV-2 infection",
+   "* Confirmed diagnosis of Long COVID by a Health Care Practitioner according to the \\*definition provided by the World Health Organisation for persistent symptoms following a confirmed SARS-CoV-2 infection."
+  ],
+  "exc": [],
+  "n_chars": 280
+ },
+ "NCT05914649": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Patients with diagnosis of Long COVID",
+   "* Patients with diagnosis of Postural Orthostatic Syndrome (POTS) from the Calgary Autonomic Investigation and Management Clinic"
+  ],
+  "exc": [],
+  "n_chars": 186
+ },
+ "NCT05931497": {
+  "inc": [],
+  "exc": [
+   "1. Fatigue for known reasons other than PASC (e.g. longstanding diagnosis of Chronic Fatigue Syndrome pre-dating Long Covid, low thyroid, multiple sclerosis, AIDS related fatigue, mononucleosis), as determined by clinical discretion of study investigators",
+   "17. Any new treatments/medications for long-COVID that have started in the past 3 months"
+  ],
+  "n_chars": 343
+ },
+ "NCT05947617": {
+  "inc": [],
+  "exc": [
+   "14. Participant was either diagnosed with or reasonably believed to have had Chronic Fatigue Syndrome, Sleep Apnea, Insomnia, or any other sleep disorder prior to contracting COVID-19."
+  ],
+  "n_chars": 184
+ },
+ "NCT05965752": {
+  "inc": [],
+  "exc": [
+   "2. Known prior diagnosis of myalgic encephalomyelitis/chronic fatigue syndrome, not related to SARS-CoV-2 infection",
+   "5. Current use of a stimulant for treating any PASC-related symptom"
+  ],
+  "n_chars": 182
+ },
+ "NCT05977179": {
+  "inc": [
+   "Inclusion Criteria:",
+   "3. Participant diagnosed with long-COVID/ post- acute COVID-19 syndrome (PACS) /ICD-10-CM codes U09.9"
+  ],
+  "exc": [],
+  "n_chars": 120
+ },
+ "NCT05999435": {
+  "inc": [],
+  "exc": [
+   "4. Presence of any health condition judged by the investigator to be directly causing one or more of the most common Long COVID symptoms;",
+   "* Fibromyalgia deemed to interfere with generalized pain measurements;"
+  ],
+  "n_chars": 207
+ },
+ "NCT06025617": {
+  "inc": [
+   "Participants were drawn from the population of the Central Denmark Region. To be considered for inclusion, patients had to be referred by their GP.",
+   "Inclusion Criteria:",
+   "* Being referred to the clinic by their GP due to symptoms consistent with a possible diagnosis of moderate or severe FSD.",
+   "* Having undergone at least 2 diagnostic evaluations (e.g. imaging studies or specialist evaluations) at physical specialty clinics or hospitals in the past year."
+  ],
+  "exc": [],
+  "n_chars": 450
+ },
+ "NCT06082518": {
+  "inc": [
+   "Inclusion Criteria:",
+   "2. Officially diagnosed with post COVID-19 condition by a healthcare practitioner"
+  ],
+  "exc": [],
+  "n_chars": 100
+ },
+ "NCT06128967": {
+  "inc": [],
+  "exc": [
+   "3. Known previous diagnosis of malignant encephalomyelitis/chronic fatigue syndrome, unrelated to SARS-CoV-2 infection;",
+   "4. Known pre-existing dysautonomia, unrelated to SARS-CoV-2 infection;",
+   "10. Known diagnosis of Lyme disease;",
+   "21. Taking medications which are known to cause a known side effect of chronic fatigue (except for participants with cardiovascular disease and chronic use of beta-blockers);"
+  ],
+  "n_chars": 399
+ },
+ "NCT06147050": {
+  "inc": [],
+  "exc": [
+   "* Known prior diagnosis of myalgic encephalomyelitis/chronic fatigue syndrome, not related to SARS-CoV-2 infection",
+   "* Known pre-existing dysautonomia, not related to SARS-CoV-2 infection",
+   "* Known diagnosis of Lyme disease",
+   "* Taking medications with known side effect of chronic fatigue"
+  ],
+  "n_chars": 279
+ },
+ "NCT06156176": {
+  "inc": [],
+  "exc": [
+   "* Pre-existing physical, cognitive, and/or mental health conditions that make exercise contraindicated, consent unattainable, or that cause symptoms similar to those seen in post COVID-19 (e.g., major neurocognitive disorder, schizophrenia, chronic fatigue syndrome) that could affect data"
+  ],
+  "n_chars": 289
+ },
+ "NCT06161688": {
+  "inc": [],
+  "exc": [
+   "* Known prior diagnosis of myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS), preceding and not related to SARS-CoV-2 infection and not worsened since SARS-CoV-2 infection"
+  ],
+  "n_chars": 181
+ },
+ "NCT06171152": {
+  "inc": [],
+  "exc": [
+   "* Previous or current diagnosis of fibromyalgia"
+  ],
+  "n_chars": 47
+ },
+ "NCT06172803": {
+  "inc": [],
+  "exc": [
+   "* Diagnosis of chronic cardiac or pulmonary disease, including atrial fibrillation, ME/CFS, post-concussion syndrome, chronic Lyme disease, lupus, or sarcopenia comorbidities (due to PEM and/or fatigue)"
+  ],
+  "n_chars": 202
+ },
+ "NCT06189066": {
+  "inc": [],
+  "exc": [
+   "1. Candidate who is unable or unwilling to postpone taking new medications used for treating Long COVID during the study period",
+   "10. Prior history of Lyme disease",
+   "14. History of prior myalgic encephalomyelitis or chronic fatigue syndrome (ME/CFS)",
+   "16. Prior history of postural orthostatic tachycardia syndrome (POTS)",
+   "17. Chronic fatigue secondary to any condition other than COVID-19.",
+   "18. Fibromyalgia",
+   "24. Taking non-approved treatments for Long COVID"
+  ],
+  "n_chars": 444
+ },
+ "NCT06214455": {
+  "inc": [],
+  "exc": [
+   "* Previously fasted more than 18 hours with Long COVID",
+   "* Previous Chronic Health Conditions that did not fully resolve (Includes ME/CFS, Lyme Disease, and Fibromyalgia)"
+  ],
+  "n_chars": 167
+ },
+ "NCT06267300": {
+  "inc": [],
+  "exc": [
+   "* Previous diagnosis of ME/CFS"
+  ],
+  "n_chars": 30
+ },
+ "NCT06305780": {
+  "inc": [],
+  "exc": [
+   "10. History of POTS or significant dysautonomia before COVID-19 index infection"
+  ],
+  "n_chars": 79
+ },
+ "NCT06316843": {
+  "inc": [],
+  "exc": [
+   "6. A diagnosis of ME/CFS prior to January 2020."
+  ],
+  "n_chars": 47
+ },
+ "NCT06391489": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Self-reported diagnosis of PACS",
+   "* Self-reported cognitive/memory difficulties"
+  ],
+  "exc": [],
+  "n_chars": 97
+ },
+ "NCT06391970": {
+  "inc": [],
+  "exc": [
+   "* Psychological or neurological disorders history especially those detected before the COVID-19 disease (e.g. epilepsy, stroke, chronic fatigue) as well as treatment that could interfere with the assessment (e.g., antipsychotics, antidepressants, mood stabilizers, antiepileptics, benzodiazepines)"
+  ],
+  "n_chars": 297
+ },
+ "NCT06404047": {
+  "inc": [],
+  "exc": [
+   "2. Known prior diagnosis of Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS), not related to SARS-CoV-2 infection."
+  ],
+  "n_chars": 125
+ },
+ "NCT06404060": {
+  "inc": [],
+  "exc": [
+   "1. Known pre-existing postural orthostatic tachycardia syndrome, not related to SARS-CoV-2 infection"
+  ],
+  "n_chars": 100
+ },
+ "NCT06476496": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Previous suspected, probable, or confirmed SARS-CoV-2 infection, as defined by the Pan American Health Organization",
+   "* As of today, has been seen by a clinician in the UW Long COVID Clinic either in-person or via telehealth/virtual visit"
+  ],
+  "exc": [],
+  "n_chars": 256
+ },
+ "NCT06510985": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* individuals who have previously tested positive for SARS-CoV-2 infection (preferred PCR-Test) or have a medically confirmed history of COVID-19 (preferred SARS-CoV-2 Antibody-test) and have persistent symptoms (including Post-COVID) .",
+   "* clinical diagnoses made by physician: individuals are included with at least one persistent symptom for at least 4 weeks (Long-COVID) or at least 8 weeks (Post-COVID) following the SARS-CoV-2 infections, such as fatigue, shortness of breath, brain fog, headaches, irritability, cognitive difficulties, muscle or joint pain, sleep disturbances, etc."
+  ],
+  "exc": [],
+  "n_chars": 605
+ },
+ "NCT06511063": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Diagnosed with:",
+   "* Documented clinical history of confirmed or suspected acute SARS-CoV-2 infection a minimum of 6 months prior to contact with the study team",
+   "* Formal diagnosis of Long Covid from a physician and a history of 6 months of Long COVID symptoms",
+   "* headache, memory loss, insomnia, mood disturbance, chest pain, palpitations, shortness of breath, cough, muscle pains, joint pains, or GI upset\\] AND at least moderate fatigue (measured by Fatigue Severity Score) AND at least moderate post-exertional malaise (PEM) (measured by DePaul PEM screener)"
+  ],
+  "exc": [
+   "* A pre-2020 diagnosis of another Post-Acute Infectious Syndrome such as Chronic Lyme disease, Myalgic Encephalomyelitis/Chronic Fatigue Syndrome, etc."
+  ],
+  "n_chars": 726
+ },
+ "NCT06522750": {
+  "inc": [],
+  "exc": [
+   "* Presence or suspicion of pre-existing ME/CFS or early autonomous dysfunction"
+  ],
+  "n_chars": 78
+ },
+ "NCT06528171": {
+  "inc": [],
+  "exc": [
+   "* History of chronic fatigue syndrome diagnosed before or after Covid."
+  ],
+  "n_chars": 70
+ },
+ "NCT06560554": {
+  "inc": [
+   "Inclusion Criteria:",
+   "a. Long COVID will be defined as: i. A previously documented COVID + infection within the last year ii. A presence of neurological symptoms that started within 4 weeks of the COVID infection (fatigue, difficulty concentrating, depression, anxiety) as per CDC definition of Long Covid.",
+   "4. Seen in the Mayo Clinic long-COVID Clinic within the Department of General Internal Medicine"
+  ],
+  "exc": [],
+  "n_chars": 398
+ },
+ "NCT06586398": {
+  "inc": [
+   "Inclusion Criteria:",
+   "2. Prior hx of PCR confirmed COVID-19 infection. Determined by the PI or participant's physician.",
+   "6. Confirmed diagnosis of Long COVID"
+  ],
+  "exc": [],
+  "n_chars": 152
+ },
+ "NCT06597682": {
+  "inc": [],
+  "exc": [
+   "* 2\\) Known previous diagnosis of myalgic encephalomyelitis/chronic fatigue syndrome unrelated to SARS-CoV-2 infection;"
+  ],
+  "n_chars": 119
+ },
+ "NCT06631287": {
+  "inc": [],
+  "exc": [
+   "1. Qualifying Long COVID symptoms cannot be explained by an infection-associated chronic condition diagnosed prior to the onset of Long COVID (e.g., ME/CFS or other infection-associated chronic condition).",
+   "NOTE RE: EBV/CMV Seropositivity - The investigators will not exclude participants based on EBV or CMV seropositivity. The investigators already know that serologic evidence suggesting recent EBV reactivation is associated with Long COVID fatigue and high level EBV responses are associated with neurocognitive Long COVID, but that EBV viremia and IgM is rare. The investigators believe there is equipoise with regard to the potential effects of baricitinib on EBV - it is as likely that inflammation drives EBV reactivation, just as EBV can drive inflammation. For this reason, the investigators think this is best studied as a biological factor correlated with outcomes and that the investigators should not deliberately include or exclude people based on this. CMV seropositivity is associated with improved Long COVID outcomes. Results are not required for screening."
+  ],
+  "n_chars": 1075
+ },
+ "NCT06689345": {
+  "inc": [],
+  "exc": [
+   "* Individuals who present dysautonomia;"
+  ],
+  "n_chars": 39
+ },
+ "NCT06739668": {
+  "inc": [],
+  "exc": [
+   "* ME/CFS diagnosis prior to first SARS-CoV-2 infection",
+   "* Existing diagnosis of Post-treatment Lyme Disease Syndrome"
+  ],
+  "n_chars": 114
+ },
+ "NCT06766825": {
+  "inc": [],
+  "exc": [
+   "8. Mast cell activation syndrome."
+  ],
+  "n_chars": 33
+ },
+ "NCT06821087": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Adults aged 18-65 years diagnosed with LC and possess a documented history of positive COVID-19 diagnostic testing or a probable infection as determined by a healthcare provider."
+  ],
+  "exc": [],
+  "n_chars": 199
+ },
+ "NCT06847191": {
+  "inc": [],
+  "exc": [
+   "14. History of chronic fatigue syndrome, fibromyalgia, or postural orthostatic tachycardia syndrome (POTS) prior to index COVID-19 infection",
+   "15. Known diagnosis of chronic Lyme disease or tertiary syphilis with persistent symptoms, sequelae, or related therapy."
+  ],
+  "n_chars": 260
+ },
+ "NCT06865222": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Patients who have had a recent episode of COVID-19 and who present to the Post COVID-19 Clinic at Mayo Clinic Rochester with at least one of the PCC symptoms of interest - anosmia, tinnitus, fatigue. Symptoms consistent with PCC lasting at least 1 month after the positive test date. Subjects must have ongoing symptoms for \\> 4 weeks following the start of an acute covid infection. This is consistent with the CDC definition for post covid conditions. Start date is determined by date of first positive COVID test. There is no limitation of maximum time from acute infection start.",
+   "* Anosmia: Olfactory Threshold Test scores corresponding to Anosmia or Hyposmia",
+   "* Tinnitus: \\>0 score on Tinnitus Handicap Inventory (not present prior to SARS-COVID 2 infection)",
+   "* Fatigue: Total Modified Fatigue Impact Scale (MFIS) Score of 40 or above"
+  ],
+  "exc": [],
+  "n_chars": 855
+ },
+ "NCT06933173": {
+  "inc": [],
+  "exc": [
+   "* Ehlers Danlos Syndromes \\[Hypermobility type\\]"
+  ],
+  "n_chars": 48
+ },
+ "NCT06940609": {
+  "inc": [
+   "Inclusion Criteria:",
+   "2. a documented diagnosis of PASC with evidence of ongoing symptoms as demonstrated by score of 12 on the NIH RECOVER Symptom List"
+  ],
+  "exc": [],
+  "n_chars": 149
+ },
+ "NCT06952127": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* confirmed SARS-CoV-2 infection defined by positive polymerase chain reaction (PCR) testing and/or antigen test results",
+   "* referred to the pneumology clinic for a modified British Medical Research Council (mMRC) dyspnea score of 2-3 after a minimum of eight weeks of infection"
+  ],
+  "exc": [],
+  "n_chars": 294
+ },
+ "NCT06952413": {
+  "inc": [
+   "Inclusion Criteria:",
+   "1. Patients diagnosed with ME/CFS who meet the Canadian criteria by a physician.",
+   "2. Patients with a severity score of 4 or higher on the Performance Status (PS) based ME/CFS severity classification by the Ministry of Health, Labour and Welfare Research Group"
+  ],
+  "exc": [],
+  "n_chars": 276
+ },
+ "NCT06960928": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Diagnosed with:",
+   "* Documented clinical history of confirmed or suspected acute SARS-CoV-2 infection a minimum of 6 months prior to contact with the study team",
+   "* Formal diagnosis of Long COVID from a physician",
+   "* AND at least moderate fatigue (measured by Fatigue Severity Score)"
+  ],
+  "exc": [
+   "* A pre-2020 diagnosis of another Post-Acute Infectious Syndrome such as Chronic Lyme disease, Myalgic Encephalomyelitis/Chronic Fatigue Syndrome, etc."
+  ],
+  "n_chars": 445
+ },
+ "NCT06974084": {
+  "inc": [],
+  "exc": [
+   "4. Pre-COVID history of autoimmune conditions, migraines, neuropathy, inflammatory bowel disease (IBD), obsessive-compulsive disorder (OCD), or fatigue duration for \u22655 years, EBV infection, Lyme disease, fibromyalgia, arthritis, chronic obstructive pulmonary disease (COPD), chronic kidney disease (CKD G3a or greater), chronic heart failure (CHF), arrhythmias, bleeding disorders, and anticoagulation therapy.",
+   "5. Presence of other conditions or differential diagnosis that better explains the symptoms of the patient than the suspected long COVID, in the opinion of the investigator.",
+   "7. Active/acute infectious diseases like tuberculosis, human immunodeficiency virus infection (HIV), cytomegalovirus (CMV), (vector based) Lyme, EBV, hepatitis B virus (HBV), hepatitis C virus (HCV).",
+   "18. History of use of maraviroc and/or atorvastatin for the off-label treatment of Long COVID."
+  ],
+  "n_chars": 876
+ },
+ "NCT06980636": {
+  "inc": [],
+  "exc": [
+   "* Have chronic fatigue syndrome or autoimmune diseases (such as rheumatoid arthritis, systemic lupus erythematosus, etc.);"
+  ],
+  "n_chars": 122
+ },
+ "NCT07013903": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Diagnosis of Post-COVID Syndrome (ICD-10 code: U08.9)",
+   "* Referred to the reference center for Post-COVID rehabilitation",
+   "* Owning a smartphone to receive digital questionnaires and to use the measurement app for heart rate variability"
+  ],
+  "exc": [],
+  "n_chars": 251
+ },
+ "NCT07021794": {
+  "inc": [],
+  "exc": [
+   "17. Known diagnosis of chronic Lyme disease with persistent symptoms, sequelae, or related therapy."
+  ],
+  "n_chars": 99
+ },
+ "NCT07108036": {
+  "inc": [],
+  "exc": [
+   "* Known prior diagnosis of myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS), preceding and not related to SARS-CoV-2 infection and not worsened since SARS-CoV-2 infection.",
+   "* Known prior diagnosis of dysautonomia, preceding and not related to SARS-CoV-2 infection and not worsened since SARS-CoV-2 infection.",
+   "* Participation in a clinical trial with receipt of an investigational product within 28 days prior to planned INT1, with the exception of exploratory PET imaging studies related to Long COVID."
+  ],
+  "n_chars": 510
+ },
+ "NCT07110714": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Diagnosis of Post-COVID Syndrome (ICD-10 code: U08.9)",
+   "* Owning a smartphone to receive digital questionnaires and to use the measurement app for heart rate variability"
+  ],
+  "exc": [],
+  "n_chars": 187
+ },
+ "NCT07123727": {
+  "inc": [],
+  "exc": [
+   "* Known prior diagnosis of myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS), preceding and not related to SARS-CoV-2 infection and not worsened since SARS-CoV-2 infection.",
+   "* Known prior diagnosis of dysautonomia, preceding and not related to SARS-CoV-2 infection and not worsened since SARS-CoV-2 infection.",
+   "* Participation in a clinical trial with receipt of an investigational product within 28 days prior to planned INT1, except for exploratory PET imaging studies related to Long COVID."
+  ],
+  "n_chars": 499
+ },
+ "NCT07190105": {
+  "inc": [
+   "Inclusion Criteria:",
+   "1. Tested positive by any test for acute COVID-19 and/or have ICD-10 code for COVID-19 in their electronic health records (EHR)",
+   "2. Any patient having the ICD-10 code for post-acute sequelae of COVID-19 (PASC) within their EHR, or any patient who has evidence of a Long COVID clinic visit within their EHR",
+   "a. Symptoms must include any combination of the following: (ICD-10 codes shown):"
+  ],
+  "exc": [],
+  "n_chars": 402
+ },
+ "NCT07216040": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Self-reported history of Long COVID/post-COVID condition of any severity or duration, including ongoing emotional or cognitive symptoms affecting daily functioning or a medical professional has diagnosed you with a Long COVID/post-COVID condition of any severity or duration, including ongoing emotional or cognitive symptoms."
+  ],
+  "exc": [],
+  "n_chars": 347
+ },
+ "NCT07242573": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Confirmed diagnosis of fibromyalgia"
+  ],
+  "exc": [],
+  "n_chars": 56
+ },
+ "NCT07298005": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Post COVID according to WHO criteria and verified by post COVID physician",
+   "* Post-exertional malaise (PEM) according to DSQ-PEM questionnaire",
+   "* Bell's disability score 20-70%",
+   "* WHO performance score of 0 before initial SARS-CoV-2 infection"
+  ],
+  "exc": [],
+  "n_chars": 256
+ },
+ "NCT07317401": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Established diagnosis of Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS) according to the International Consensus Criteria (ICC)"
+  ],
+  "exc": [],
+  "n_chars": 161
+ },
+ "NCT07374562": {
+  "inc": [],
+  "exc": [
+   "* Prior diagnosis of myalgic encephalomyelitis (ME) or fibromyalgia"
+  ],
+  "n_chars": 67
+ },
+ "NCT07388550": {
+  "inc": [],
+  "exc": [
+   "* Any premorbid medical condition that would potentially cause fatigue and exercise intolerance. This includes many chronic medical diseases, such as congestive heart failure, coronary artery disease, chronic obstructive pulmonary disease, severe arthritis, uncontrolled asthma, renal failure, fibromyalgia, and ME/CFS.",
+   "* Prior treatment for PASC with immunomodulatory therapies such as check point inhibitors which in the opinion of the investigators could impact the outcome of this study."
+  ],
+  "n_chars": 490
+ },
+ "NCT07397130": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Attending the Pulmonology Clinic and/or the Medical Rehabilitation Clinic at Persahabatan Hospital."
+  ],
+  "exc": [],
+  "n_chars": 120
+ },
+ "NCT07468604": {
+  "inc": [],
+  "exc": [
+   "2. Pre-existing autonomic dysfunction (e.g. POTS, IST, and CRPS) prior to COVID-19"
+  ],
+  "n_chars": 82
+ },
+ "NCT07523113": {
+  "inc": [],
+  "exc": [
+   "* diagnosis of postural orthostatic tachycardia syndrome (POTS) by a healthcare provider"
+  ],
+  "n_chars": 88
+ },
+ "NCT07567274": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* Inclusion Criteria:",
+   "Bothersome tinnitus defined by a Tinnitus Handicap Inventory (THI) score \u2265 20 at screening.",
+   "Documented history of post-acute sequelae of SARS-CoV-2 (PASC, long COVID) or post-COVID-19 vaccine injury, with tinnitus onset or clear worsening temporally associated with that event.",
+   "Able to complete telemedicine visits and electronic questionnaires in English and to attend a baseline in-person otolaryngology (ENT) evaluation."
+  ],
+  "exc": [],
+  "n_chars": 461
+ },
+ "NCT07597902": {
+  "inc": [],
+  "exc": [
+   "* Currently meeting criteria for ME/CFS at the pre-screening or screening visit, or a prior confirmed diagnosis of ME/CFS within the last 5 years. This may be determined as part of the initial screening call or visit."
+  ],
+  "n_chars": 217
+ },
+ "NCT07600320": {
+  "inc": [
+   "IncInclusion Criteria:",
+   "In order to be eligible to participate in this study, an individual must meet all of the following criteria:",
+   "* Experiencing symptoms of at least self-reported mild cognitive impairment associated with a confirmed diagnosis of a condition such as Long COVID, Traumatic Brain Injury, other Acquired Brain Injuries, and other neurodegenerative diagnoses including but not limited to Alzheimer's disease"
+  ],
+  "exc": [],
+  "n_chars": 420
+ },
+ "NCT07661862": {
+  "inc": [],
+  "exc": [
+   "* History of Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS)"
+  ],
+  "n_chars": 72
+ },
+ "NCT07694232": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* A medical diagnosis of long COVID (diagnosis by a healthcare professional, documentation from an NHS long COVID clinic, or equivalent formal medical verification)",
+   "* At least one recognized long COVID symptom according to NHS criteria"
+  ],
+  "exc": [],
+  "n_chars": 253
+ },
+ "NCT07709234": {
+  "inc": [],
+  "exc": [
+   "* Pre-existing conditions associated with chronic fatigue or cognitive impairment prior to SARS-CoV-2 infection, such as fibromyalgia, chronic fatigue syndrome, or multiple sclerosis."
+  ],
+  "n_chars": 183
+ },
+ "NCT07722000": {
+  "inc": [],
+  "exc": [
+   "* Patients with chronic fatigue syndrome, fibromyalgia, or other pre-existing fatigue-related disorders diagnosed prior to SARS-CoV-2 infection."
+  ],
+  "n_chars": 144
+ },
+ "NCT07724834": {
+  "inc": [],
+  "exc": [
+   "* Pre-infection history of chronic fatigue syndrome or other fatigue syndromes that are due to associated diseases (e.g., cancer, autoimmune diseases \\[patients with a preexcisting Hashimoto thyroiditis and/or fibromyalgia without fatigue syndromes can be included\\])"
+  ],
+  "n_chars": 267
+ },
+ "NCT07745699": {
+  "inc": [
+   "Inclusion Criteria:",
+   "Suspected, probable, or confirmed SARS-CoV-2 infection as defined by the Pan American Health Organization",
+   "Long COVID diagnosed via structured clinical interview, consistent with the World Health Organization clinical case definition and the National Academies of Sciences, Engineering, and Medicine (2024) definition",
+   "Physician-confirmed diagnosis of post-infectious dysautonomia and ME/CFS; OR self-reported dysautonomia symptoms with a Malm\u00f6 POTS Score Assessment (MAPS) score greater than 40",
+   "Met the National Academy of Medicine diagnostic criteria for ME/CFS"
+  ],
+  "exc": [],
+  "n_chars": 577
+ },
+ "NCT07798570": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* participation in the therapy groups of the PCS outpatient clinic at UKSH Campus Kiel."
+  ],
+  "exc": [],
+  "n_chars": 106
+ },
+ "NCT07899346": {
+  "inc": [],
+  "exc": [
+   "2. Has any pre-existing disease, condition, or disorder that is associated with symptoms that overlap or could confound the evaluation of LC or PVS (e.g., fatigue, pain, cognitive impairment, dysautonomia, exercise intolerance), including but not limited to, myalgic encephalomyelitis/chronic fatigue syndrome, post-treatment Lyme disease, fibromyalgia, autonomic disorders (e.g., postural orthostatic tachycardia syndrome), disorders affecting cognitive function, primary sleep disorders, or other conditions that, in the opinion of the Investigator, could confound the results obtained from clinical activity evaluations."
+  ],
+  "n_chars": 623
+ },
+ "NCT07925944": {
+  "inc": [
+   "Inclusion Criteria:",
+   "* ME/CFS syndrome (confirmed by a medical diagnosis)"
+  ],
+  "exc": [],
+  "n_chars": 71
+ },
+ "NCT07947901": {
+  "inc": [],
+  "exc": [
+   "8. Clinical diagnosis of ME/CFS, autonomic dysfunction, or other infection-associated chronic conditions with an onset prior to the qualifying SARS-CoV-2 infection.",
+   "20. Diagnosed in the 3 months prior to randomization with a new medical condition,\\*a other than Long COVID, causing new or worsening fatigue that is unresolved at time of randomization.",
+   "25. Any other Long COVID symptoms besides the primary symptoms of interest that, in the judgment of a site investigator, present as their primary/predominant symptom."
+  ],
+  "n_chars": 516
+ },
+ "NCT07958028": {
+  "inc": [],
+  "exc": [
+   "5. Use of a GLP 1 RA to treat Long COVID for \\>/= 8 weeks duration in the 6 months before informed consent",
+   "21. Person with clinical diagnosis of Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS), autonomic dysfunction, or other infection-associated chronic conditions with an onset prior to the qualifying SARS-CoV 2 infection or COVID 19 illness."
+  ],
+  "n_chars": 356
+ }
+}

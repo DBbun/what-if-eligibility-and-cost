@@ -1,0 +1,15 @@
+NCT06404073 | Long COVID | RECOVER-ENERGIZE Platform Protocol_Appendix B (Structured Pacing (PEM))
+
+• See NCT06404047 for RECOVER-ENERGIZE: Platform Protocol level inclusion and exclusion criteria which applies to this appendix
+
+Additional Appendix B (Structured Pacing (PEM)) Level Inclusion Criteria:
+
+1. Participant identifies new PEM following a SARS-CoV-2 infection that has persisted for at least 12 weeks and is still present at the time of consent
+2. Score of 2 or greater for both frequency and severity for any of the first 5 questions on the Screening mDSQ-PEM AND Answer of YES to either item 7 or 8 on Screening mDSQ-PEM, and response of \>14 h in item 9.
+
+or Score of 3 or greater on any severity question(regardless) and answer of YES to either item 7 or 8 on the Screening mDSQ-PEM, and response of \>14h in item 9.
+
+Additional Appendix B (Structured Pacing (PEM)) Level Exclusion Criteria:
+
+1. Inability to attend in-person screening visit or participate in weekly visits (in-person \[≥ 1\] and remote)
+2. Participant was previously enrolled in Appendix A of this protocol and has NOT completed the full study follow-up period of Appendix A

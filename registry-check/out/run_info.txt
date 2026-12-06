@@ -1,0 +1,8 @@
+Pulled 2026-12-03 08:58 from https://clinicaltrials.gov/api/v2/studies (interventional studies only)
+Trials kept: 610
+Start-date floors: {"Lyme": "1990-01-01", "Long COVID": "2020-01-01", "ME/CFS": "2015-01-01"}
+Queries: {
+ "Lyme": "\"Lyme disease\" OR \"Lyme borreliosis\" OR \"post-treatment Lyme\" OR PTLDS OR \"chronic Lyme\" OR \"persistent Lyme\"",
+ "Long COVID": "\"long COVID\" OR \"post-acute COVID-19 syndrome\" OR \"post-COVID condition\" OR PASC OR \"post-COVID-19 condition\"",
+ "ME/CFS": "\"myalgic encephalomyelitis\" OR \"chronic fatigue syndrome\" OR ME/CFS OR \"systemic exertion intolerance\""
+}

@@ -1,0 +1,15 @@
+NCT07363655 | ME/CFS | Effects of a Rehabilitation Programme Focused on Energy Management in People With Myalgic Encephalomyelitis / Chronic Fatigue Syndrome
+
+Inclusion Criteria:
+
+* Portuguese-speaking individuals with age of 18 years or older;
+* Individuals with official residence in Portugal;
+* An official diagnosis of ME/CFS based on the NICE guidelines;
+* A Chalder's Fatigue Questionnaire (CFQ) score higher than 18 points.
+
+Exclusion Criteria:
+
+* Individuals without official residence in Portugal;
+* Patients without a diagnosis of ME/CFS;
+* Patients with a diagnosis of ME/CFS whose case definitions used was not known;
+* Patients without a diagnosis of ME/CFS who had previously participated in any kind of rehabilitation programme, including pacing therapy, cognitive behavioural therapy or graded-exercise therapy.

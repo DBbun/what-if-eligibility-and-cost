@@ -1,0 +1,21 @@
+NCT04842448 | Long COVID | Safety and Efficacy of Hyperbaric Oxygen Therapy for Long COVID Syndrome
+
+Inclusion Criteria:
+
+1. Aged 18-60 years
+2. Healthy or mild systemic disease (ASA 1-2) prior to COVID-19
+3. Symptoms consistent with Long COVID for at least 12 weeks
+4. Diagnosed with Long COVID, PACS, PCS (ICD-10 U09.9)
+5. Working or studying prior to COVID-19
+6. Documented informed consent according to GCP and national regulations
+
+Exclusion Criteria:
+
+1. Known pregnancy or positive pregnancy test in women of childbearing age
+2. ASA 3 or more from other cause than Long COVID
+3. Score above 70 in RAND-36 Role Limitation Physical Health (RP) or Physical Functioning (PF)
+4. Diabetes
+5. Diagnosed with hypertension prior to COVID-19
+6. Contraindication for hyperbaric oxygen treatment according to local guidelines
+7. Participation or recent participation in a clinical trial with an investigational product
+8. Mental inability, reluctance or language difficulties that result in difficulty understanding the meaning of study participation

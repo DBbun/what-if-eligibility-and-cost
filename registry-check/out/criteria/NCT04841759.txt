@@ -1,0 +1,12 @@
+NCT04841759 | Long COVID | The Effects of a Multi-factorial Rehabilitation Program for Healthcare Workers Suffering From Post-COVID-19 Fatigue Syndrome
+
+Inclusion Criteria:
+
+* Employees of the Medical University of Vienna, Austria or the General Hospital of Vienna, Austria
+* survived COVID-19 infection
+
+Exclusion Criteria:
+
+* acute COVID-19 infection
+* serious, uncontrolled diseases of the cardiovascular system
+* insufficient language skills to complete the study requirements

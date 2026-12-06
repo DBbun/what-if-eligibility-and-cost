@@ -1,0 +1,22 @@
+NCT05126511 | Long COVID | Effects of Cranial Electrotherapy Stimulation on Anxiety of Patients After COVID-19
+
+Inclusion Criteria:
+
+Group with anxiety:
+
+* high Beck Anxiety Inventory Score
+* ≥18 years
+* post SARS-CoV-2 infection
+* written consent
+
+Group without anxiety:
+
+* low Beck Anxiety Inventory Score
+* ≥18 years
+* post SARS-CoV-2 infection
+* written consent
+
+Exclusion Criteria:
+
+* acitve implants (cardiac pacemaker,...)
+* pregnancy, lactation period

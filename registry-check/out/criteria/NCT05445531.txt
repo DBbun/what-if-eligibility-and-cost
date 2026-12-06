@@ -1,0 +1,71 @@
+NCT05445531 | Long COVID | Low-field Magnetic Resonance Imaging in Pediatric Post Covid-19
+
+Control arm:
+
+Inclusion Criteria:
+
+* Proof of SARS-CoV-2 infection and at least 2/3 times complete vaccination before infection (at least 14 days) (complete vaccination status according to German recommendations)
+* Long Covid criteria not met according to AWMF S1 guideline
+
+Exclusion Criteria:
+
+* Acute SARS-CoV-2 infection and need for isolation
+* Necessary quarantine
+* Pregnancy, lactation
+* Indication of acute infection
+* Known pleural or pericardial effusion
+* Critical condition (need for respiratory support, ventilation, oxygen administration, shock, symptomatic heart failure)
+* Marked thoracic deformities
+* Previous lung surgery
+* Injuries that do not allow for physical stress testing
+* Refusal of MRI imaging
+* General contraindications to MRI examinations (e.g., electrical implants such as pacemakers or perfusion pumps, etc.)
+* History, clinical, or other suspicion of pulmonary disease
+* Current respiratory infection/symptomatology
+* Pain leading to respiratory limitation
+* Inhaled therapy (e.g., steroids or beta-mimetics)
+* Immunosuppression
+* Any condition that may lead to respiratory limitation (e.g., pain disorder)
+* Obesity (\>97% of age percentile)
+
+Recovered arm:
+
+Inclusion Criteria:
+
+* Positive SARS-CoV-2 infection confirmed by PCR
+* Long Covid criteria not met according to AWMF S1 guideline
+
+Exclusion Criteria:
+
+* Acute SARS-CoV-2 infection and need for isolation
+* Necessary quarantine
+* Pregnancy, lactation
+* Indication of acute infection
+* Known pleural or pericardial effusion
+* Critical condition (need for respiratory support, ventilation, oxygen administration, shock, symptomatic heart failure)
+* Marked thoracic deformities
+* Previous lung surgery
+* Injuries that do not allow for physical stress testing
+* Refusal of MRI imaging
+* General contraindications to MRI examinations (e.g., electrical implants such as pacemakers or perfusion pumps, etc.)
+
+Long Covid arm:
+
+Inclusion Criteria:
+
+* Positive SARS-CoV-2 infection confirmed by PCR
+* Long Covid criteria according to AWMF S1 guideline fulfilled
+
+Exclusion Criteria:
+
+* Acute SARS-CoV-2 infection and need for isolation
+* Necessary quarantine
+* Pregnancy, lactation
+* Indication of acute infection
+* Known pleural or pericardial effusion
+* Critical condition (need for respiratory support, ventilation, oxygen administration, shock, symptomatic heart failure)
+* Marked thoracic deformities
+* Previous lung surgery
+* Injuries that do not allow for physical stress testing
+* Refusal of MRI imaging
+* General contraindications to MRI examinations (e.g., electrical implants such as pacemakers or perfusion pumps, etc.)

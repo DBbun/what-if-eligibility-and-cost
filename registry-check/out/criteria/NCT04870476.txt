@@ -1,0 +1,19 @@
+NCT04870476 | ME/CFS | Feasibility and Acceptability of the Internet-delivered Treatment "One Step at the Time" for Bodily Distress Syndrome
+
+Inclusion Criteria:
+
+1. Meet the diagnostic criteria for Bodily distress syndrome (BDS) with 2-3 of 4 symptom clusters
+2. Moderate impact on daily life (self-reliant at home, can participate in activities outside the home)
+3. Symptoms lasting for at least 6 months
+4. 18-60 years at the time of inclusion
+5. Previous stable educational or occupational attachment until at least 2 years prior to enrollment and expecting to return to occupational or educational activity
+6. Motivation and time to participate in a psychological treatment program for treatment of BDS
+7. IT skills and access to internet and computer/tablet
+8. Willingness to engage in working with illness perception and behavioral change
+
+Exclusion Criteria:
+
+1. Presence of other physical condition if the symptoms of this condition can not clearly be separated from symptoms of BDS or the condition is unstable/untreated
+2. Current moderate or severe psychiatric disorder that substantially impacts daily life or demands special, individualized treatment, or clinical suspicion hereof, e.g. treatment-demanding depression or personality disorder
+3. Current continuous treatment with opioids and drugs with opioid-like properties
+4. Previous psychological treatment targeting BDS

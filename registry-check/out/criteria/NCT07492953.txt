@@ -1,0 +1,19 @@
+NCT07492953 | Long COVID | Using Enhanced External Counterpulsation to Recover Cardiovascular Function for Patient of Chronic Diseases
+
+Inclusion Criteria:
+
+* Age ≥ 20 years
+* Eligible for follow-up ≥3 months
+* A confirmed history of COVID-19 (via PCR or antigen test)
+* Post-COVID-19 with persistent symptoms ( fatigue, exercise intolerance, dyspnea on exertion, and/or cognitive difficulties) for ≥3 months
+
+Exclusion Criteria:
+
+* Severe peripheral arterial disease or limb ischemia
+* Active deep vein thrombosis
+* Aortic valve regurgitation,
+* Aortic aneurysm requiring surgical repair
+* Pregnancy
+* Other serious cardiovascular conditions contraindicating EECP
+* Unable to ambulate
+* Severe neurocognitive impairment precluding consent or cooperation.

@@ -1,0 +1,14 @@
+NCT06739720 | ME/CFS | RCT of Efficacy and Safety of CP003 on CFS/ME or Post COVID-19 Fatigue
+
+Inclusion Criteria:
+
+* Meet the Fukuda diagnostic definition of CFS/ME or have persisting fatigue after the infection of SARS-CoV-2
+* Are able to complete a 6-week course of intervention;
+* Able to complete the online validated fatigue surveys.
+
+Exclusion Criteria:
+
+* Have participated in any type of complements or herbal medicine within the past six months;
+* Have serious medical conditions that might limit their participation in this intervention;
+* Diagnosed with acute inflammation;
+* Are pregnant or are planning a pregnancy in the next 3 months.

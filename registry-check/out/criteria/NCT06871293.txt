@@ -1,0 +1,26 @@
+NCT06871293 | Long COVID | Evaluating the Impact of a Functional and Cognitive Strategy in Patients With Long Covid-19
+
+Inclusion Criteria:
+
+* Covid-19 confirmed.
+* History of arterial hypertension or diabetes mellitus before entering the institutional registries of the FCI-IC or HOMIL, institutional registries of the FCI-IC or HOMIL or before having the diagnosis of SARSCoV-2 infection.
+* Persistence of two or more concurrent symptoms, related to Covid-19 prologue, for at least 4 weeks (persistent, intermittent, or intermittent).
+* At least one of these symptoms must have an impact on activities of daily living. They can be physical (fatigue, dyspnea, myalgias, arthralgias) or neuropsychiatric (cognitive, sleep and emotional alterations).
+* Symptoms unexplained by underlying disease or other condition concomitant with SARS-CoV-2 infection. SARS-CoV-2 infection (determined by prior medical history review and participant interview).
+
+participant interview).
+
+\- Ability to read and attend functional and cognitive rehabilitation sessions or to receive the with evidence-based informational messages.
+
+Exclusion Criteria:
+
+* Age \>80 years.
+* Severely advanced baseline comorbidities prior to SARS-CoV-2 infection.
+* Presence of chronic respiratory disease (partial or permanent supplemental oxygen use), cardiac failure (LVEF\<40%) or advanced renal disease (GFR\<30%).
+
+heart failure (LVEF\<40%) or advanced renal disease (GFR\<30).
+
+* Two hospitalizations in the year prior to admission to the institutional registries of the FCI-IC and the HOMIL for the patient's underlying disease.
+* Dependence on a caregiver.
+* Orthopedic or cardiopulmonary problems that contraindicate the performance of aerobic exercise.
+* Neuropsychiatric or cognitive limitations that limit understanding or following commands and performing attention exercises.

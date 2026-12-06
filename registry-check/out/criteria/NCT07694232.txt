@@ -1,0 +1,19 @@
+NCT07694232 | Long COVID | A Pilot Randomized Controlled Trial of Homeopathic Treatment for Long COVID
+
+Inclusion Criteria:
+
+* Adults who experienced acute COVID-19 at least 12 weeks ago
+* A medical diagnosis of long COVID (diagnosis by a healthcare professional, documentation from an NHS long COVID clinic, or equivalent formal medical verification)
+* At least one recognized long COVID symptom according to NHS criteria
+* Agreement to be contacted again and interest in participating in research.
+
+Exclusion Criteria:
+
+* Those who have not had acute COVID-19
+* Those who have not received a medical diagnosis of long COVID
+* Those not currently experiencing symptoms (MYMOP average score 1 or less)
+* Inability to give informed consent
+* Inability to complete online forms and receive zoom calls
+* Those currently under homeopathic treatment
+* Those who have started a new medication or treatment for long COVID within the past month
+* Those suffering from life threatening conditions

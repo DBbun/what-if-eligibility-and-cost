@@ -1,0 +1,21 @@
+NCT07316127 | Long COVID | Immunoadsorption in Autoimmune Long COVID
+
+Inclusion Criteria:
+
+* Long COVID based on the WHO-criteria
+* PEM according to the DSQ-PEM
+* BELL's functionality score 20-70%
+* Good health prior to the long COVID diagnosis (WHO performance score 0)
+
+Exclusion Criteria:
+
+* Medical history of clinically significant respiratory- or cardiovascular disease
+* Prior interventional cardiac procedure within 3 months prior to randomization
+* Active immunosuppresive treatment for systemic autoimmune disorders
+* Diabetes type 1
+* Solid organ malignancy in the last 5 years
+* Active psychiatric disorder currently under treatment by a psychiatrist
+* BMI \> 35
+* Pre-existing fatigue
+* Poor performance score prior to the long COVID diagnosis (WHO performance \>0)
+* Pregnancy or breastfeeding

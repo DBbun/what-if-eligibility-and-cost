@@ -1,0 +1,17 @@
+NCT06074848 | Long COVID | tDCS in the Management of Post-COVID Disorders
+
+Inclusion Criteria:
+
+* Long COVID-19 (\>3 months)
+* The presence of at least one of the following symptoms, after diagnosed SARS-COV-2 infection:
+
+Persistent pain Fatigue Depressed mood Cognitive impairment
+
+Exclusion Criteria:
+
+* Hemodynamic instability
+* Historic of use or abuse of drugs or alcohol
+* Use of medications that may interfere with the study results (anti-inflammatories and antibiotics)
+* Metallic implant in skull and face
+* Implant in the central nervous system
+* Pacemaker

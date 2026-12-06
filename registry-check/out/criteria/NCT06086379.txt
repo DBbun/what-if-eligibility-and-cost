@@ -1,0 +1,14 @@
+NCT06086379 | Long COVID | Cognitive Rehabilitation Therapy for COVID-19
+
+Inclusion Criteria:
+
+* Veterans \> 18 years old who are able to provide informed consent
+* Prior participation in SF Parent Study or LA Parent Study
+* Report of cognitive symptoms that Veteran attributes to COVID-19 infection
+
+Exclusion Criteria:
+
+* Current substance abuse disorder, psychotic disorder, dementia, etc.
+* History of moderate to severe brain injury with loss of consciousness \> 30 minutes
+* Auditory or visual impairments that would prevent the ability to participate in assessment procedures
+* Invalid performance on one or more embedded performance validity tests (PVTs)

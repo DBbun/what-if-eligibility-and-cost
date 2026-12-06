@@ -1,0 +1,17 @@
+NCT05238415 | Long COVID | ASAP - Assisted Immediate Augmented Post-/Long-COVID Plan for Patients Infected With COVID-19
+
+Inclusion Criteria:
+
+* All people who are resident in Bavaria can participate in the intervention and control group. In the comparison group all people who live and work in Germany can take part
+* working age
+* ability to participate in surveys (e.g., sufficient German language skills)
+* willingness to participate in outpatient or (partially) inpatient therapy
+* ability to undergo rehabilitation if necessary, and a telephone and Internet connection
+* suspicion of post-/long-COVID
+
+Exclusion Criteria:
+
+* Contraindications regarding physical exercise,
+* not being of age,
+* illiteracy
+* massively limited cognitive abilities (linguistic components of the digital offerings must be able to be used and questionnaires completed or interviews participated in)

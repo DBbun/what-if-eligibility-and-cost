@@ -1,0 +1,22 @@
+NCT04938687 | Lyme | Effect of Auricular Vagal Nerve Electrical Stimulation on Post-Treatment Lyme Disease Syndrome
+
+Inclusion Criteria:
+
+1. Adults of all genders ≥ 18 years
+2. History of Lyme disease treated with antibiotics, and current PTLDS diagnosed by a physician
+3. Evidence of past B. burgdorferi infection based on positive results from both enzyme immunoassay and Western blot testing.
+4. Ability to provide informed consent,
+5. willing to maintain current PTLDS treatment regimen during participation in the study (if on long-term antibiotics or supplements for PTLDS management).
+
+Exclusion Criteria:
+
+1. History of other neurological disorder that in the judgement of the investigator could interfere with the treatment or the interpretation of the results (e.g., epilepsy, history of stroke, tumor, brain tissue damaging pathologies etc.).
+2. Current psychotic disorder (e.g., schizophrenia).
+3. Current acute illness or infection (e.g. cold or flu).
+4. Current or past history of psychiatric illness; PTSD, depression and anxiety are exclusion criteria only if the conditions are so severe as to have required hospitalization in the past 5 years.
+5. History of recurrent vaso-vagal syncope
+6. Bradycardia defined as resting heart rate \<50bpm
+7. Implanted electronic device (e.g., pacemaker, neurostimulator)
+8. Use of immunosuppressive medication such as prednisone, TNF medications within 2 weeks of the visit or anticipated use during the study.
+9. Current use of anti-inflammatory steroid use.
+10. Pregnancy

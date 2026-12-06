@@ -1,0 +1,30 @@
+NCT03674541 | ME/CFS | The Exercise Response to Pharmacologic Cholinergic Stimulation in Myalgic Encephalomyelitis / Chronic Fatigue Syndrome
+
+Inclusion Criteria:
+
+* Meets the Institute of Medicine (IOM) criteria for ME/CFS
+* Completing the clinically indicated invasive cardiopulmonary exercise test (iCPET)
+
+Exclusion Criteria:
+
+* Obesity (BMI \> 30 kg/m2)
+* Non-controlled asthma
+* Anemia (Hb \< 10 g/dl)
+* Active or treated cancer
+* History of interstitial lung disease (ILD)
+* Chronic obstructive pulmonary disease (COPD)
+* Pulmonary hypertension (PH)
+* Congestive heart failure (CHF)
+* Active arrhythmias
+* Valvular heart disease
+* Coronary artery disease (CAD)
+* Other conditions that could predict a limitation or not completion of the study.
+* Pregnancy
+* Submaximal testing in clinically indicated iCPET
+* Pulmonary mechanical limitation to exercise in clinically indicated iCPET.
+* Pulmonary arterial hypertension in clinically indicated iCPET.
+* Pulmonary venous hypertension in clinically indicated iCPET.
+* Exercise induced pulmonary arterial hypertension in clinically indicated iCPET.
+* Exercise induced pulmonary venous hypertension in clinically indicated iCPET.
+* Persistent hypotension during or after the clinically indicated iCPET.
+* Refractory arrhythmia during or after the clinically indicated level 3 CPET.

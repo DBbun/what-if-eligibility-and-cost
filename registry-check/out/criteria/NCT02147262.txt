@@ -1,0 +1,9 @@
+NCT02147262 | Lyme | Laboratory Characteristics in Chronic Atrophic Acrodermatitis
+
+Inclusion Criteria:
+
+* chronic atrophic dermatitis in patients \>18 years
+
+Exclusion Criteria:
+
+* none

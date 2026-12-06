@@ -1,0 +1,23 @@
+NCT07888673 | Long COVID | Transcraneal Magnetic Stimulation for Treatment of Non-nociceptive Pain in Chronic Diseases
+
+Inclusion Criteria:
+
+* Both sexes individuals aged 18 to 75 years diagnosed of these conditions according to scheduled diagnostic and inclusion criteria.
+* Diagnosis of ME will be made according to 2016 Fibromyalgia diagnostic criteria (see Supplementary Appendix B, Supplemental Digital Content
+
+  1, https://links.lww.com/PHM/B78 ).
+* Patients with ME should have an score of 4/10 or greater in visual analog scale-pain and under stable treatment (any kind of treatment including pharmacotherapy, physical therapy, psychotherapy, interventional pain treatments) for at least last 3 months.
+* Hemi paresis due to stroke, with diagnostic criteria for cerebral infarction and cerebral haemorrhage, confirmed by cranial CT or MRI affecting unilateral cerebral hemisphere;
+* Stable vital signs, clear consciousness, and willingness to cooperate.
+
+Exclusion Criteria:
+
+* History of seizures (epilepsy)
+* Metallic (foreign or implanted) objects in the skull or soft cranial tissues.
+* Pronounced tattoos in the region of the head.
+* Implanted deep brain stimulators or other intracranial implants.
+* Cardiac pacemaker or defibrilator
+* Other serious physical illness and other psychiatric comorbidities beside major depression and borderline personality disorder.
+* Moreover, patients with acute suicidality (MADRS score \&gt; 4 for question 10)
+* Tinnitus, pregnancy, claustrophobia, current or previous treatment with electroconvulsive therapy or vagus nerve stimulation are not eligible.
+* Patients taking anti-epileptic medication including will be also excluded as well as, patients under legal guardianship with reservation of consent.

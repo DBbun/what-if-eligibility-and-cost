@@ -1,0 +1,11 @@
+NCT05494424 | Long COVID | Cognitive Rehabilitation in Post-COVID-19 Condition
+
+Inclusion Criteria:
+
+* history of laboratory- or home-test confirmed, SARS-CoV-2 infection
+* perceived cognitive difficulties (attention, memory, EF) affecting everyday functioning that have lasted for at least two months and that cannot be explained by an alternative diagnosis
+* age between 18-65 years
+
+Exclusion Criteria:
+
+* ongoing alcohol- or substance abuse, premorbid insult and/or comorbid neurological disease, severe neurocognitive problems interfering with the capacity to participate, sensory disorders biasing cognitive assessment, psychotic disorders, lack of proficiency in Norwegian, and being previously enrolled in a GMT trial.

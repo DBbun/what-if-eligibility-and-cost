@@ -1,0 +1,18 @@
+NCT07798570 | Long COVID | Observational Study With CICR-NAM as a Food for Special Medicinal Purposes in Post-COVID Syndrome (PCS)
+
+Inclusion Criteria:
+
+* all sexes;
+* minimum age 18 years; no upper age limit;
+* post-COVID syndrome (PCS)
+* serum tryptophan \<55 µmol/L (UKSH reference range: 48-109 µmol/L);
+* participation in the therapy groups of the PCS outpatient clinic at UKSH Campus Kiel.
+
+Exclusion Criteria:
+
+* Known allergies or intolerances to any component of CICR-NAM;
+* inability to provide informed consent;
+* pregnancy or breastfeeding;
+* severe comorbid disease (especially renal insufficiency, uncontrolled autoimmune diseases, liver disease, or malignancy);
+* long-term use of higher doses of medications that raise gastric pH (for example proton pump inhibitors, H2 receptor antagonists, or antacids), as an increase in pH toward approximately 7 may cause premature release of nicotinamide from CICR-NAM;
+* use of supplements containing more than 20 mg nicotinamide, nicotinamide riboside, nicotinamide mononucleotide, nicotinic acid, or NAD+ per daily dose.

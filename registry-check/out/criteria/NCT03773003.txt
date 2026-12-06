@@ -1,0 +1,12 @@
+NCT03773003 | ME/CFS | Research for Pathophysiology of Cancer Related Fatigue (CRF) and Chronic Fatigue (CFS/ME)
+
+Inclusion Criteria:
+
+* histologically, cytologically or radiologically confirmed tumor disease
+* indication for chemotherapy
+* Written consent to participation
+
+Exclusion Criteria:
+
+* chronic-inflammatory bowel disease
+* pregnancy

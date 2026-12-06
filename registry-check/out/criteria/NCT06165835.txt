@@ -1,0 +1,13 @@
+NCT06165835 | Long COVID | Study on Post-Acute COVID-19 Syndrome in Improvement of COVID-19 Rehabilitated Patients by Respiratory Training
+
+Inclusion Criteria:
+
+1\. Patients who have recovered from COVID-19
+
+Exclusion Criteria:
+
+1. Have suffered from within one year. Those who have recovered from COVID-19 must present proof of diagnosis, such as a medical certificate or screening results, etc., and ICD10 when seeking medical treatment The diagnostic codes are: U07.1 Confirmed COVID-19 virus infection, U09.0 Severe specific infectious pneumonia (COVID-19), unspecified.
+2. adult, aged 20-90
+3. conscious mind and behavior normal mental state examination (Mini-Mental State Examination, MMSE) score \> 21 points.
+4. Those who can communicate in verbal or non-verbal ways and understand Chinese and Taiwanese.
+5. are willing to participate in the research and agree to accept random machine dispatcher

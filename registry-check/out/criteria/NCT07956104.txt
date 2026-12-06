@@ -1,0 +1,69 @@
+NCT07956104 | Long COVID | cMR for Patients With CIED
+
+Aim 1 Inclusion criteria
+
+1. Male or female 18 years of age or older
+2. Scheduled to undergo or have recently undergone clinical stress perfusion MRI, except in the case of the healthy normal control arm B) who will not be required to have had a clinical indication for cardiac imaging.
+
+Exclusion criteria
+
+1. Contraindications for MR imaging, including a. intracranial clips b. metal implants c. suspected or confirmed metal in eyes
+2. Unstable angina
+3. NYHA Class IV
+4. Contraindications to vasodilator stress testing (evaluated by the attending doctor)
+5. Interval myocardial infarction or revascularization between clinical and research MRI
+6. Pregnancy: Urine pregnancy tests will be offered to women of childbearing age at no cost
+7. Severe claustrophobia
+8. Poor kidney function (eGFR \< 45 mL/min/1.73 m2)
+9. Non-English speaker
+
+Aim 2 Inclusion criteria
+
+1. Male or female 18 years of age or older
+2. Suspected ischemic heart disease
+
+Exclusion criteria
+
+1. Contraindications for MR imaging, including a. intracranial clips b. metal implants c. suspected or confirmed metal in eyes
+2. CIED rated MRI unsafe
+3. Unstable angina
+4. NYHA Class IV
+5. Contraindications to vasodilator stress testing (evaluated by the attending doctor)
+6. Pregnancy: Urine pregnancy tests will be offered to women of childbearing age at no cost
+7. Severe claustrophobia
+8. For patients undergoing research dedicated MRI only, poor kidney function (eGFR \< 45 mL/min/1.73 m2); for patients undergoing clinical MRI, gadolinium injection will be determined clinically.
+9. Non-English speaker
+
+Aim 3 Inclusion criteria
+
+1. Male or female 18 years of age or older
+2. Indicated for prophylactic VT and / or PVC ablation
+
+Exclusion criteria
+
+1. Contraindications for MR imaging, including a. intracranial clips b. metal implants c. suspected or confirmed metal in eyes
+2. Pregnancy
+3. Severe claustrophobia
+4. Non-English speaker
+
+Aim 4 Closed for enrollment
+
+Aim 5 Inclusion criteria
+
+1. Both sexes
+2. All ages 18-65 years old
+3. Caucasian, African American, Hispanic/Latino
+4. PASC with persistent chest pain or healthy controls or asymptomatic COVID survivors
+5. May be co-enrolled in STU00202235 (PI: Daniel Lee, MD)
+
+Exclusion criteria
+
+1. Contraindications for MR imaging, including a. intracranial clips b. metal implants c. suspected or confirmed metal in eyes d. implantable cardiac devices
+2. Pregnancy: Pregnancy tests will be offered to women of childbearing age at no cost to the patient
+3. Severe claustrophobia
+4. History of diabetes
+5. Uncontrolled hypertension requiring ≥ 3 medications
+6. History of severe hyperlipidemia (LDL \> 190 mg/dL)
+7. Chronic kidney disease with GFR \< 45
+8. History of heart disease (CAD, heart failure) prior to COVID infection
+9. Abnormal pulmonary function test or chest X-ray (within 2 month of MRI)

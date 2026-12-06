@@ -1,0 +1,19 @@
+NCT05629897 | Long COVID | Randomised Clinical Trial to Evaluate the Efficacy of an Online Cognitive Rehabilitation Programme (COPERIA-COG) for Patients With Persistent COVID-19
+
+Inclusion Criteria:
+
+1. Age ≥18 and ≤70 years old.
+2. Read and write.
+3. Diagnosis of persistent COVID according to WHO criteria.
+4. The patient reports cognitive dysfunction with self-assessed impact of at least grade 2 on the Post-Covid Functional Status (Chile) (Klok et al., 2020, Lorca et al., 2021).
+5. The patient does not present cognitive dysfunction to a degree equal to or greater than 1.5 SD assessed in the psychology consultation by means of the following instruments: RAVLT Rey Auditory Verbal Learning Test (Schmidt, 1996). Subtests of the Number Key, Symbol Search and Digit Span of the Scale for Measuring Adult and Adolescent Intelligence (WAIS III) (Wechsler, 1999). TMT Stroke Test (Reitan \& Wolfson, 1993). Verbal fluency tests (Benton et al., 1989). In case of scores above 1.5 SD below the normative mean, they will be excluded from the study and referred for treatment to the Brain Injury Unit (Winblad et al., 2004).
+6. Patients with capacity to consent and agree to participate in the study.
+7. Patients who know how to use and have a Smartphone or Tablet and an Internet connection.
+
+Exclusion Criteria:
+
+1. Minors or persons legally incapacitated.
+2. Previous neurological or psychiatric pathology involving neuropsychological compromise.
+3. Active Covid19 infection.
+4. Home oxygen therapy \> 16 hours or home CPAP-BiPAP.
+5. Be undergoing another cognitive rehabilitation process at the time of inclusion.

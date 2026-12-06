@@ -1,0 +1,14 @@
+NCT07140094 | Long COVID | Long-Covid-19 Alleviation Through Learning Mindfulness Study
+
+Inclusion Criteria:
+
+* Age \> or = 18
+* Willing and able to provide informed consent
+* Access to the internet
+* Self-reported history of SARS-CoV-2 infection
+* Current symptoms attributed to PASC by participant or by participant's medical provider; ongoing symptoms that persisted \>= 12 weeks after Covid-19 illness
+
+Exclusion Criteria:
+
+* Participating in another clinical trial of an intervention for PASC symptoms
+* Engaged in a structured MBI

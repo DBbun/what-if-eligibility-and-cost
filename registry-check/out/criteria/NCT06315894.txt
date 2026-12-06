@@ -1,0 +1,16 @@
+NCT06315894 | Long COVID | Supervised Computerized Active Program for People With Post-COVID Syndrome (SuperCAP Study)
+
+Inclusion Criteria:
+
+* Presenting Post-COVID Syndrome, defined as presenting 3 or more symptoms associated with post-COVID condition for at least 3 months.
+* Age of 18-65 years old.
+* Presence of self-reported cognitive complaints associated with post-COVID infection.
+* Positive and favorable attitude on the use of electronic devices.
+* Will to participate in a stimulation program for improvement of cognitive symptoms.
+* Availability of cell phone and computer or tablet with the minimum technical features considered.
+
+Exclusion Criteria:
+
+* Inability to undergo the neuropsychological tests or complementary study assessments.
+* Current participation in a trial or program for improvement of post-COVID symptoms.
+* Any condition that in the opinion of the investigator would make study participation unsafe, complicate interpretation of study outcome data, interfere with achieving the study objectives, or otherwise could impair the subject's ability to complete the study.

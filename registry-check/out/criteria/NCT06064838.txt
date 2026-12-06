@@ -1,0 +1,14 @@
+NCT06064838 | Long COVID | Effects of Cacao Flavonoids in Long COVID-19 Patients (FLALOC)
+
+Inclusion Criteria:
+
+* Post-COVID-19 patients, at least 6 months after symptom onset
+* Chronic fatigue
+
+Exclusion Criteria:
+
+* Allergy or intolerance caused by active ingredients
+* Pregnancy or lactation
+* BMI \>35
+* chronic liver disease
+* chronic kidney disease

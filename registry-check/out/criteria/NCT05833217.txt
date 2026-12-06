@@ -1,0 +1,32 @@
+NCT05833217 | Long COVID | Obesity, Insulin Resistance, and PASC: Persistent SARS-CoV-2
+
+Inclusion Criteria:
+
+* Ages 18 to 80
+* BMI ≥ 25 kg/m2
+* not currently pregnant
+
+Exclusion Criteria:
+
+Arm 2 (Adipose Tissue Biopsy) exclusions include
+
+* pregnancy
+* prior liposuction
+* recent change in weight (\> 2 kg in one month)
+* bleeding disorders
+* anticoagulant use
+
+Arm 3 (healthy controls only) exclusions include patients with
+
+* major organ disease
+* diabetes
+* history of liposuction
+* bariatric surgery
+* eating disorders
+* psychiatric disorders
+* pregnancy or lactation
+* recent change in weight (over the past 12 weeks),
+* use of weight loss medication or oral steroids
+* hematocrit \< 33%
+* fasting glucose \>= 126 mg/dL
+* blood pressure \>160/100 mmHg

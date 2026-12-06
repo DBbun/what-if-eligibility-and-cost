@@ -1,0 +1,26 @@
+NCT05817032 | Long COVID | Effect of Telerehabilitation Practice in Long COVID-19 Patients
+
+Inclusion Criteria:
+
+* COVID-19 survivors
+* Have at least one of the following sequelae:
+* fatigue
+* dyspnea and/or chronic cough
+* joint and/or muscle pain
+* headache
+* insomnia (difficulty sleeping)
+* impaired concentration / memory
+* Willing to take part in the telerehabilitation program regularly during the study
+* Willing to participate in the research and sign the consent form
+
+Exclusion Criteria:
+
+* Unable to use the mobile phone application and zoom meet
+* Unable to come to the hospital for examination or training (if needed)
+* Cognitive impairment (MMSE \<21)
+* Neuromusculoskeletal disorder which will affect rehabilitation interventions
+* Severe chronic lung disease
+* Severe heart disease (Grade III-IV from the New York Heart Association)
+* Chronic kidney disorders
+* Malignancy
+* Severe autoimmune disease

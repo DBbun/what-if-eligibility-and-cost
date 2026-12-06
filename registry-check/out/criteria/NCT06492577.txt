@@ -1,0 +1,17 @@
+NCT06492577 | Long COVID | Combined Pulmonary Rehabilitation and PMR for Long-Term COVID-19 Symptoms: A RCT
+
+Inclusion Criteria:
+
+* Confirmed diagnosis of COVID-19 through documented positive PCR or antibody tests.
+* Persistent long-COVID-19 symptoms, specifically moderate or severe dyspnea and fatigue, lasting for at least three months post-infection.
+* Adults aged between 18 and 75 years.
+* Stable medical condition with no recent exacerbations or hospital admissions for other conditions in the past three months.
+
+Exclusion Criteria:
+
+* Severe comorbid conditions such as moderate to severe heart disease, severe ischemic or hemorrhagic stroke, neurodegenerative diseases, or severe acute illnesses.
+* Major surgery or hospitalization for severe conditions within the past six months.
+* Severe cognitive or psychiatric disorders, determined through comprehensive cognitive and psychiatric evaluations.
+* Active respiratory infections or immunocompromised status.
+* Severe mobility impairments or chronic pain that could limit participation in rehabilitation exercises.
+* High alcohol intake or substance abuse.

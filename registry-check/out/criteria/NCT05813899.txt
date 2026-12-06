@@ -1,0 +1,17 @@
+NCT05813899 | Long COVID | Efficacy of Lactobacillus Paracasei PS23 for Patients With Post-COVID-19 Syndrome
+
+Inclusion Criteria:
+
+1. Aged above 20 years old and below 65 years old.
+2. Those who consciously have long COVID-19 symptoms or actively respond to website advertisements to express interest in participating in this clinical researcher.
+3. Those who received the confirmation SMS or the COVID-19 rapid test positive 4 weeks ago.
+
+Exclusion Criteria:
+
+1. Have taken antibiotics within one month or are receiving antibiotic treatment.
+2. Have taken probiotic products have been used within two weeks (excluding yogurt, yogurt, Yakult and other related foods).
+3. Cancer or immunocompromised patients undergoing treatment.
+4. Those who are allergic to lactic acid bacteria products.
+5. Diagnosed with dementia before being diagnosed with COVID-19.
+6. Prior to or currently taking medication for acute or psychiatric illness prior to the diagnosis of COVID-19.
+7. The investigator judges that it is not suitable to participate in the researcher.

@@ -1,0 +1,22 @@
+NCT06635928 | ME/CFS | Bright Light Therapy in ME/CFS Patients
+
+Inclusion Criteria:
+
+* diagnosis of ME/CFS according to the IOM (IOM, 2015)
+* Chalder Fatigue Score of ≥ 18 points (Likert scoring)
+* age 18-60 years;
+* ability to give informed consent.
+
+Exclusion Criteria:
+
+* Comorbidities explaining current fatigue symptoms such as sleep-wake disorders (narcolepsy, sleep apnea, periodic limb movements during sleep and irregular sleep-wake-rhythm), untreated hypothyroidism and iatrogenic conditions such as side effects of medication.
+* Previous treatment with BLT (\&gt; 10.000 lux) for a duration of \&gt;2 weeks.
+* Previously diagnosed medical conditions such as malignancies and hepatitis B or C virus infection.
+* Any past or current diagnosis of bipolar affective disorder; schizophrenia; dementias of any subtype; anorexia nervosa; or bulimia nervosa.
+* Alcohol or other substance abuse disorders within 2 years before the onset of the chronic fatigue and at any time afterward.
+* Severe obesity as defined by a body mass index equal to or greater than 45.
+* Medication use interacting with the circadian rhythm such as regular intake of sleeping pills, sleep-inducing antidepressant medication, and immunosuppressive medication.
+* \&gt;20 points in the HDRS-17
+* \&gt;10 points in GAD-7 in the psychiatric screening process
+* Pregnancy
+* Change in regimen of ongoing treatment with antidepressants or stimulants within 4 weeks before study inclusion

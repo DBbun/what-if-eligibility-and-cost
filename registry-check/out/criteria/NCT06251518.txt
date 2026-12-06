@@ -1,0 +1,18 @@
+NCT06251518 | Long COVID | Investigating the Effectiveness of Vimida
+
+Inclusion Criteria:
+
+* male, female or non-binary
+* age ≥ 18
+* diagnosis of post-COVID-19 fatigue (ICD-10 U09.9 in conjunction with G93.3), secured via a telemedical visit
+* ≥ 3 months since COVID-19 infection that preceded fatigue symptoms
+* elevated levels of fatigue: cut-off of ≥ 16 on the CFQ-11
+* stable treatment in the past 30 days
+* consent to participation
+* sufficient knowledge of the German language
+
+Exclusion Criteria:
+
+* plans to change treatment in the upcoming 3 months
+* known somatic or psychiatric condition that can explain the fatigue (e.g., cancer, multiple sclerosis, severe depression)
+* current participation in a multidisciplinary rehabilitation program aimed at ameliorating the consequences of COVID-19

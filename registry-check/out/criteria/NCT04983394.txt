@@ -1,0 +1,15 @@
+NCT04983394 | Long COVID | The Effect of Virtual Reality Exercises on Patients With Post-COVID-19 Condition
+
+Inclusion Criteria:
+
+* diagnosed with COVID-19 by polymerase chain reaction from an oropharyngeal or nasopharyngeal swab sample more than 90 days ago, and who had PCC symptoms for at least eight weeks
+
+Exclusion Criteria:
+
+* have been hospitalized due to COVID-19,
+* have developed pneumonia or organ failure findings.
+* have had an acute myocardial infarction in the last 2 years,
+* have cardiovascular system disease such as uncontrolled hypertension, arrhythmia, aneurysm, cardiac failure,
+* have undergone fracture or orthopedic surgery in the last 2 years,
+* have a known chronic respiratory system disease,
+* have widespread pain such as fibromyalgia syndrome

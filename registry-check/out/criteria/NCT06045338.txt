@@ -1,0 +1,19 @@
+NCT06045338 | Long COVID | Mind Body Intervention for Long COVID-19
+
+Inclusion Criteria:
+
+1. Adult (≥ 18 years of age)
+2. Infection with Sars-COV2 (i. e., positive antibody, antigen, or PCR testing)
+3. Symptoms attributed only to COVID-19 and not to known comorbid disease (e.g., other infections, cancer, etc)
+4. A somatic symptom score ≥ 10 on the SSS-8 questionnaire with involvement of at least 3 domains
+5. Symptoms present at least 3 day a week for a minimum of 3 months
+6. Willingness to engage in a Mind-Body intervention
+
+Exclusion Criteria:
+
+1. Clear diagnosis of physical disease (e.g. lung fibrosis, myocarditis) not inclusive of non-specific findings such as mild arthritis
+2. Hospitalization in an intensive care unit for acute COVID-19 infections
+3. Age greater than 65 years
+4. Diagnosis of dementia or similar cognitive impairment
+5. Active addiction disorder (e.g. cocaine) that would interfere with study participation
+6. Major psychiatric comorbidity (e.g., schizophrenia). Mild to moderate anxiety and depression are not considered in this category

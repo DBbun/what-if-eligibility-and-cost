@@ -1,0 +1,14 @@
+NCT06822179 | Long COVID | Effectiveness of a Personalized In-home Telerehabilitation Program on Self-Care in Patients With Long COVID
+
+Inclusion Criteria:
+
+* Post COVID-19 condition: individuals with a history of probable or confirmed SARS-CoV-2 infection, usually 3 months from the onset of COVID-19 with symptoms that last for at least 2 months and cannot be explained by an alternative diagnosis. Common symptoms include fatigue, shortness of breath, cognitive dysfunction
+* Between 18 and 75 years of age
+* Possibility of access and use of smartphone.
+* Ability to attend the clinic in person for an initial session.
+
+Exclusion Criteria:
+
+* Patients with a history of respiratory or cardiovascular diseases prior to COVID-19, other acute or chronic diseases that may interfere with the study
+* Pregnancy/breastfeeding
+* Those with contraindications to respiratory muscle training.

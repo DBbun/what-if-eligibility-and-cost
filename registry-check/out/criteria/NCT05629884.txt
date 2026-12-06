@@ -1,0 +1,24 @@
+NCT05629884 | Long COVID | Efficacy of a Physical and Respiratory Rehabilitation Program for Patients With Persistent COVID-19 (SARS-CoV-2).
+
+Inclusion Criteria:
+
+* Age ≥18 and ≤70 years of age.
+* Patients with a diagnosis according to WHO criteria of persistent COVID-19 until 03/28/2022
+* Patients with a Post Covid Functional Status (PCFS) ≥ 2.
+* Patients who present a need for physical rehabilitation and agree to perform it.
+* Patients with capacity to consent and who agree to participate in the study.
+* Patients who know how to use Smartphone and/or Tablet and have at least one of these devices.
+* Patients who have access to the rehabilitation tools at home or are willing to go to the gyms proposed in the study to perform the rehabilitation exercises.
+
+Exclusion Criteria:
+
+* Minors or persons judicially incapacitated.
+* Previous neurological or psychiatric pathology involving neuropsychological compromise.
+* Active Covid19 infection.
+* Home oxygen therapy \> 16 hours or home Cpap- Bipap.
+* Previous diagnosis of arrhythmia or blockage.
+* Previous coronary pathology.
+* Decompensated renal or metabolic disease.
+* Signs or symptoms of unknown cardiac disease.
+* Undergoing another physical or cognitive rehabilitation process at the time of inclusion.
+* Patients who do not agree to participate in the study.

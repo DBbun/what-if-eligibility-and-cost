@@ -1,0 +1,30 @@
+NCT06253806 | Long COVID | Stellate Ganglion Block for COVID-induced Parosmia
+
+Inclusion Criteria:
+
+1. Adults age 18 to 70
+2. Diagnosis of COVID at least 6 months prior to study enrollment with self-reported parosmia
+3. Ability to read, write, and understand English
+4. Score of at least 40 on DiSODOR during screening and at least 25 during Visit 1
+
+Exclusion Criteria:
+
+1. History of smell loss or change prior to COVID-19 infection
+2. History of conditions known to impact olfactory dysfunction
+
+   1. Chronic rhinosinusitis
+   2. History of prior sinonasal or skull base surgery
+   3. Neurodegenerative disorders (Parkinson's disease, Huntington's disease, Amyotrophic Lateral Sclerosis, Lewy body dementia, frontotemporal dementia)
+3. Currently using concomitant therapies specifically for the treatment of olfactory dysfunction
+4. Inability to tolerate a needle injection into the neck
+5. History of coexisting conditions that make SGB contraindicated:
+
+   1. Unilateral vocal cord paralysis
+   2. Severe COPD (FEV1 between 30-50% of predicted)
+   3. Recent myocardial infarction within the last year
+   4. Glaucoma
+   5. Cardiac conduction block of any degree
+6. Currently taking blood thinners or antiplatelet agents, including aspirin \>81mg.
+7. Allergy to local anesthetic
+8. Inability to extend the neck for any reason (e.g., severe arthritis)
+9. History of prior stellate ganglion block

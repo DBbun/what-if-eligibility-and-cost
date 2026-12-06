@@ -1,0 +1,37 @@
+NCT05630040 | Long COVID | VNS for Long-COVID-19
+
+Inclusion Criteria:
+
+* Provision of signed and dated informed consent form
+* Stated willingness to comply with all study procedures and availability for the duration of the study
+* At least 18 years of age
+* Clinical diagnosis of dysautonomia following an acute COVID-19 infection at least 3 months prior. See below for criteria:
+
+  * clinical diagnosis of autonomic dysfunction as evaluated by a qualified healthcare provider
+* 2 or more if the following clinical assessment findings
+* symptomatic exacerbation during active stand test
+* tachycardia on active stand test
+* tachycardia on orthostatic vitals assessment
+* hypotension on orthostatic vitals assessment
+* hypertension in orthostatic vitals assessment
+* symptom exacerbation on orthostatic vitals assessment
+* English speaking
+
+Exclusion Criteria:
+
+• Pregnancy or lactation:
+
+* Pregnant persons will not be included in this study for the following reasons:
+
+  * There is not sufficient data surrounding the hormone cycle changes during pregnancy and its effects on the condition being studied (PCD). The results could be skewed due to pregnancy.
+  * Of note, there are no risks for pregnant persons to participate.
+
+According to the device manufacturer, the following contraindications will be followed during the screening process:
+
+* Patients with an active implantable medical device, such as a cardiac pacemaker, heading aid implant, or any implanted metallic or electronic device
+* Patients with a history of baseline cardiac disease or atherosclerotic cardiovascular disease, including congestive heath failure (CHF), known severe coronary artery disease or recent myocardial infarction (within 5 years)
+* Patients with diagnosed bradycardia
+* Patients who have had surgery to cut the vagus nerve in the neck (cervical vagotomy) Patients diagnosed with narrowing of the arteries (carotid atherosclerosis)
+* Patients whose pain syndromes are undiagnosed
+* Pediatric patients
+* Pregnant women

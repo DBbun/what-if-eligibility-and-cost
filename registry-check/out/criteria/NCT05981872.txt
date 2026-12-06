@@ -1,0 +1,27 @@
+NCT05981872 | Long COVID | EFFECT OF COGNITIVE BEHAVIORAL THERAPY ON DEPRESSION AND QUALITY OF LIFE IN PATIENTS WITH POST COVID-19
+
+Inclusion Criteria:
+
+* All patients will be selected according to following criteria:
+
+  1. Patients from both genders (male and female).
+  2. The age of participants ranged from 30 to 45 years .
+  3. The patients had score more than 24 according to Mini mental state examination (MMSE).
+  4. Patient muscle power not less than grade 3 .
+  5. Patients are ambulant.
+  6. Patients with confirmation of previous covid19 infection PCR TEST.
+  7. Participants were required to live in Egypt during the pre-covid and COVID-19 pandemic.
+  8. Patients meeting the guide line of world health organization (WHO) of long/post-covid 19 syndromes.
+  9. Patients are "long-haulers" those who history of probable or confirmed SARS-CoV-2 infection; usually within three months from the onset of COVID-19, and last more than two months
+
+Exclusion Criteria:
+
+* The patients will be excluded if they have any of the following:
+
+  1. Patient previously diagnosed with depression and currently taking medication.
+  2. patient had prior cognitive impairment.
+  3. Illiterate patients.
+  4. patient had experienced another major stressful event (e.g., divorce, bereavement) in the past year.
+  5. Checking comorbidities (sum of hypertension, diabetes, arrhythmia, myocardial infarction, Chronic Obstructive Pulmonary Disease/Asthma.
+  6. Mild cognitive impairment, dementia, other neurodegenerative diseases, stroke, depression,
+  7. Osteoarthritis , low back pain and prevalence of polypharmacy (5 or more drugs) at admission.

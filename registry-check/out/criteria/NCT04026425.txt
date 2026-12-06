@@ -1,0 +1,42 @@
+NCT04026425 | ME/CFS | Analysis of Post-exertional Malaise Using a Two-day CPET in People With ME/CFS
+
+Adults with ME/CFS:
+
+Inclusion Criteria:
+
+* Diagnosed with ME/CFS
+* Adults 18 to 70 years of age
+
+Exclusion Criteria:
+
+* Recent history of panic attacks within the past 6 months
+* Diagnosis of schizophrenia, major depressive disorder, bipolar disorder, or an anxiety disorder such as OCD or PTSD
+* Hospitalized for a psychological condition within the last 6 months
+* Unwilling to stop taking nutritional supplements, including probiotics, two weeks before the exercise tests.
+* Unwilling to stop pain medication and stimulant medication two days before the exercise tests.
+* Smoker, or stopped smoking less than 1 year ago
+* Pregnant or breastfeeding
+* Diabetic
+* Have an orthopedic limitation that prohibits cycle exercise
+* Excessive alcohol consumption
+
+Healthy Volunteers:
+
+Inclusion Criteria:
+
+* Healthy
+* Low-active
+* Adults 18 to 70 years of age
+
+Exclusion Criteria:
+
+* Recent history of panic attacks within the past 6 months
+* Diagnosis of schizophrenia, major depressive disorder, bipolar disorder, or an anxiety disorder such as OCD or PTSD
+* Hospitalized for a psychological condition within the last 6 months
+* Unwilling to stop taking nutritional supplements, including probiotics, two weeks before the exercise tests.
+* Unwilling to stop pain medication and stimulant medication two days before the exercise tests.
+* Smoker, or stopped smoking less than 1 year ago
+* Pregnant or breastfeeding
+* Diabetic
+* Have an orthopedic limitation that prohibits cycle exercise
+* Excessive alcohol consumption

@@ -1,0 +1,14 @@
+NCT06255600 | Long COVID | High-definition Transcranial Direct Current Stimulation and Chlorella Pyrenoidosa to Reduce Cardiovascular Risk
+
+Inclusion Criteria:
+
+* Patients with cardiovascular diagnosis or risk;
+* Adults and elderly people (18 to 80 years old);
+* Able to respond to commands and grant consent to participate in the research through the informed consent form;
+* Who have post-COVID symptoms.
+
+Exclusion Criteria:
+
+* Patients with a clinical history of neuromuscular or cognitive instability, pregnancy and contraindications for receiving neurostimulation (such as cardiac pacemakers and metallic brain implants);
+* Patients with contraindications to the use of Chlorella (gastritis, esophagitis, peptic ulcers),
+* Pregnant patients, patients with stroke and tumors

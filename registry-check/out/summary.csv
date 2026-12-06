@@ -1,0 +1,16 @@
+group,rule,trials_flagged,trials_in_group,percent
+Lyme,excl_coinfection,1,35,2.9
+Lyme,excl_cfs_fms,7,35,20.0
+Lyme,excl_psychiatric,18,35,51.4
+Lyme,req_rash_or_serology,20,35,57.1
+Lyme,exercise_or_walk_test,2,35,5.7
+Lyme,excl_bedbound_or_severe,0,35,0.0
+Long COVID,excl_cfs_fms,68,493,13.8
+Long COVID,excl_psychiatric,196,493,39.8
+Long COVID,req_positive_covid_test,233,493,47.3
+Long COVID,req_diagnosis_code_or_clinic,56,493,11.4
+Long COVID,exercise_or_walk_test,153,493,31.0
+Long COVID,excl_bedbound_or_severe,10,493,2.0
+ME/CFS,excl_psychiatric,43,82,52.4
+ME/CFS,exercise_or_walk_test,15,82,18.3
+ME/CFS,excl_bedbound_or_severe,4,82,4.9

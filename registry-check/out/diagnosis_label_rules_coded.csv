@@ -1,0 +1,120 @@
+nct,group,title,requires_prior_clinician_or_record_diagnosis,requires_diagnosis_code,requires_patient_of_or_referral_to_named_clinic,requires_gp_referral,accepts_self_report_route,excludes_related_label_any_time,excludes_related_label_before_infection_only
+NCT04435002,ME/CFS,The Effect of Acupressure on Fatigue in Individuals With Chronic Fatigue Syndrome,0,0,0,0,0,1,0
+NCT04741841,ME/CFS,Effect of Probiotics in Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS),0,0,1,0,0,0,0
+NCT04842448,Long COVID,Safety and Efficacy of Hyperbaric Oxygen Therapy for Long COVID Syndrome,0,1,0,0,0,0,0
+NCT04880161,Long COVID,A Study to Evaluate Ampion in Patients With Prolonged Respiratory Symptoms Due to COVID-19 (Long COVID),0,0,0,0,0,0,1
+NCT04944121,Long COVID,Phase 2 Study of RSLV-132 in Subjects With Long COVID,0,0,0,0,0,1,0
+NCT04983394,Long COVID,The Effect of Virtual Reality Exercises on Patients With Post-COVID-19 Condition,0,0,0,0,0,1,0
+NCT04997395,Long COVID,Feasibility of Cannabidiol for the Treatment of Long COVID,0,0,1,0,0,0,0
+NCT05012826,Long COVID,Osteopathy and Physiotherapy Compared to Physiotherapy Alone on Fatigue and Functional Status in Long COVID,0,0,0,0,0,0,1
+NCT05040893,Long COVID,A Pilot Study of a PhysiOthErapy-based Tailored Intervention for Long COVID (COVID-19),0,0,0,0,0,0,1
+NCT05047952,Long COVID,Vortioxetine for Post-COVID-19 Condition,0,0,0,0,0,0,1
+NCT05096884,Long COVID,Post-Acute Sequelae of Coronavirus-19 (COVID-19) With Dyspnea on Exertion And Associated TaChycardia TrEatment Study,0,0,0,0,0,0,1
+NCT05104749,Long COVID,Homeopathic Treatment of Post-acute COVID-19 Syndrome,0,0,0,0,0,0,1
+NCT05107440,Long COVID,BREATHE: Virtual Self-management for Long COVID-19,0,0,0,0,0,0,1
+NCT05126563,Long COVID,Randomized Double-Blind Phase 2 Study of Allogeneic HB-adMSCs for the Treatment of Chronic Post-COVID-19 Syndrome,1,0,0,0,0,1,0
+NCT05128292,ME/CFS,Effect of CoQ10 Plus Selenium Supplementation on Clinical Outcomes and Biochemical Markers in ME/CFS (CoSeME Study),1,0,0,0,0,0,0
+NCT05139979,Long COVID,Yogic Breathing and Guided Meditation for Long Covid Symptoms,1,0,0,0,0,0,0
+NCT05199233,Long COVID,Mindfulness Intervention for Post-Covid Symptoms,0,0,1,0,0,0,0
+NCT05218174,Long COVID,Exercise in Adults with Post-Acute Sequelae of SARS-CoV-2 (COVID-19) Infection Study,0,0,0,0,1,0,0
+NCT05228899,Long COVID,Zofin to Treat COVID-19 Long Haulers,0,0,0,0,0,0,1
+NCT05254301,Long COVID,Nutrition and LOComotoric Rehabilitation in Long COVID-19,0,0,0,0,0,1,0
+NCT05289154,Long COVID,Acupressure and Qigong in Chronic Fatigue Post COVID-19.,0,0,0,0,0,1,0
+NCT05422924,Long COVID,"A Web-based Platform to Improve Physical Function, Nutrition, and Mindfulness in Patients With Long COVID",0,0,1,0,0,0,0
+NCT05430152,Long COVID,Low-dose Naltrexone for Post-COVID Fatigue Syndrome,0,0,0,0,0,0,1
+NCT05453188,Long COVID,Physiotherapy for Persistent COVID-19 Disease Using Aerobic Exercise,0,0,0,0,0,1,0
+NCT05472090,Long COVID,A Phase 2 Study to Evaluate the Efficacy and Safety of TNX-102 SL in Patients With Multi-Site Pain Associated With Post-Acute Sequelae of SARS-CoV-2 Infection,0,0,0,0,0,1,0
+NCT05497089,Long COVID,Temelimab as a Disease Modifying Therapy in Patients With Neuropsychiatric Symptoms in Post-COVID 19 or PASC Syndrome,0,0,0,0,0,0,1
+NCT05592418,Long COVID,Study to Evaluate the Efficacy and Safety of Ampligen in Patients With Post-COVID Conditions,0,0,0,0,0,0,1
+NCT05595369,Long COVID,RECOVER-VITAL: Platform Protocol to Measure the Effects of Antiviral Therapies on Long COVID Symptoms,0,0,0,0,0,1,0
+NCT05616806,Long COVID,Long COVID-19 Intervention Using Digital Health & Technology,0,0,0,0,1,0,0
+NCT05629793,Long COVID,Differential Diagnosis of Persistent COVID-19 by Artificial Intelligence,0,0,0,0,0,1,0
+NCT05633407,Long COVID,Efficacy and Safety Study of Efgartigimod in Adults With Post-COVID-19 POTS,0,0,0,0,0,0,1
+NCT05648695,ME/CFS,Efficacy of Non-invasive NESA Neuromodulation in Fibromyalgia,1,0,0,0,0,0,0
+NCT05668091,Long COVID,"A Decentralized, Randomized Phase 2 Efficacy and Safety Study of Nirmatrelvir/Ritonavir in Adults with Long COVID.",1,0,0,0,0,0,1
+NCT05669261,Long COVID,Treatment of Long COVID Symptoms Utilizing Autologous Stem Cells Following COVID-19 Infection,1,0,0,0,0,0,1
+NCT05681455,Long COVID,Physiotherapy for Persistent Function by Superficial Neuromodulation,0,0,0,0,0,1,0
+NCT05697042,Long COVID,Merging Yoga and Self-Management Skills for Symptoms of Long COVID,0,0,1,0,0,0,0
+NCT05697640,Long COVID,Study to Investigate Improvement in Physical Function in SF-36 With Vericiguat Compared With Placebo in Participants With Post-COVID-19 Syndrome,0,0,0,0,0,0,1
+NCT05719493,ME/CFS,"Effectiveness and Health Benefits of a Nutritional, Chronobiological and Physical Exercise Intervention in Fibromyalgia and Chronic Fatigue Syndrome (SYNCHRONIZE +)",0,1,0,0,0,0,0
+NCT05741112,Long COVID,The Long COVID-19 Wearable Device Study,0,0,0,0,1,0,0
+NCT05749757,Long COVID,Acupuncture for Post COVID-19 Fatigue,0,0,0,0,0,1,0
+NCT05765591,Long COVID,Balneotherapy for Patients With Post-acute Coronavirus Disease (COVID) Syndrome,1,0,0,0,0,0,1
+NCT05851846,Long COVID,Amygdala Insula Retraining in the Management of Long COVID Symptoms,0,0,1,0,0,0,0
+NCT05894629,Long COVID,Effects of an Active Coping Program in Patients With Persistent Post-Covid Pain.,0,0,0,0,0,1,0
+NCT05911009,Long COVID,"To Investigate Efficacy, Pharmacodynamics, and Safety of BC 007 in Participants With Long COVID",0,0,0,0,0,1,0
+NCT05911906,Long COVID,"An Open-label, Clinical Feasibility Study of the Efficacy of Remdesivir for Long-COVID.",1,0,0,0,0,0,0
+NCT05914649,Long COVID,NC Testing in LC & POTS,0,0,1,0,0,0,0
+NCT05931497,Long COVID,Sauna for Long Covid,0,0,0,0,0,0,1
+NCT05947617,Long COVID,"Safety, Efficacy, and Dosing of VIX001 in Patients With Neurological Symptoms of Post Acute COVID-19 Syndrome (PACS).",0,0,0,0,0,0,1
+NCT05965752,Long COVID,RECOVER-NEURO: Platform Protocol to Measure the Effects of Cognitive Dysfunction Interventions on Long COVID Symptoms,0,0,0,0,0,0,1
+NCT05977179,Long COVID,Dietary Intervention to Mitigate Post-Acute COVID-19 Syndrome,0,1,0,0,0,0,0
+NCT05999435,Long COVID,Study of LAU-7b for the Treatment of Long COVID in Adults,0,0,0,0,0,1,0
+NCT06025617,ME/CFS,DISTRESS Trial Functional Disorders - the DISTRESS Trial,0,0,0,1,0,0,0
+NCT06082518,Long COVID,Improving Post COVID-19 Syndrome With Hyperbaric Oxygen Treatments,1,0,0,0,0,0,0
+NCT06128967,Long COVID,"A Multicenter, Adaptive, Randomized, doublE-blinded, Placebo-controlled Study in Participants With Long COVID-19: The REVIVE Trial",0,0,0,0,0,1,0
+NCT06147050,Long COVID,Effect of Metformin in Reducing Fatigue in Long COVID in Adolescents,0,0,0,0,0,1,0
+NCT06156176,Long COVID,Pursuing Reduction in Fatigue After COVID-19 Via Exercise and Rehabilitation (PREFACER): A Randomized Feasibility Trial,0,0,0,0,0,0,1
+NCT06161688,Long COVID,Ensitrelvir for Viral Persistence and Inflammation in People Experiencing Long COVID,0,0,0,0,0,0,1
+NCT06171152,Long COVID,Study of Liraglutide (A Weight Loss Drug) in High Risk Obese Participants With Cognitive and Memory Issues,0,0,0,0,0,1,0
+NCT06172803,Long COVID,Restoring Energy With Sub-symptom Threshold Optimized Rehabilitation Exercise for Long COVID,0,0,0,0,0,1,0
+NCT06189066,Long COVID,Long COVID Ultrasound Trial,0,0,0,0,0,1,0
+NCT06214455,Long COVID,Intermittent Fasting and a No-Sugar Diet for Long COVID Symptoms,0,0,0,0,0,0,1
+NCT06267300,Long COVID,"Treatment of Post-COVID-19 With Hyperbaric Oxygen Therapy: a Randomized, Controlled Trial",0,0,0,0,0,1,0
+NCT06305780,Long COVID,RECOVER-AUTONOMIC Platform Protocol,0,0,0,0,0,0,1
+NCT06316843,Long COVID,Valacyclovir Plus Celecoxib for Post-Acute Sequelae of SARS-CoV-2,0,0,0,0,0,0,1
+NCT06391489,Long COVID,HOBSCOTCH for People With Post Acute COVID-19 Syndrome (PACS),0,0,0,0,1,0,0
+NCT06391970,Long COVID,Digital Cognition Study During Long-COVID,0,0,0,0,0,1,0
+NCT06404047,Long COVID,RECOVER-ENERGIZE Platform Protocol,0,0,0,0,0,0,1
+NCT06404060,Long COVID,RECOVER-ENERGIZE Platform Protocol_Appendix A (Exercise Intolerance),0,0,0,0,0,0,1
+NCT06476496,Long COVID,Pain Relief With Integrative Medicine (PRIMe)?: Feasibility of Acupuncture for Long COVID,0,0,1,0,0,0,0
+NCT06510985,Long COVID,Transcutaneous Vagus Nerve Stimulation (tVNS) for Improved Recovery After Exertion.,1,0,0,0,0,0,0
+NCT06511063,Long COVID,Antiviral Clinical Trial for Long Covid-19,1,0,0,0,0,0,1
+NCT06522750,Long COVID,Periodic Fasting for Treatment of Long Covid in Adults: a Pilot Study,0,0,0,0,0,0,1
+NCT06528171,Long COVID,Covid-19 Long Immunité IMagerie (CLIIM),0,0,0,0,0,1,0
+NCT06560554,Long COVID,Evaluating the Effects of a Fermented Diet on Microbiome Diversity in Individuals With Long COVID,0,0,1,0,0,0,0
+NCT06586398,Long COVID,A Pilot rTMS Trial for Neuropsychiatric Symptoms of Long-COVID,1,0,0,0,0,0,0
+NCT06597682,Long COVID,Evaluating Immunomodulatory Interventions in Post-Acute Sequelae of SARS-CoV-2 InfEction,0,0,0,0,0,0,1
+NCT06631287,Long COVID,Randomized Double-Blind Placebo-Controlled Trial EValuating Baricitinib on PERSistent NEurologic and Cardiopulmonary Symptoms of Long COVID,0,0,0,0,0,0,1
+NCT06689345,Long COVID,"Effect of Non-Invasive Neuromodulation on Primary Chronic Pain, Including Post-COVID-19",0,0,0,0,0,1,0
+NCT06739668,Long COVID,Humanity Neurotech Device Clinical Trial in Adults With Long COVID Cognitive Dysfunction,0,0,0,0,0,1,0
+NCT06766825,Long COVID,Study to Evaluate the Efficacy and Safety of Plitidepsin in Adults With Post-COVID-19 Condition (PCC),0,0,0,0,0,1,0
+NCT06821087,Long COVID,Evaluating the Neuromodulatory Effect of Ketamine in Long COVID-19,1,0,0,0,0,0,0
+NCT06847191,Long COVID,NE3107 in Adults With Neurological Symptoms of Long COVID,0,0,0,0,0,1,0
+NCT06865222,Long COVID,Post COVID-19 Syndrome Treatment With Variable Pulse Transcranial Magnetic Stimulation,0,0,1,0,0,0,0
+NCT06933173,Long COVID,RCT of Mind-body in Long COVID and Myalgic Encephalomyelitis,0,0,0,0,0,1,0
+NCT06940609,Long COVID,Magnetic Resonance Analysis of Neural Inflammatory Factors and External Stimulation,1,0,0,0,0,0,0
+NCT06952127,Long COVID,Feasibility and Preliminary Efficacy of a Group-based Telerehabilitation Program in People With Post-COVID-19 Sequelae (TEPCO).,0,0,1,0,0,0,0
+NCT06952413,ME/CFS,Study of the Efficacy and Safety for Rituximab in Myalgia Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS),1,0,0,0,0,0,0
+NCT06960928,Long COVID,Low Dose Sirolimus in People With Post-Acute Sequelae of COVID-19 (PASC) Long COVID-19,1,0,0,0,0,0,1
+NCT06974084,Long COVID,"A Multi-Center, Individually-Randomized, Double-Blind, Placebo-Controlled, Parallel-Group, Superiority Trial to Evaluate the Efficacy of the Combination of Maraviroc and Atorvastatin for the Treatment of Subjects With Long COVID",0,0,0,0,0,0,1
+NCT06980636,Long COVID,A Trial of Shengmai Liquid for Long COVID Fatigue.,0,0,0,0,0,1,0
+NCT07013903,Long COVID,Effects of Hydrotherapy During Post-COVID-19 Rehabilitation,0,1,0,0,0,0,0
+NCT07021794,Long COVID,SARS-CoV-2 Specific Monoclonal Antibody for Post-COVID-19 Conditions (Long COVID),0,0,0,0,0,1,0
+NCT07108036,Long COVID,A Study to Assess Anktiva in Patients With Long Covid-19.,0,0,0,0,0,0,1
+NCT07110714,Long COVID,Effects of Kneipp Hydrotherapy in Post-COVID-19 Patients,0,1,0,0,0,0,0
+NCT07123727,Long COVID,A Study to Examine Anktiva for the Treatment of COVID-19.,0,0,0,0,0,0,1
+NCT07190105,Long COVID,Vagal Approaches on Long COVID-19,0,1,1,0,0,0,0
+NCT07216040,Long COVID,Harnessing Optimism and Perseverance in the Face of Long COVID-Español,0,0,0,0,1,0,0
+NCT07242573,ME/CFS,"Effect of Physical Exercise and Neuromodulation on Pain, Sleep and Fatigue in Patients With Fibromyalgia",1,0,0,0,0,0,0
+NCT07298005,Long COVID,Sonlicromanol in Post-COVID,1,0,0,0,0,0,0
+NCT07317401,ME/CFS,"Investigating the Effects of Intermittent Hypoxia-Hyperoxia Treatment (IHHT) in People With Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS) to Improve Fatigue, Pain, and Quality of Life by Targeting Mitochondrial Dysfunction and Autonomic Nervous System Impairment",1,0,0,0,0,0,0
+NCT07374562,Long COVID,Stellate Ganglion Block for Long COVID Symptoms: A Randomized Controlled Trial,0,0,0,0,0,1,0
+NCT07388550,Long COVID,Phase I Open-Label Safety Trial of Pembrolizumab for Neurological Post- Acute Sequelae of SARS-CoV-2 (PD1-PASC I),0,0,0,0,0,0,1
+NCT07397130,Long COVID,Inspiratory Muscle Pressure and Diaphragmatic Strength in Women With Long COVID-19: A Pressure Biofeedback-Guided Training Study,0,0,1,0,0,0,0
+NCT07468604,Long COVID,Cervicothoracic Sympathetic Block Evaluation for Post COVID Condition,0,0,0,0,0,0,1
+NCT07523113,ME/CFS,ME/CFS Brain Fog: Cognitive Rehabilitation Trial,0,0,0,0,0,1,0
+NCT07567274,Long COVID,DMSO Dual-Route Therapy for Refractory Tinnitus in Long-COVID and Post-COVID-19 Vaccine Injury,1,0,0,0,0,0,0
+NCT07597902,Long COVID,SARS-CoV-2 and Herpesvirus Inhibition for Ending Long COVID Dysfunction,0,0,0,0,0,1,0
+NCT07600320,Long COVID,Fareon Open Label Device Clinical Trial,1,0,0,0,0,0,0
+NCT07661862,Long COVID,"PERCEIVE-Outreach: A Scalable, Risk-Based Model for Managing Persistent Cardiovascular Impact in Long COVID",0,0,0,0,0,1,0
+NCT07694232,Long COVID,A Pilot Randomized Controlled Trial of Homeopathic Treatment for Long COVID,1,0,0,0,0,0,0
+NCT07709234,Long COVID,Transcranial Direct Current Stimulation for Long COVID Brain Fog and Fatigue,0,0,0,0,0,0,1
+NCT07722000,Long COVID,Different Treatment Options Used for Post Covid-19 Syndrome,0,0,0,0,0,0,1
+NCT07724834,Long COVID,CD19-B Cell Depletion in PAIS-ME/CFS Patients,0,0,0,0,0,0,1
+NCT07745699,Long COVID,"Fully Remote, Telehealth-based Ketogenic Metabolic Therapy for Long COVID",0,0,0,0,1,0,0
+NCT07798570,Long COVID,Observational Study With CICR-NAM as a Food for Special Medicinal Purposes in Post-COVID Syndrome (PCS),0,0,1,0,0,0,0
+NCT07899346,Long COVID,Study of VYD2311 for the Treatment of Adults With Long-COVID or Post-Vaccination Syndrome,0,0,0,0,0,0,1
+NCT07925944,ME/CFS,Subgrouping Patients With Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS): Linking the Powerhouses of Cells to the Autonomic Nervous System,1,0,0,0,0,0,0
+NCT07947901,Long COVID,Block-LC SGB Treatment Trial,0,0,0,0,0,0,1
+NCT07958028,Long COVID,RECOVER-TLC Semaglutide Treatment Trial,0,0,0,0,0,0,1

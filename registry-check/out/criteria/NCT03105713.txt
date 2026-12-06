@@ -1,0 +1,15 @@
+NCT03105713 | Long COVID | Development and Implementation of Patient Safety Checklists Before, During and After In-hospital Surgery
+
+Inclusion Criteria:
+
+Elective surgery.
+
+* Age over 18 years.
+* Able to use Norwegian language.
+* Patients must have had surgery 2-4 weeks before inclusion for the focus group interviews.
+
+Exclusion Criteria:
+
+* Must be cognitive able to use the checklist.
+* Age under 18 years.
+* Non-surgical procedures.

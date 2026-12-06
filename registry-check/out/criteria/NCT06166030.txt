@@ -1,0 +1,5 @@
+NCT06166030 | Long COVID | IMMUNERECOV CONTRIBUTES TO IMPROVEMENT OF RESPIRATORY AND IMMUNOLOGICAL RESPONSE IN POST-COVID-19 PATIENTS.
+
+Inclusion Criteria: The inclusion criteria encompassed post-COVID-19 patients with a confirmed COVID-19 diagnosis through a positive RT-PCR test, who also required hospitalization, meeting the criteria for moderate severity classification as defined by the World Health Organization (WHO). In summary, according to the WHO, moderate illness is characterized by individuals who exhibit signs of lower respiratory disease during clinical assessment or imaging and maintain an oxygen saturation level (SpO2) of ≥94% while breathing room air at sea level.
+
+Exclusion Criteria: Exclusion criteria included individuals discharged from the hospital for more than 14 days and those who initiated physical activity or began taking any dietary supplements or vitamins.

@@ -1,0 +1,29 @@
+NCT06055270 | Long COVID | Stellate Ganglion Block With Lidocaine for the Treatment of COVID-19-Induced Parosmia
+
+Inclusion Criteria:
+
+1. Adults age 18 to 70
+2. Diagnosis of COVID-19 at least 6 months prior to study enrollment with self-reported parosmia
+3. Ability to read, write, and understand English
+4. Score of at least 15 on DiSODOR
+
+Exclusion Criteria:
+
+1. History of smell loss or change prior to COVID-19 infection
+2. History of conditions known to impact olfactory function:
+
+   1. Chronic rhinosinusitis
+   2. History of prior sinonasal or skull base surgery
+   3. Neurodegenerative disorders (Parkinson's disease, Huntington's disease, Amyotrophic lateral sclerosis, Lewy body dementia, frontotemporal dementia)
+3. Currently using concomitant therapies specifically for the treatment of olfactory dysfunction
+4. Inability to tolerate a needle injection into the neck
+5. History of coexisting conditions that make SGB contraindicated:
+
+   1. Unilateral vocal cord paralysis
+   2. Severe chronic obstructive pulmonary disease (FEV1 between 30-50% of predicted)
+   3. Recent myocardial infarction within the last year
+   4. Glaucoma
+   5. Cardiac conduction block of any degree
+6. Currently taking blood thinners or antiplatelet agents
+7. Allergy to local anesthetic
+8. Inability to extend the neck for any reason (e.g., severe arthritis)

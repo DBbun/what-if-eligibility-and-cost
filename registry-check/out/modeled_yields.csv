@@ -1,0 +1,21 @@
+nct,start,status,enrollment,rules_modeled,modeled_eligible_low_pct,modeled_eligible_high_pct,further_rules_not_modeled,url
+NCT03500770,2019,SUSPENDED,15,documentation; severity (paper: >=1 moderate symptom; trial thresholds are stricter); CFS/FMS + psychiatric; coinfection,7,24,symptom duration; other explanation; in-person / physical demands,https://clinicaltrials.gov/study/NCT03500770
+NCT03891667,2019,COMPLETED,11,documentation; severity (paper: >=1 moderate symptom; trial thresholds are stricter); psychiatric; coinfection,10,66,symptom duration; other explanation,https://clinicaltrials.gov/study/NCT03891667
+NCT04938687,2022,COMPLETED,15,documentation; psychiatric,22,22,,https://clinicaltrials.gov/study/NCT04938687
+NCT00037479,1999,COMPLETED,65,documentation; psychiatric,22,36,other explanation; in-person / physical demands,https://clinicaltrials.gov/study/NCT00037479
+NCT05305105,2022,COMPLETED,20,documentation; CFS/FMS + psychiatric,31,40,in-person / physical demands,https://clinicaltrials.gov/study/NCT05305105
+NCT01207739,2010,COMPLETED,280,documentation; CFS/FMS + psychiatric,31,40,other explanation,https://clinicaltrials.gov/study/NCT01207739
+NCT06785402,2026,WITHDRAWN,0,documentation; severity (paper: >=1 moderate symptom; trial thresholds are stricter); CFS/FMS + psychiatric,31,39,symptom duration; other explanation; in-person / physical demands,https://clinicaltrials.gov/study/NCT06785402
+NCT06611111,2025,RECRUITING,44,documentation; severity (paper: >=1 moderate symptom; trial thresholds are stricter); CFS/FMS + psychiatric,31,39,symptom duration; other explanation; in-person / physical demands,https://clinicaltrials.gov/study/NCT06611111
+NCT05219929,2022,COMPLETED,60,documentation; severity (paper: >=1 moderate symptom; trial thresholds are stricter); CFS/FMS + psychiatric,31,39,symptom duration; other explanation,https://clinicaltrials.gov/study/NCT05219929
+NCT00001101,,COMPLETED,194,documentation,36,36,symptom duration; other explanation; in-person / physical demands,https://clinicaltrials.gov/study/NCT00001101
+NCT06511050,2024,RECRUITING,120,documentation; severity (paper: >=1 moderate symptom; trial thresholds are stricter); CFS/FMS,39,98,other explanation,https://clinicaltrials.gov/study/NCT06511050
+NCT02687165,2016,TERMINATED,4,documentation; severity (paper: >=1 moderate symptom; trial thresholds are stricter); psychiatric,41,100,symptom duration; other explanation; in-person / physical demands,https://clinicaltrials.gov/study/NCT02687165
+NCT02344537,2015,TERMINATED,26,documentation; severity (paper: >=1 moderate symptom; trial thresholds are stricter); psychiatric,41,66,symptom duration; other explanation; in-person / physical demands,https://clinicaltrials.gov/study/NCT02344537
+NCT06655844,2024,RECRUITING,20,documentation; psychiatric,42,62,other explanation; in-person / physical demands,https://clinicaltrials.gov/study/NCT06655844
+NCT00000938,,COMPLETED,66,documentation,45,45,symptom duration; other explanation; in-person / physical demands,https://clinicaltrials.gov/study/NCT00000938
+NCT00000937,,COMPLETED,55,severity (paper: >=1 moderate symptom; trial thresholds are stricter); CFS/FMS + psychiatric,46,46,symptom duration; other explanation; in-person / physical demands,https://clinicaltrials.gov/study/NCT00000937
+NCT05776251,2023,RECRUITING,24,severity (paper: >=1 moderate symptom; trial thresholds are stricter); psychiatric,61,98,symptom duration; in-person / physical demands,https://clinicaltrials.gov/study/NCT05776251
+NCT06915324,2025,RECRUITING,110,severity (paper: >=1 moderate symptom; trial thresholds are stricter); psychiatric,61,98,in-person / physical demands,https://clinicaltrials.gov/study/NCT06915324
+NCT04349605,2021,WITHDRAWN,0,severity (paper: >=1 moderate symptom; trial thresholds are stricter); psychiatric,61,98,in-person / physical demands,https://clinicaltrials.gov/study/NCT04349605
+NCT05641116,2023,RECRUITING,62,none of the paper's rules,100,100,symptom duration; in-person / physical demands,https://clinicaltrials.gov/study/NCT05641116

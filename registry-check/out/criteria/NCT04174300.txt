@@ -1,0 +1,15 @@
+NCT04174300 | ME/CFS | Molecular Response to Custom Manual Physiotherapy Treatment of Fibromyalgia & Chronic Fatigue Syndrome (CFS)
+
+Inclusion Criteria:
+
+* Diagnosis of FM with or without comorbid CFS
+* Not receiving hormone therapy
+* Not suffering from other diseases
+* Without previous history of cancer
+* Not actively participating in any pharmacological trial
+* Not taking medication for at least 12 hours before blood draw
+* Having signed informed consent
+
+Exclusion Criteria:
+
+\- Any uncompliance with what is described as inclusion criteria

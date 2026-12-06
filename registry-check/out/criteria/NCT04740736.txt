@@ -1,0 +1,14 @@
+NCT04740736 | ME/CFS | Cardiovascular Analysis of PEM
+
+Inclusion Criteria:
+
+* Ages 25 to 60
+* Meet the 2015 IOM case definition for ME/CFS
+
+Exclusion Criteria:
+
+* Patients with a medical cause for their fatigue
+* Patients taking medications that would dampen cardiac response to exercise
+* Patients with psychotic illness, bipolar disorder, or current major depressive disorder
+* Patients with a history of anorexia or bulimia within 5 years of intake
+* Patients with a history of alcohol or drug abuse within 2 years of intake

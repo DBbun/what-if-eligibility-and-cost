@@ -1,0 +1,16 @@
+NCT07713147 | Long COVID | Patient Safety Checklist (PASC) in Surgical Patients
+
+Inclusion Criteria:
+
+* Willing to participate in the study.
+* Scheduled to undergo elective primary major surgery.
+* Aged 18 years or older.
+* Undergoing a surgical procedure classified as a Category A, B, C, or D (major surgery) according to the Interventional Procedures List of the Turkish Ministry of Health.
+* Able to understand and complete the checklist, with adequate cognitive ability and no impairment that would interfere with participation.
+* Able to provide written informed consent in Turkish.
+
+Exclusion Criteria:
+
+* Undergoing a surgical procedure classified as Category E according to the Interventional Procedures List published by the Turkish Public Hospitals Institution.
+* Belonging to vulnerable groups, including individuals who are legally restricted, prisoners, or residents of nursing homes.
+* Being scheduled for day surgery.

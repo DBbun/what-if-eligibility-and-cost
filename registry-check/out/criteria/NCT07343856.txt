@@ -1,0 +1,17 @@
+NCT07343856 | Long COVID | Long COVID Diagnostic Reactivity Assesment Test
+
+Inclusion Criteria:
+
+* Age 18 years or older
+* History of confirmed SARS-CoV-2 infection
+* Persistent symptoms consistent with Long COVID lasting ≥12 weeks after acute infection
+* Ability to provide informed consent
+* Willingness to undergo non-invasive bioelectrical diagnostic assessment
+
+Exclusion Criteria:
+
+* Acute infectious disease at the time of enrollment
+* Severe uncontrolled medical or psychiatric conditions that may interfere with diagnostic assessment
+* Implanted electronic medical devices (e.g., pacemaker)
+* Pregnancy or breastfeeding
+* Inability to comply with study procedures

@@ -1,0 +1,18 @@
+NCT06172803 | Long COVID | Restoring Energy With Sub-symptom Threshold Optimized Rehabilitation Exercise for Long COVID
+
+Inclusion Criteria:
+
+* English speaking
+* Age of 21 years or older
+* Diagnosis of long COVID
+* Score \>0 on energy, daily activities, sleep, chest tightness, or breathlessness on COPD Assessment Test or self-reported brain fog
+* Able to use a smartphone.
+
+Exclusion Criteria:
+
+* \>70years old due to risk of sarcopenia
+* Frailty defined as gait speed \<1 m/s on 4- Meter Gait Speed (4MGS) test due to falls risk
+* Diagnosis of chronic cardiac or pulmonary disease, including atrial fibrillation, ME/CFS, post-concussion syndrome, chronic Lyme disease, lupus, or sarcopenia comorbidities (due to PEM and/or fatigue)
+* Medical history of ICU stay for COVID-19 illness due to risk of post-ICU syndrome and increased rehabilitation needs
+* Inability to ambulate independently and safely without a walking aide
+* Diagnosis of dementia or neurodegenerative disease, multiple sclerosis, or rheumatoid arthritis with associated cognitive dysfunction or fatigue.

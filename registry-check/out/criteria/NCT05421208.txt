@@ -1,0 +1,23 @@
+NCT05421208 | Long COVID | Cardiovascular Autonomic and Immune Mechanism of Post COVID-19 Tachycardia Syndrome
+
+Inclusion Criteria:
+
+* Prior RT-PCR-confirmed COVID-19 infection.
+* Post-COVID-19 POTS will be defined as the presence of orthostatic tachycardia (\>30 bpm) and chronic (\>3 months) pre-syncopal symptoms.
+
+Exclusion criteria:
+
+* Heart Disease: Myocardial Infarction, angina, heart failure
+* History of stroke, or transient ischemic attack
+* Undergone an invasive procedure for CVD (coronary artery bypass graft, angioplasty, valve replacement, pacemaker placement or other vascular surgeries)
+* Uncontrolled hypertension defined as persistent blood pressure \>140/90.
+* Post-menopausal women.
+* Diabetes Mellitus Type 1 or Type 2. ,
+* Impaired Hepatic function
+* Impaired renal function test (eGFR\<60 mL/min/1.73m2).
+* Ongoing substance abuse.
+* Mental conditions rendering a subject unable to understand the nature, scope and possible consequences of the study.
+* History of seizures.
+* Chronic use of steroids, NSAIDs.
+* On biologics such as anti-IL6 (omalizumab) and anti-TNF-alpha drugs
+* Pregnancy or breastfeeding

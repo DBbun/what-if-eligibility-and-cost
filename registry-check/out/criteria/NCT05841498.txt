@@ -1,0 +1,18 @@
+NCT05841498 | Long COVID | Immunoadsorption Study Mainz in Adults With Post-COVID Syndrome
+
+Inclusion Criteria:
+
+* Meeting the WHO diagnostic criteria for PCS
+* Written informed consent to participate in the study
+* Previous participation in the Gutenberg Post-Covid Study or previously conducted comparable preliminary examinations
+* Minimum age of 18 years
+* Value on the Post-COVID functional scale of at least 2
+
+Exclusion Criteria:
+
+* Psychiatric diagnosis
+* Allergy to adsorber materials, materials of the tubing systems or to the substances used for immunoadsorption
+* Pregnancy
+* Medical contraindications to immunoadsorption such as severe blood clotting disorders or immunodeficiency syndromes
+* Existing antibody-mediated autoimmune disease
+* Intake of ACE-inhibitors 7 days prior to the inclusion in to the study or during the study period

@@ -1,0 +1,27 @@
+NCT07355751 | Long COVID | The Effect of Acupuncture Treatment on Cognitive Functions and Brain Networks for Long COVID
+
+Inclusion Criteria:
+
+* Age 18-60 years
+* Fulfilling WHO criteria for long COVID
+* History of confirmed COVID-19 through RT-PCR of nasopharyngeal swab or antigen test of nasal swab ;
+* Having subjective cognitive problems
+* Native Chinese speakers
+* Right handedness
+* Voluntary to participate in the study and signing the informed consent form.
+
+Exclusion Criteria:
+
+* Preexisting cognitive symptoms before COVID-19
+* Previous or current diagnosis of chronic conditions that may affect cognitive performances (such as neurological, psychiatric disorders, organ failure, chronic infectious diseases)
+* Prior loss of consciousness
+* History of major surgery within a year
+* Long-term use of drugs that may influence cognition(such as tranquilizer, antidepressant, immunosuppressor)
+* Previous acupuncture treatment within 3 months
+* Involvement of other clinical study within 4 weeks
+* Obesity(BMI≥28)
+* Sensory disorders(deafness, color blindness)
+* Limb dysfunction
+* Metal implantation
+* Claustrophobia
+* Pregnancy or lactation

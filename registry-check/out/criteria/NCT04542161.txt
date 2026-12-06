@@ -1,0 +1,19 @@
+NCT04542161 | ME/CFS | Assessment of N-Acetylcysteine as Therapy for Myalgic Encephalomyelitis/Chronic Fatigue Syndrome
+
+Inclusion Criteria:
+
+* Males or females, ages 21 to 60 years (inclusive).
+* Baseline GSH levels at or less than a predefined cutoff value.
+* Primary diagnosis of myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS).
+* Willing and capable of providing informed consent.
+
+Exclusion Criteria:
+
+* Significant and/or comorbid axis I (especially mood and anxiety) and axis II disorders.
+* Any significant neurological illness or impairment.
+* Other unstable medical conditions (asthma, hypertension, endocrine or metabolic disease, etc).
+* History alcohol abuse.
+* Positive urine toxicology at screening and on days of assessments.
+* Positive pregnancy test at screening or on days of assessments.
+* Contra-indication for clinical MRI scan (e.g., pacemaker, metallic prosthesis).
+* Baseline GSH levels higher than a predefined cutoff value.

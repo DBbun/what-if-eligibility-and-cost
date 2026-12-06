@@ -1,0 +1,11 @@
+NCT05679505 | Long COVID | Vagus Nerve Stimulation for Post-COVID Syndrome
+
+Inclusion Criteria:
+
+* Being 18 years or older
+* Experiencing at least one of the post-covid symptoms for 12 weeks or longer
+
+Exclusion Criteria:
+
+* Considering that the female reproductive hormones level in the body and menstrual cycle may affect the ANS in female patients, female participants in perimenopausal, post-menopausal and pregnancy conditions were excluded from the study.
+* Participants who used medication for the treatment of ANS dysfunction in the last six months were also excluded from the study.

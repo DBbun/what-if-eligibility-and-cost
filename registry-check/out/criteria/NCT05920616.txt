@@ -1,0 +1,22 @@
+NCT05920616 | Long COVID | Comprehensive Imaging Exam of Convalesced COVID-19 Patients
+
+Inclusion Criteria:
+
+* Age: 18+
+* Diagnosed with COVID-19 at any point starting March 2020.
+* Subgroup A: hospitalized due to COVID-19 infection
+* Subgroup B: non-hospitalized
+
+Exclusion Criteria:
+
+* Known allergy to either gadolinium or iodine based contrast agents
+* Glomerular Filtration Rate (GFR) \<45 mL/min (using the Cockcroft-Gault formula)
+* Pregnancy
+* Internal electrical devices, such as cochlear implant, spinal cord stimulator, pacemaker, or defibrillator
+* Atrial fibrillation, uncontrolled tachyarrhythmia or advanced atrioventricular block (2nd or 3rd degree) at time of imaging
+* Evidence of severe symptomatic heart failure (NYHA Class III or IV) at the time of imaging
+* Other acute illness
+* Ongoing mechanical ventilation related to hospitalization for COVID-19 related illness
+* Presence of any other history or condition that the investigator feels would be problematic
+* Weight exceeding 300 lbs (MRI table weight restrictions)
+* Severe claustrophobia

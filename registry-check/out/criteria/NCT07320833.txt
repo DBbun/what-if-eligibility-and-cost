@@ -1,0 +1,17 @@
+NCT07320833 | Long COVID | Ultrasound-Guided PASC Block vs Femoral-Sciatic Nerve Block for Postoperative Analgesia After Total Knee Arthroplasty
+
+Inclusion Criteria:
+
+* Age 60 to 70 years
+* Scheduled for elective total knee arthroplasty under general anesthesia
+* American Society of Anesthesiologists physical status class I or II
+* Provided written informed consent
+
+Exclusion Criteria:
+
+* American Society of Anesthesiologists physical status class III or IV
+* Pre-existing neurological abnormality of the lower extremity
+* Infection near the planned block site
+* History of psychiatric illness
+* History of drug abuse
+* Known allergy to local anesthetics or any study medications (bupivacaine, acetaminophen, ketorolac, nalbuphine)

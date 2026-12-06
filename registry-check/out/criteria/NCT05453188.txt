@@ -1,0 +1,18 @@
+NCT05453188 | Long COVID | Physiotherapy for Persistent COVID-19 Disease Using Aerobic Exercise
+
+Inclusion Criteria:
+
+* Persistent symptoms of covid for more than one year.
+* Age between 30 and 60 years.
+* Complete vaccination schedule (one dose is sufficient, as this was considered by the Ministry for patients who have passed the disease).
+* Recent basic blood test.
+
+Exclusion Criteria:
+
+* Presence of comorbidities of musculoskeletal origin that contraindicate the practice of the proposed exercise.
+* Presence of uncontrolled cardiac or respiratory disease.
+* Presence of incapacitating neurological disease that significantly interferes with the proposed exercise activity Severe anaemia or other co-morbidities that significantly interfere with the proposed exercise activity
+* Diagnosis or symptoms of dysautonomia
+* Presence of high rates of fatigue
+* Desaturations during the exercise test that imply a need for oxygen supply for exercise
+* Desaturation on exertion during exercise ≥3%.

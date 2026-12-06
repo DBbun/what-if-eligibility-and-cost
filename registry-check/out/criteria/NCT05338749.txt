@@ -1,0 +1,9 @@
+NCT05338749 | Long COVID | Computer Cognitive Training for Post-acute COVID-19 Syndrome
+
+Inclusion Criteria:
+
+* Persons with a history of COVID-19 infection confirmed through screening of symptom pattern or testing and report of mental symptoms (difficulties in attention, memory, or executive functions such as coordinating two activities at once) more than 30 days after resolution of the initial acute infection.
+
+Exclusion Criteria:
+
+* Cognitive or psychiatric conditions of a severity that precludes the person's ability to give informed consent for their participation or to attend and cooperate with assessment and training, as judged by the investigators.

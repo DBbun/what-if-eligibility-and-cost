@@ -1,0 +1,18 @@
+NCT05970731 | Long COVID | Directed Topical Drug Delivery for Treatment for PASC Hyposmia
+
+Inclusion Criteria:
+
+* Post-COVID hyposmia lasting greater than 3 months following COVID19 by history
+* Male or female, aged 18 years or older
+
+Exclusion Criteria:
+
+* Pregnancy or lactation
+* Known allergic reactions to components of microsponge (including shellfish) or to beclomethasone
+* Known diagnosis of glaucoma
+* Febrile illness within 1 week
+* Treatment with another investigational drug or other intervention within 3 months
+* Active sinonasal disease by nasal exam, i.e. rhinosinusitis, nasal polyps
+* Adults unable to consent
+* Prisoners, employees or subordinates
+* Individuals who are not yet adults (infants, children, teenagers)

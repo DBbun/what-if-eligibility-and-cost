@@ -1,0 +1,15 @@
+NCT06585254 | Long COVID | tVNS in Long COVID-19
+
+Inclusion Criteria:
+
+* Must have had documented Covid infection and then fulfill 2015 case definition for ME/CFS
+* Chalder Fatigue Scale score of 4 or greater
+* SF-36 Physical Function scale score ≤70
+* VAS values of 3 or higher from 0 \[none\] 3 \[substantial\] to 5 \[very severe burden\] on at least two of the following symptoms - fatigue; widespread pain, brain fog, post-exertional malaise
+
+Exclusion Criteria:
+
+* BMI ≥30
+* Hospitalized for COVID-19 infection
+* BMI ≥30
+* Pregnancy

@@ -1,0 +1,21 @@
+NCT05543590 | Long COVID | Effect of Plasmapheresis on Clinical Improvement and Biological Parameters of Patients With Long-haul COVID
+
+Inclusion Criteria:
+
+* Aged ≥ 18 years
+* Who have had confirmed SARS-COV2 infection (RT PCR) for at least 6 months
+* Having for more than 6 months at least 3 symptoms among the following: fatigue, post effort malaise, dyspnea, headache, diffuse myalgia/arthromyalgia, neuropathic pain, cognitive disorders, anosmia/ageusia
+* Whose above symptoms have an impact on daily activities
+* And/or on sick leave for more than 3 months
+* And/or having to take to bed for more than 2 hours a day
+* Having given free and informed written consent
+* Being affiliated with or benefiting from social security
+
+Exclusion Criteria:
+
+* With suspected Covid-19 but not confirmed by RT-PCR test
+* Having a known history of any other pathology that could be confused with the diagnosis of long COVID: multiple sclerosis, autoimmune disease (lupus and Gougerot syndrome, inflammatory muscle disease, and myasthenia gravis), untreated hypothyroidism, major depression, use of narcotics regular.
+* Unable to perform a cycle ergometer stress test
+* With innate or drug-induced coagulation disorders (oral or parenteral anticoagulation)
+* With contraindications to plasmapheresis such as: lack of peripheral venous access or unstable cardiac pathology
+* Pregnant or breastfeeding woman

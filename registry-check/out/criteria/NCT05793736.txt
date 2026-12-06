@@ -1,0 +1,10 @@
+NCT05793736 | Long COVID | Prevention of Long Covid Syndrome
+
+Inclusion Criteria:
+
+* People who have contracted Covid-19 and have symptoms attributable to Long syndrome
+
+Exclusion Criteria:
+
+* patients with cognitive difficulties and/or diagnosis of mental retardation
+* patients with severe comorbidities with the exception of anxious/depression symptoms arising in conjunction with the viral infection or long covid syndrome.

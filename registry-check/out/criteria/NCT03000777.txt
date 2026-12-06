@@ -1,0 +1,16 @@
+NCT03000777 | ME/CFS | Oral Melatonin Plus Zinc Supplementation in Chronic Fatigue Syndrome/Myalgic Encephalomyelitis (CFS/ME)
+
+Inclusion Criteria:
+
+* CFS patient based on the 1994 Centers for Disease Control and Prevention/Fukuda definition.
+* Patient who provided signed informed consent.
+
+Exclusion Criteria:
+
+* Patients who are participating in another clinical trial of the same or different nature previous 30 days prior to inclusion.
+* Any subject that, in the judgment of the investigator, is not able to follow the instructions or to perform a good completion of the treatment.
+* Subjects that do not provide signed informed consent.
+* Patients who are receiving any of the drugs or products that may interfere with the results, and whose withdrawal could be a relevant medical problem.
+* Patients receiving oral anticoagulants.
+* Pregnancy or lactation
+* Patients with hypersensitivity to melatonin and/or zinc.

@@ -1,0 +1,25 @@
+wage_basis,profile,offer,participant_hours,companion_hours,recovery_days,out_of_pocket,lost_wages,companion_time_value,total_cost,study_pays,net_to_participant
+BLS p25 $18.07/h,"A. No disability, works, drives self",Payment only ($100),4.5,0,0,42.8,81.31,0.0,124.11,100,-24.11
+BLS p25 $18.07/h,"A. No disability, works, drives self",Payment + mileage (business rate) + parking,4.5,0,0,42.8,81.31,0.0,124.11,142.8,18.69
+BLS p25 $18.07/h,"A. No disability, works, drives self",Payment + mileage + parking + companion's time,4.5,0,0,42.8,81.31,0.0,124.11,142.8,18.69
+BLS p25 $18.07/h,"A. No disability, works, drives self",Home visit + payment,3.0,0,0.0,0.0,54.21,0.0,54.21,100,45.79
+BLS p25 $18.07/h,"B. Energy-limiting illness, works, needs a driver",Payment only ($100),4.5,4.5,1,42.8,225.88,81.31,349.99,100,-249.99
+BLS p25 $18.07/h,"B. Energy-limiting illness, works, needs a driver",Payment + mileage (business rate) + parking,4.5,4.5,1,42.8,225.88,81.31,349.99,142.8,-207.19
+BLS p25 $18.07/h,"B. Energy-limiting illness, works, needs a driver",Payment + mileage + parking + companion's time,4.5,4.5,1,42.8,225.88,81.31,349.99,224.12,-125.88
+BLS p25 $18.07/h,"B. Energy-limiting illness, works, needs a driver",Home visit + payment,3.0,0,0.5,0.0,126.49,0.0,126.49,100,-26.49
+BLS p25 $18.07/h,"C. Energy-limiting illness, cannot work, needs a driver",Payment only ($100),4.5,4.5,2,42.8,0.0,81.31,124.11,100,-24.11
+BLS p25 $18.07/h,"C. Energy-limiting illness, cannot work, needs a driver",Payment + mileage (business rate) + parking,4.5,4.5,2,42.8,0.0,81.31,124.11,142.8,18.69
+BLS p25 $18.07/h,"C. Energy-limiting illness, cannot work, needs a driver",Payment + mileage + parking + companion's time,4.5,4.5,2,42.8,0.0,81.31,124.11,224.12,100.0
+BLS p25 $18.07/h,"C. Energy-limiting illness, cannot work, needs a driver",Home visit + payment,3.0,0,1.0,0.0,0.0,0.0,0.0,100,100.0
+BLS median $24.51/h,"A. No disability, works, drives self",Payment only ($100),4.5,0,0,42.8,110.3,0.0,153.09,100,-53.09
+BLS median $24.51/h,"A. No disability, works, drives self",Payment + mileage (business rate) + parking,4.5,0,0,42.8,110.3,0.0,153.09,142.8,-10.29
+BLS median $24.51/h,"A. No disability, works, drives self",Payment + mileage + parking + companion's time,4.5,0,0,42.8,110.3,0.0,153.09,142.8,-10.29
+BLS median $24.51/h,"A. No disability, works, drives self",Home visit + payment,3.0,0,0.0,0.0,73.53,0.0,73.53,100,26.47
+BLS median $24.51/h,"B. Energy-limiting illness, works, needs a driver",Payment only ($100),4.5,4.5,1,42.8,306.38,110.3,459.47,100,-359.47
+BLS median $24.51/h,"B. Energy-limiting illness, works, needs a driver",Payment + mileage (business rate) + parking,4.5,4.5,1,42.8,306.38,110.3,459.47,142.8,-316.67
+BLS median $24.51/h,"B. Energy-limiting illness, works, needs a driver",Payment + mileage + parking + companion's time,4.5,4.5,1,42.8,306.38,110.3,459.47,253.1,-206.38
+BLS median $24.51/h,"B. Energy-limiting illness, works, needs a driver",Home visit + payment,3.0,0,0.5,0.0,171.57,0.0,171.57,100,-71.57
+BLS median $24.51/h,"C. Energy-limiting illness, cannot work, needs a driver",Payment only ($100),4.5,4.5,2,42.8,0.0,110.3,153.09,100,-53.09
+BLS median $24.51/h,"C. Energy-limiting illness, cannot work, needs a driver",Payment + mileage (business rate) + parking,4.5,4.5,2,42.8,0.0,110.3,153.09,142.8,-10.29
+BLS median $24.51/h,"C. Energy-limiting illness, cannot work, needs a driver",Payment + mileage + parking + companion's time,4.5,4.5,2,42.8,0.0,110.3,153.09,253.1,100.0
+BLS median $24.51/h,"C. Energy-limiting illness, cannot work, needs a driver",Home visit + payment,3.0,0,1.0,0.0,0.0,0.0,0.0,100,100.0

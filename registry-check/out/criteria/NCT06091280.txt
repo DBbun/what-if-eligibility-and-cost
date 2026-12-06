@@ -1,0 +1,16 @@
+NCT06091280 | Long COVID | Home-Based Respiratory Muscle Strength Training Program for Individuals With Post-COVID-19 Persistent Dyspnea
+
+Inclusion Criteria:
+
+* Self-reported history of a positive COVID-19 diagnosis in the past.
+* Able to walk independently
+* Cognitively intact
+* English-speaking
+* Dyspnea at rest or with activity rated at 3 or greater on the Dyspnea on Exertion scale.
+* May use oxygen.
+* May be taking medications.
+
+Exclusion Criteria:
+
+* Individuals who are wheelchair bound or who cannot walk independently.
+* Individuals hospitalized for COVID-19 who self-report that they received mechanical ventilation during hospitalization.

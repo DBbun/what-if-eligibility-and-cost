@@ -1,0 +1,25 @@
+NCT06437210 | Long COVID | Evaluation of Treatment With Viusid in Post-COVID-19 Syndrome
+
+Inclusion Criteria:
+
+Patients with one or more of the following symptoms, persistent after suffering COVID-19:
+
+* Extreme tiredness (Fatigue).
+* Shortness of breath
+* Chest pain
+* Problems with memory or concentration ("Brain fog")
+* Insomnia
+* Palpitations
+* Dizziness
+* Tingling
+* Joint pain
+* Depression and anxiety
+* Tinnitus or ear pain
+* Malaise, diarrhea, stomach pain, loss of appetite
+* Fever, cough, headache, dry throat, changes in sense of smell or taste
+* Rash
+
+Exclusion Criteria:
+
+* Patients with a positive diagnosis of COVID-19 in the last 14 days.
+* Patients who have presented symptoms similar to Post-COVID syndrome prior to the onset of COVID-19 due to a concomitant disease.

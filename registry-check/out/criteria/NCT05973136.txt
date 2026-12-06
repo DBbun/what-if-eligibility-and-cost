@@ -1,0 +1,22 @@
+NCT05973136 | Long COVID | Telerehabilitation for Post COVID-19 Condition
+
+Inclusion Criteria:
+
+* Living in the community
+* Living near Sherbrooke (\<50km)
+* Having a diagnostic of COVID-19 confirmed (PCR) and post-COVID syndrome (according to the World Health Organization criteria)
+* Being aged between 25 and 65 years old
+* Having access to internet at home
+* Living with a family member/caregiver or having a telephone or a medical alert system (in case of emergency)
+* Reporting persistent fatigue symptoms according to the Fatigue Severity Scale (FSS) (score≥4/7)
+* Reporting functional limitations according to the Post-COVID-19 Functional Status scale (PCFS (score ≥2/4);
+* Being able to give free and informed consent (adequate understanding of the study protocol);
+* Agreeing to perform a pulmonary function test, an exercise stress test, and an ergospirometric exercise test (adequate understanding of steps and procedures);
+* Having a low exercise capacity and moderate-to-severe cardiovascular risk \<7 metabolic equivalent of a task (MET) or ≤9 if significant reduction of self-reported exercise tolerance according to the stress test performed on a treadmill - Cornell protocol);
+* Having no other potential explanatory causes for fatigue or reduced exercise capacity according to medical evaluation
+
+Exclusion Criteria:
+
+* Cognitive impairment: Mini-Mental State Examination (MMSE) ≤24/30
+* Inability to perform or understand study procedures
+* Medical contraindication

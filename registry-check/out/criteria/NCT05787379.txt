@@ -1,0 +1,14 @@
+NCT05787379 | Long COVID | Clinical Trial of a Provider Training to Improve Care for Veterans Experiencing Long-COVID
+
+Inclusion Criteria:
+
+* Part 1 and Part 2, English-speaking VA primary care providers will be included
+* Part 1, Veterans who self-identify as having Long-COVID will be included
+* Part 2, Veterans who meet criteria for Long-COVID assessed with modified DePaul Symptom Questionnaire version 2 will be included
+* Part 2, Veterans must also have a scheduled appointment with one of the participating clinicians within one to six months of the clinician being consented
+
+Exclusion Criteria:
+
+* Part 1 and Part 2, clinicians who have already taken Concordant Care training will be excluded
+* Part 1, Veterans will be excluded if they are not receiving care in the VA
+* Part 2, Veterans will be excluded if they were in the Intensive Care Unit (ICU) for COVID-19

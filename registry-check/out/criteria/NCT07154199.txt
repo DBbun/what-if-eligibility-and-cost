@@ -1,0 +1,12 @@
+NCT07154199 | Long COVID | Transcranial Ultrasound Stimulation for Cognitive Function Modulation in Patients With Post COVID-19 Brain Fog
+
+Inclusion Criteria:
+
+* Patients should have a history of COVID-19 infection (positive test results for either polymerase chain reaction or rapid antigen test) and report persistent brain fog (BF) symptoms at least 4 weeks after recovering from acute COVID-19.
+
+Exclusion Criteria:
+
+* 1\. Presence of any symptoms of cognitive impairment or other neurological symptoms prior to COVID-19 infection;
+* 2\. Structural MRI revealing significant intracranial lesions or structural abnormalities;
+* 3\. Development of severe neurological complications after COVID-19 infection, including delirium, cerebrovascular diseases, encephalitis, and epilepsy;
+* 4\. Other disorders that may cause cognitive impairment, including Dementia, Schizophrenia spectrum disorders, stroke, Alzheimer's disease, and Parkinson's disease.

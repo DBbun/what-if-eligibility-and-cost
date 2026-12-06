@@ -1,0 +1,14 @@
+NCT05965739 | Long COVID | RECOVER-NEURO: Platform Protocol, Appendix_A to Measure the Effects of BrainHQ, PASC CoRE and tDCS Interventions on Long COVID Symptoms
+
+Inclusion Criteria:
+
+1\. See NCT05965752 for RECOVER-NEURO: Platform Protocol level inclusion criteria which applies to this appendix
+
+Exclusion Criteria:
+
+1\. See NCT05965752 for RECOVER-NEURO: Platform Protocol level exclusion criteria which applies to this appendix
+
+Additional Appendix (Sub-study) Level Exclusion Criteria:
+
+1. Presence of metal objects in the head or neck
+2. Skin disorders or skin-sensitive areas near tDCS stimulation locations that would interfere with electrode placement or increase the risk of stimulation-induced damage, at the investigator's discretion

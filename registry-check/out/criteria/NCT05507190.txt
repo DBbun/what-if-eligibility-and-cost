@@ -1,0 +1,13 @@
+NCT05507190 | Long COVID | Self-management of Post COVID-19 Syndrome Using Wearable Biometric Technology
+
+Inclusion Criteria:
+
+* Post-COVID-19 ≥ 3 months after infection.
+* Mild to severe persistent respiratory symptoms
+* Access to a home internet
+
+Exclusion Criteria:
+
+* History of neurological disease or mental illness
+* Inability to ambulate independently without supervision
+* Inability to complete basic tasks on a smart phone or tablet

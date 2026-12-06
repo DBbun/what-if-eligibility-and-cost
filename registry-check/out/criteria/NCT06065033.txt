@@ -1,0 +1,34 @@
+NCT06065033 | Long COVID | Exercise Interventions in Post-acute Sequelae of Covid-19
+
+Inclusion Criteria:
+
+* 18-50 years of age
+* Diagnosed with Post Acute Sequelae of COVID-19
+* Physician clearance to undergo exercise training (see section titled cardiorespiratory fitness testing for details; page 6)
+* Complete COVID-19 vaccination status
+
+Exclusion Criteria:
+
+* Unstable angina or myocardial infarction in the past 4 weeks
+* Uncompensated heart failure
+* NYHA class IV symptoms
+* Complex ventricular arrhythmias
+* Musculoskeletal contraindications to stationary bicycling exercise
+* Symptomatic severe aortic stenosis
+* Acute pulmonary embolus
+* Acute myocarditis
+* Uncontrolled Hypertension as defined as systolic blood pressure \> 180 mm Hg or diastolic blood pressure \> 120 mm Hg
+* Medication non-compliance
+* Pregnant women-self reported
+* COPD GOLD stage D
+* Malignancy currently actively being treated
+* Uncontrolled Asthma
+* Uncompensated Cirrhosis of the Liver
+* Chronic Kidney disease requiring dialysis therapy
+* Symptomatic Anemia
+* Hemoglobin \<7g/dL
+* Poorly controlled diabetes or A1c\>9%
+* BMI \>35kg/m2
+* Pulmonary Hypertension stage IV
+* Any condition requiring supplemental oxygen
+* Multiple Sclerosis

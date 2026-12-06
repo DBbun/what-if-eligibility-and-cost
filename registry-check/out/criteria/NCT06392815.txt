@@ -1,0 +1,17 @@
+NCT06392815 | Lyme | 64Cu-DOTATATE-PET for Lyme Neuroborreliosis
+
+Inclusion Criteria:
+
+Age ≥ 18 years AND
+
+* Clinical suspicion of LNB AND
+* Must be able to read and understand the patient information and to give informed consent -
+
+Exclusion Criteria:
+
+* Pregnancy OR
+* Breast-feeding OR
+* Concluded antibiotic treatment OR
+* Weight more than the maximum weight limit for the PET/CT/MRI bed of the scanner (140 kg) OR
+* History of allergic reaction attributable to compounds of similar chemical or biologic composition to 64Cu-DOTATATE OR
+* Contraindications to MR (check list) -

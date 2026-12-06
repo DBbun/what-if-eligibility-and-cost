@@ -1,0 +1,23 @@
+NCT06974058 | Long COVID | Study to Investigate the Health Benefits of a Quercetin/Curcumin-Based Supplement for Mild to Moderate Long COVID-19 Symptoms
+
+Inclusion Criteria:
+
+* Age: 18 to 75 years.
+* History of confirmed COVID-19 infection at least 6 months prior to the enrollment.
+* Persistent mild to moderate COVID-19 symptoms for at least 3 months post-acute infection.
+* Diagnosis of Long COVID-19 based on WHO criteria.
+* Symptom burden score of ≥25 at baseline (V0) on the COVID-19 Yorkshire Rehabilitation Scale (C19-YRS).
+* At least one symptom scoring between 1-7 on the C19-YRS.
+* Stable medical condition: No recent hospitalization (past 3 months) due to acute illness.
+* Willing and able to adhere to the study protocol, including follow-up visits, symptom reporting, and compliance with supplementation
+
+Exclusion Criteria:
+
+* Hypersensitivity or allergy to quercetin, curcumin, or any component of the supplement (Nasafytol®).
+* Severe, uncontrolled chronic illness (e.g., severe heart failure, chronic kidney disease requiring dialysis, severe liver disease).
+* Regular use of quercetin or curcumin supplements within the last 3 months.
+* Use of anticoagulants (e.g., warfarin, heparin, DOACs) due to potential anticoagulant effects of quercetin/curcumin.
+* Acute illness at the time of screening.
+* Pregnancy or breastfeeding.
+* Use of immunosuppressive medications or corticosteroids within the past month.
+* Significant psychiatric disorder that may interfere with study compliance.

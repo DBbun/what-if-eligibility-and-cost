@@ -1,0 +1,12 @@
+NCT05705648 | Long COVID | Nutritional Management of Post COVID-19 Cognitive Symptoms
+
+Inclusion Criteria:
+
+* confirmed COVID infection, at least 3 months previously, with ongoing cognitive complaints
+* all other medical conditions stable, and on stable doses of medications (if required)
+
+Exclusion Criteria:
+
+* COVID infection not confirmed by PCR or Rapid test
+* unable to speak English
+* pre-COVID cognitve complaints, and/or medical diagnoses affecting cognitive function

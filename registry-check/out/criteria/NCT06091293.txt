@@ -1,0 +1,11 @@
+NCT06091293 | Long COVID | Narrative Intervention for Long COVID-19 (NICO)
+
+Inclusion Criteria:
+
+* Diagnosed with Long COVID
+* Have access to email weekly
+* Between the ages of 18-89 years old
+
+Exclusion Criteria:
+
+* Conflicting research study

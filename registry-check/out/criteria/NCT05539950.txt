@@ -1,0 +1,15 @@
+NCT05539950 | Long COVID | Cardiopulmonary Rehabilitation in Post-acute COVID-19 Syndrome
+
+Inclusion Criteria:
+
+* be willing and able to provide written informed consent and comply with all procedures required by the protocol
+* be 20 - 80 years of age at the time of signing the Informed Consent Form
+* diagnosed with COVID-19 with PCR and admitted with at least moderate COVID-19 disease (with clinical symptoms or imaging evidence of low respiratory tract involvement)
+* diagnosed with COVID-19 for over 4 weeks but less than 2 years with fatigue, shortness of breath, cough, weakness, or impairments of activities of daily life
+* able to cooperate with the rehabilitation programs and cycling
+
+Exclusion Criteria:
+
+* Patients under 20-year-old or over 80-year-old, pregnant, prisoners
+* Patients without national health insurance in Taiwan
+* The patient cannot follow instructions or cycling

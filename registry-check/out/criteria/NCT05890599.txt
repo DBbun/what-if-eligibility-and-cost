@@ -1,0 +1,19 @@
+NCT05890599 | Long COVID | Yoga Versus Health Education for the Treatment of Persistent Fatigue in Patients With Post COVID-19 Syndrome
+
+Inclusion Criteria:
+
+* Confirmed COVID-19 diagnosis
+* Follow-up symptoms of ≥ 12 weeks
+* Persistent fatigue (scores ≥4 on the binomial Chalder Fatigue Scale).
+* Self-assessment that fatigue was a consequence of COVID-19 disease
+* Age 18-65 years
+
+Exclusion Criteria:
+
+* Chronic medical conditions or regular use of medications associated with fatigue
+* Indication of health cause of fatigue other than post-COVID.
+* Indication of other factors as the main cause of fatigue
+* Physical limitations that do not allow participation in the yoga intervention
+* Pregnancy, breastfeeding
+* Concurrent participation in other clinical trials
+* Current yoga practice

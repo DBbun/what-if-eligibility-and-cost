@@ -1,0 +1,17 @@
+NCT06978582 | ME/CFS | Effectiveness and Safety of a Tele-Rehabilitation Program on Fatigue and Related Variables in Chronic Fatigue Syndrome and Post COVID Syndrome
+
+Inclusion Criteria:
+
+* Participants must be over 18 and under 70 years of age (to minimize the presence of comorbidities).
+* Participants must meet the latest established diagnostic criteria for Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS) and Post-Covid Syndrome, respectively.
+* Participants must have access to a computer, tablet, or mobile device with an internet connection to attend videoconference sessions.
+* Participants must have a mobile device compatible with the applications Cardiio: Heart Rate Monitor and Welltory, which will be used to measure heart rate (HR) and heart rate variability (HRV), respectively.
+* Participants must be able to remain seated in a chair for at least 45 continuous minutes.
+* Participants must have fluent comprehension of the Spanish language.
+* Any comorbid condition that could explain the symptomatology associated with the syndrome (such as post-infectious organ damage, heart disease, neurological disorders, cancer, severe psychiatric illness, or metabolic syndrome) must have been ruled out by a physician.
+
+Exclusion Criteria:
+
+* Recent suspicion of comorbid conditions that could explain the syndrome's associated symptoms, not yet ruled out by a qualified healthcare professional.
+* Inability to use basic software required for participation in the study (e.g., Microsoft Teams, completing a Google Forms questionnaire).
+* Unwillingness to make minor adjustments to daily habits.

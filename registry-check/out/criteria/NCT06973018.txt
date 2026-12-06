@@ -1,0 +1,15 @@
+NCT06973018 | Long COVID | Internet Delivered Cognitive Rehabilitation for Mild Cognitive Impairments
+
+Inclusion Criteria:
+
+* Enrolled in community neurorehabilitation in Stockholm, Sweden
+* Mild to moderate cognitive impairment as a consequence of acquired brain injury or nervous system disease
+* MoCA 21 ≥
+* Sufficient command of Swedish language
+* Access to internet connected device and internet connection
+
+Exclusion Criteria:
+
+* Severe and enduring psychiatric or behavioural disorders (i.e Schizophrenia, substance abuse)
+* Suspected or diagnosed dementia
+* Homelessness or other social instability rendering access to internet unpredictable

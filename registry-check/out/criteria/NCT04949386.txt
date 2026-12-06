@@ -1,0 +1,23 @@
+NCT04949386 | Long COVID | Safety, Tolerability and Efficacy of S-1226 in Post-COVID-19 Subjects With Persistent Respiratory Symptoms.
+
+Inclusion Criteria:
+
+* Subjects must meet the following criteria to be included in the study:
+
+  1. Male or Females between 18 -80 years of age at the time of consent
+  2. Able to provide informed consent.
+  3. Prior confirmed COVID-19 diagnosis by standard Real time Polymerase Chain Reaction (RT-PCR) assay or Immunoglobin M/G (IgM/IgG) rapid serological test at least 4 weeks prior to screening visit.
+  4. Ambulatory patients may be attending COVID long term follow up clinic or discharged from hospital for at least one week.
+  5. Evidence of new and/or persistent respiratory symptoms at least 4 weeks after the onset of acute COVID-19 infection. This will be determined by history of respiratory symptoms: cough, wheeze, limitation of activities.
+  6. Able to perform an exercise of moderate activity e.g., walking up a hill or climbing stairs (required to assess Borg RPE)
+  7. Able to walk unaided for a minimum distance of 10 meters (distance validated for completion of 6-minute walk test)
+
+Exclusion Criteria:
+
+* Subjects to whom any of the following applies will be excluded from the study:
+
+  1. Pregnancy or of childbearing age without a highly effective method or at least two forms of effective contraception and/ or abstinence for the duration of study. Highly effective methods of contraception (Contraception with \< 1% failure rate) are: hormonal contraceptives (e.g. combined oral contraceptives, patch, vaginal ring, injectables, and implants); intrauterine device (IUD) or intrauterine system (IUS); vasectomy and tubal ligation. Effective methods of contraception may include barrier methods of contraception (e.g., male condom, female condom, cervical cap, diaphragm, contraceptive sponge).
+  2. Breastfeeding females.
+  3. Evidence of active thromboembolic disorder - defined by those receiving parenteral anticoagulant or thrombolytic therapy.
+  4. Pre-existing evidence of unstable angina and myocardial infraction during the previous month, contraindications to the 6MWT.
+  5. Subject, who in the opinion of the Investigator, is unsuitable to participate.

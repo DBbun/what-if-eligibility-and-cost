@@ -1,0 +1,12 @@
+NCT07880171 | Long COVID | Intensive Home-based Transcranial Direct Current Stimulation for Long COVID
+
+Participants were recruited from the specialised Long COVID Unit at Basurto University Hospital (Bilbao, Spain)
+
+Inclusion Criteria:
+
+* Met the World Health Organization clinical case definition for post-COVID-19 condition
+* Suffered severe fatigue (Fatigue Assessment Scale \[FAS\] score ≥42).
+
+Exclusion Criteria:
+
+Exclusion criteria included age younger than 18 years or older than 65, pregnancy, recent initiation or modification of antidepressant or analgesic treatments within the previous month, major neurological or systemic disorders potentially explaining the symptoms, active substance abuse, and contraindications to tDCS such as metallic cranial implants, cochlear implants, ventricular shunts, or cardiac pacemakers. Patients unable to correctly self-administer the intervention at home were also excluded.

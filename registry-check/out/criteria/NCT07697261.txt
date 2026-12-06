@@ -1,0 +1,25 @@
+NCT07697261 | Long COVID | Fatigue in Long COVID
+
+Inclusion Criteria:
+
+* The inclusion criteria for participants are:
+
+  1. Adults aged 18 to 65 years
+  2. Meeting the WHO clinical case definition for long COVID and
+  3. Self-reported experiencing long COVID symptoms such as fatigue, muscle pain, and brain fog.
+  4. Reporting a minimum score of ≥35 on the Checklist Individual Strength CIS-fatigue domain.
+  5. Able to speak and read English
+  6. Scoring higher in contemplation, action or maintenance scores than the precontemplation phase on the readiness to change questionnaire
+  7. Provides consent for study participation.
+  8. Consistent access to an internet-connected device (e.g., smartphone, tablet, laptop) that can facilitate access to the study interventions.
+
+Exclusion Criteria:
+
+* The exclusion criteria are:
+
+  1. Long COVID participants whose presentation is primarily restricted to anosmia.
+  2. Participants with Post-Intensive Care Syndrome (PICS) or serious organic sequelae of COVID-19, such as structural lung injury attributable to mechanical ventilation or other organ damage requiring ongoing specialist management.
+  3. Participants who will not be able to attend intervention sessions or follow up visits due to anticipated significant life changes or relocation.
+  4. Unable to provide informed consent (e.g. cognitive disability, language barrier)
+  5. Co-morbidities that likely to impair function for as long or longer than long COVID
+  6. Current participation in psychotherapy, structured physical rehabilitation (e.g., physiotherapy or occupational therapy), or another trial that does not permit co-enrollment.

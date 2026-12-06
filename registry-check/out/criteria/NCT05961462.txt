@@ -1,0 +1,17 @@
+NCT05961462 | Long COVID | Effects of Exercise Training on Patients With Long COVID-19
+
+Inclusion Criteria:
+
+1. 18-75 years old;
+2. Complicated with at least one of the following symptoms within 3 months after COVID-19 infection, lasts for at least 2 months, and is not caused by other diseases: Cough, fatigue, memory loss, concentration problems, palpitation easily or rapid heartbeat, chest tightness or chest pain, pain (head, limbs, lower back), slow thinking or reaction, eye discomfort or decreased vision, shortness of breath or difficulty breathing at rest, diarrhea, loss of taste or decreased taste, insomnia, hair loss, other new symptoms after COVID-19 infection
+3. Tested positive for COVID-19 quantitative Reverse Transcription-Polymerase Chain Reaction (RT-PCR) or antigen kit and turned negative for at least 4 weeks before inclusion;
+4. The patient understands and signs the informed consent form.
+
+Exclusion Criteria:
+
+1. Infected with COVID-19 within one month
+2. Conditions that may be worsened by exercise, such as acute cardiac insufficiency, exercise asthma, epilepsy, etc.
+3. Physical disabilities caused by bone and joint or neuromuscular diseases,
+4. Complicated with other serious diseases (such as unstable angina, resting oxygen saturation \< 93%, untreated heart failure, uncontrolled arrhythmia, uncontrolled hypertension, uncontrolled type 2 diabetes),
+5. Women during pregnancy and lactation;
+6. Patients was assessed unsuitable for this study.

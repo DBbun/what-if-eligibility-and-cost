@@ -1,0 +1,22 @@
+NCT05483829 | Long COVID | Digital Health Intervention Based on Artificial Intelligence to Support the Personalized Recovery of Long COVID Patients Affected by Fatigue (AIDA)
+
+Inclusion Criteria:
+
+* Legal adults (older than 18)
+* Long COVID diagnosis within the last year
+* In possession of a compatible smartphone (Android OS v4.4 or higher)
+* Reporting any of these symptoms:
+
+  * Fatigue
+  * Dyspnea
+  * Anxiety
+  * Stress
+  * Depression
+  * Sleep disorder
+
+Exclusion Criteria:
+
+* Hospital admission during follow-up due to pathology not related to COVID-19
+* Patients without digital literacy or who cannot use the mobile application.
+* Known severe psychiatric illness or cognitive impairment
+* Being pregnant (or suspected to be pregnant)

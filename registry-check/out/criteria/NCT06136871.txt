@@ -1,0 +1,17 @@
+NCT06136871 | Long COVID | Cognitive Rehabilitation in Post-COVID-19 Syndrome
+
+Inclusion Criteria:
+
+* self-reported cognitive symptoms persisting for at least 6 weeks following COVID-19 infection (Cognitive Failures Questionnaire (CFQ) score \>43)
+* self-identified activity performance goals per the Canadian Occupational Performance Measure (COPM)
+* documented prior diagnosis of COVID-19
+* read, write, and speak English fluently
+* ability to provide valid informed electronic consent
+
+Exclusion Criteria:
+
+* diagnosis of severe neurological or psychiatric condition(s)
+* dementia symptoms as indicated by a score of \<23 on the Montreal Cognitive Assessment (MoCA)
+* untreated sleep apnea (≥5 on the STOPBANG)
+* prior cancer treatment
+* severe depressive symptoms (\>21 on the Patient Health Questionnaire-9)

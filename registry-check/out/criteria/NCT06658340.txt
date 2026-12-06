@@ -1,0 +1,12 @@
+NCT06658340 | Long COVID | Feasibility of a Well-being Promotion Self-management Intervention in Post-COVID-19 Patients
+
+Inclusion Criteria:
+
+* Strongly suspected or clinically confirmed post-COVID-19 syndrome, i.e. confirmed symptoms persisting for at least 3 months after strongly suspected or confirmed SARS-CoV-2 infection
+* Ages ≥18 years
+* Dutch proficiency
+* Provided informed consent
+
+Exclusion Criteria:
+
+* Recent (\<5 years) diagnosis of a mood disorder, anxiety disorder or other psychiatric condition

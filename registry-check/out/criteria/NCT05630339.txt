@@ -1,0 +1,13 @@
+NCT05630339 | Long COVID | Magnesium and Vitamin D Combination for Post-COVID Syndrome
+
+Inclusion Criteria:
+
+* Men and women aged 18 or older.
+* Previous diagnosis of COVID-19, confirmed by Real Time Polymerase Chain Reaction (RT-PCR) for Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2)
+* Diagnosis of post-COVID syndrome
+* Hypomagnesemia
+* Vitamin D deficiency
+
+Exclusion Criteria:
+
+* Subjects who have received magnesium and/or vitamin D supplements in the last 30 days

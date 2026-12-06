@@ -1,0 +1,14 @@
+NCT06535165 | Long COVID | Effect of Red Beetroot Juice Intake in Adults With Long COVID-19
+
+Inclusion Criteria:
+
+* a certification of a previous SARS-CoV-2 infection
+* a negative COVID-19 swab test at least four weeks prior to the screening visit
+* meet the criteria for long-COVID diagnosis according to the World Health Organization criteria
+* report persistent fatigue
+
+Exclusion Criteria:
+
+* intolerance to beetroot juice or its derivatives
+* clinical conditions and/or use of medications that may interfere with trial outcomes (e.g., pregnancy or breastfeeding, diabetes, use of steroids or non-steroidal anti-inflammatory drugs, immunosuppressants, nitrates)
+* participation in other intervention trials for long-COVID

@@ -1,0 +1,17 @@
+NCT05951803 | Long COVID | Effectiveness of a Psychological Intervention on Mental Health and Sleep.
+
+Inclusion Criteria:
+
+* Have a personal pathological history of diagnosis of COVID-19 (mild or severe) by PCR test or antigen test in the last 6 months.
+* Present symptoms of insomnia.
+* Present anxiety symptoms.
+* Present symptoms of depression.
+* Be between 18 and 40 years old.
+* Have digital devices such as a computer, tablet or smartphone with internet access.
+
+Exclusion Criteria:
+
+* Being in psychological or pharmacological treatment to control insomnia, anxiety, depression, at the time of the study.
+* Presenting symptoms of another sleep disorder such as obstructive sleep apnea, restless legs syndrome, or sleep disorder due to work hours (1).
+* Suffering from cardiorespiratory or neurological sequelae of COVID-19 do not allow the participant to take the treatment.
+* Consume psychoactive substances of abuse (Cannabis, cocaine, solvents, cannabidiol).

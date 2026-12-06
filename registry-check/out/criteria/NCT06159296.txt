@@ -1,0 +1,12 @@
+NCT06159296 | Long COVID | Effect of Inhaled Hydroxy Gas on Long COVID Symptoms
+
+Inclusion Criteria:
+
+* Any moderate or severe pain, breathlessness, or fatigue associated with long COVID
+* live within an hour's drive of the Oxford Brookes campus
+
+Exclusion Criteria:
+
+* Pre-existing secondary diseases; tumors, mental health conditions, chronic respiratory conditions such as Chronic Obstructive Pulmonary Disease (COPD), and cardiac disease
+* Previous requirement of ICU treatment due to COVID
+* Acute or chronic infections or no pre-existing autoimmune diseases

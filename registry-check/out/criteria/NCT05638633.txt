@@ -1,0 +1,45 @@
+NCT05638633 | Long COVID | Prednisolone and Vitamin B1/6/12 in Patients With Post-Covid-Syndrome
+
+Inclusion Criteria:
+
+1. adult patients (at least 18 years old)
+2. history of SARS-CoV-2 infection at least 12 weeks ago (the infection must be documented by either a positive PCR or antibody-Test or be confirmed by the patient's GP)
+3. symptoms concerning at least one of the following domains: fatigue, dyspnea, cognition, anxiety, depression
+4. above mentioned symptom(s) that developed during or after the SARS-CoV-2 infection, that persist until study inclusion, and that are associated with COVID 19 as assessed by the patients' general practitioner or the local investigator
+
+Exclusion Criteria:
+
+1. acute Coronavirus disease (COVID-19) at baseline visit
+2. patients who were treated in the intensive care unit because of COVID-19
+3. pregnancy/ breastfeeding
+4. diabetes mellitus
+5. PC19S symptoms that can be explained by an alternative diagnosis
+6. History of severe medical conditions such as
+
+   * concomitant acute infectious disease
+   * gastrointestinal ulcer
+   * liver disease/liver cirrhosis
+   * malabsorption or condition after bariatric surgery
+   * chronic airway disease
+   * chronic heart failure \[New York Heart Association (NYHA) III and IV\]
+   * neurological disorders
+   * untreated hypothyroidism
+   * significantly impaired glucuronidation
+   * immunodeficiency or a chronically weakened immune system
+   * mental disorders
+   * active cancer
+   * any other severe medical conditions that preclude participation as determined by responsible physician
+7. current use of
+
+   * immunosuppressive drugs
+   * non-steroidal antiinflammatory drugs (NSAID)
+   * fluoroquinolones
+   * anticoagulation
+   * any other drug that could exhibit clinically relevant interactions with the study medication (as described in Fachinformation Prednisolon STADA®, Predni H Tablinen® Zentiva or Fachinformation Vitamin B komplex Hevert). The decision on the clinical relevance of the interactions is at the discretion of the clinical investigator.
+8. systemic treatment with prednisolone for at least 7 days or any parenteral application since the end of the acute phase of COVID-19; treatment with vitamins B1, B6, or B12 in doses equivalent to the dose of the study medi-cation for at least 7 days or any parenteral application since the end of the acute phase of COVID-19; vitamin supplements containing vitamin B1, B6, or B12 should have been ceased at least 4 weeks prior to the inclusion of the study
+9. known allergies and contraindications to the intervention drugs
+10. need of care and/or peer dependency
+11. nursing home residents
+12. inability to understand the scope of the study, to follow study procedures and to give informed consent or to attend the study sites
+13. participation in another interventional trial at the same time or within the past 3 months before enrolment
+14. female patients considering to get pregnant during the first month of the trial and within 1 week after the last dose of study drug(s)

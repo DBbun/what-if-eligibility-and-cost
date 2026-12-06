@@ -1,0 +1,18 @@
+NCT06492798 | Long COVID | Effectiveness and Safety of Mesenchymal Stem Cell Therapy in Long COVID Patients
+
+Inclusion Criteria:
+
+* Meeting the diagnostic criteria for Long COVID according to WHO.
+* Main symptoms assessed based on CTCAE 5.0.
+* Symptoms evaluated for exclusion reasons of other diseases by relevant specialists.
+* No recent plans for pregnancy (negative pregnancy test within 72 hours for women of childbearing age prior to the start of the trial), and willing to use effective non-pharmaceutical contraceptive measures during the study.
+* Signed informed consent forms and agreements to participate in this clinical trial.
+
+Exclusion Criteria:
+
+* Active malignant tumors.
+* Active infections.
+* Abnormal liver or kidney function (ALT, AST \> 2 times the upper limit of normal; Cr \> 2 times the upper limit of normal).
+* Women who are pregnant, lactating, or planning to become pregnant during the trial.
+* Participated in other clinical trials within the last 3 months prior to screening.
+* Other reasons deemed inappropriate for participation by the investigator.

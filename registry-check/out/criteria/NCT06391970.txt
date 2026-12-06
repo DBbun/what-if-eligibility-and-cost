@@ -1,0 +1,13 @@
+NCT06391970 | Long COVID | Digital Cognition Study During Long-COVID
+
+Inclusion Criteria:
+
+* Participants who have previously participated in the Predi-COVID study (Registration number NCT04380987), or who have experienced COVID-19 at least once before 2022.
+* Participants who have signed the informed consent form
+* Participants aged between 25 and 65 years old
+
+Exclusion Criteria:
+
+* Psychological or neurological disorders history especially those detected before the COVID-19 disease (e.g. epilepsy, stroke, chronic fatigue) as well as treatment that could interfere with the assessment (e.g., antipsychotics, antidepressants, mood stabilizers, antiepileptics, benzodiazepines)
+* Poor eyesight, rendering the use of the digital device impossible
+* Inability to speak the proposed languages

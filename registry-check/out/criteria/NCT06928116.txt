@@ -1,0 +1,16 @@
+NCT06928116 | Long COVID | Heat thErapy And mobiLity in COVID-19 Survivors
+
+Inclusion Criteria:
+
+* Between the ages of 50 and 90 years
+* Free from orthopedic limitations that would prohibit performing leg exercise
+* BMI \< 40 kg/m2 and weigh \< 400lbs
+* Previously contracted Covid-19 and have persistent symptoms such as a fatigue or decline in physical function, for at least 2 months following SARS-CoV-2 infection
+
+Exclusion Criteria:
+
+* Unable to give written informed consent
+* Women who are pregnant, breastfeeding, or likely to become pregnant within the next 6 months
+* Claustrophobia
+* Orthopedic limitations that would prohibit them from walking
+* Currently enrolled in an exercise-based or respiratory muscle rehabilitation program.

@@ -1,0 +1,17 @@
+NCT05780450 | Long COVID | Effectiveness of Transcranial Direct Current in Patients With Persistent COVID-19 With Headaches and Chronic Pain.
+
+Inclusion Criteria:
+
+* Patients with Persistent Covid
+* Men and women
+* All ages from 16 years old
+* Patients who passed the Covid in its acute phase in an asymptomatic, mild and severe way.
+
+Exclusion Criteria:
+
+* Patients without confirmation with positive PCR in the acute phase of Covid-19
+* Patients with Persistent Covid who do not have at least one of these symptoms: migraines, headaches, chronic pain, neuropathic pain, arthralgia, myalgias
+* Patients with pacemaker / defibrillator
+* Patients with brain implants
+* Patients with cranial fractures
+* Pregnant

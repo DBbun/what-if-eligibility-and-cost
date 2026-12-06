@@ -1,0 +1,12 @@
+NCT07352254 | ME/CFS | OutreAch MediCal Care for HousEbound Patients With Post-COVID-19 Syndrome or ME/CFS of Any Cause (ACCESS)
+
+Inclusion Criteria:
+
+* ME/CFS according to the Canadian Consensus Criteria
+* Bell Score ≤ 30
+* Duration of the postexertional malaise (PEM) \> 14 hours
+* Age \> 18 years and \< 70
+
+Exclusion Criteria:
+
+\- Pre-existing conditions or comorbidities that have (or could have) led to a restriction of mobility or mental capacity, such as various diseases of the central nervous system.

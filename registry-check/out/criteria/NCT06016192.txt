@@ -1,0 +1,13 @@
+NCT06016192 | Long COVID | Aerobic Training for Rehabilitation of Patients With Post Covid-19 Syndrome
+
+Inclusion Criteria:
+
+* a history of (at least one) Covid-19 infection
+* ongoing or newly expressed performance deficits lasting for at least 3 months prior to recruitment
+* referral to inpatient rehabilitation
+* signed informed consent
+
+Exclusion Criteria:
+
+* unstable condition
+* incapable of understanding study information

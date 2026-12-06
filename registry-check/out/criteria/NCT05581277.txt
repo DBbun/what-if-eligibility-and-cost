@@ -1,0 +1,20 @@
+NCT05581277 | Long COVID | Efficacy of the Unified Protocol for Transdiagnostic Treatment of Emotional Disorders (UP) in People With Post Covid-19 Condition.
+
+Inclusion Criteria:
+
+* Belong to the autonomous community of Aragón
+* Be at least 18 years of age
+* Have a good understanding of Spanish
+* SARS CoV 2 infection documented by PCR, Ag test or serology
+* Persistence of symptoms beyond 12 weeks after acute SARS CoV 2 infection
+* Emotional symptoms (score equal to or greater than 8 points in anxious symptomatology(OASIS) and/or equal to or greater than 7 points in depressive symptomatology (ODSIS)) and/or diagnosis of Emotional disorder (ED)
+* Internet access available
+* Signed informed consent.
+
+Exclusion Criteria:
+
+* Participating in the trial "Specialized nutritional intervention and rehabilitative treatment for improvement of quality of life in a cohort of patients with post covid-19 condition"
+* That the symptom(s) already existed prior to acute SARS CoV 2 infection
+* Receiving psychological and/or pharmacological treatment for a mental disorder at present
+* Having a diagnosis of severe mental disorder
+* Active suicidal ideation at the time of evaluation.

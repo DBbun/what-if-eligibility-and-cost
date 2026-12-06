@@ -1,0 +1,10 @@
+NCT03502044 | ME/CFS | New MRT Imaging Biomarkers and Treatment With Kinetic Oscillatory Stimulation (KOS) in Nasal Cavity for Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS)
+
+Inclusion Criteria:
+
+* Diagnosis of Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS) established by Consultant in Neurology.
+
+Exclusion Criteria:
+
+* Any cardiovascular disease.
+* Any other condition considered by the physician to render the patient unsuitable for participation in the study.

@@ -1,0 +1,33 @@
+NCT04532827 | ME/CFS | Web-based Rehabilitation for Persistent Physical Symptoms.
+
+Inclusion Criteria:
+
+* Fluent Finnish (web-program is in Finnish)
+* Duration of the symptoms Onset of symptoms with disability maximum of 3 years before the study
+* Symptomatology A) Indoor air-related symptoms or B) Persistent, chronic fatigue
+
+A) Indoor air-related symptoms
+
+1. Self-reported symptoms attributed to indoor (non-industrial) environments include: i) symptoms from at least two different organ systems eg. respiratory, digestive or nervous system.
+2. Symptoms recurrently i) occur in more than one indoor environment or ii) continue despite environmental improvements (e.g. study or work arrangements and/or workplace repairs)
+
+or
+
+B) Chronic fatigue
+
+1. Post-exertional malaise and/ or post-exertional fatigue.
+2. Unrefreshing sleep or disturbance of sleep quantity or rhythm disturbance.
+3. Multiorgan symptoms i) Pain, often widespread, ii) Two of more neurological or cognitive symptoms, iii) At least two symptoms of following categories: Autonomic manifestations, neuroendocrine manifestations or immune manifestations
+
+   * Duration and severity of the condition: Symptoms minimum of six months; Symptoms are not lifelong and result in substantial functional restrictions in daily life.
+
+Exclusion Criteria:
+
+* Work situation: Long sick leave (≥3 months) without return to work plan, not actively participating in study or work life (retired or unemployed)
+* Medical reasons
+
+  1. Some serious and/or acute medical disease or illness explains the symptoms i) Somatic disease that explains the symptoms (e.g. uncontrolled asthma, hypothyroidism, sleep apnea)
+  2. Psychiatric disorder (bipolar disorder, psychotic disorders, alcohol and/or drug dependency or abuse, eating disorders, and/or severe mood disorders)
+  3. Developmental disorders
+* Current psychotherapy
+* Other Patient refusal

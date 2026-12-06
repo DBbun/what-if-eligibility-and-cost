@@ -1,0 +1,17 @@
+NCT07254377 | Long COVID | Design and Validation of Innovative Strategies Based on Dual-Task Approach
+
+Inclusion Criteria:
+
+* Diagnosis of stroke outcomes, Multiple Sclerosis (MS), or Parkinson's disease (PD).
+* For stroke outcomes: patients must be able to walk independently for at least 6 minutes without resting.
+* For MS: diagnosis according to the 2017 revised McDonald criteria; relapsing-remitting or secondary progressive forms; age 25-65 years; Expanded Disability Status Scale score between 2.5 and 6.0.
+* For PD: idiopathic Parkinson's disease.
+* For each neurological condition, half of the participants must have had Severe Acute Respiratory Syndrome Coronavirus 2 infection with neurological symptoms attributable to CNS involvement lasting at least 4 weeks.
+* Ability to provide informed consent.
+
+Exclusion Criteria:
+
+* Cognitive or motor comobidity;
+* Severe visual or hearing impairments that may compromise understanding of exercises
+* Language impairments, such as aphasia
+* Inability to walk independently

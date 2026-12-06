@@ -1,0 +1,18 @@
+NCT05227170 | Long COVID | Impact of Lp299v on Vascular Function in Patients With PASC
+
+Inclusion Criteria:
+
+* Ages 18 to 89 years
+* 30-180 days post-COVID-19 diagnosis
+* PASC diagnosed based on symptom report/expert physician judgement
+
+Exclusion Criteria:
+
+* Antibiotics within four weeks of enrollment
+* History of chronic diseases (renal insufficiency, liver dysfunction, cancer requiring systemic treatment within 3 years of enrollment)
+* History of cognitive impairment/inability to follow study procedures
+* Short gut syndrome, inflammatory bowel disease, or an ileostomy.
+* Subjects currently taking Vitamin K antagonists such as coumadin or warfarin
+* Pregnant at the time of screening
+* Unstable coronary artery disease (new symptoms or event within 30 days of enrollment)
+* Daily alcohol use (may interfere with Lp299v's action)

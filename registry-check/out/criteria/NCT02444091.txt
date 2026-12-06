@@ -1,0 +1,28 @@
+NCT02444091 | ME/CFS | Cyclophosphamide in Myalgic Encephalopathy/ Chronic Fatigue Syndrome (ME/CFS)
+
+Inclusion Criteria:
+
+* Patients with ME/CFS according to "Canadian" criteria (2003)
+* Duration of ME/CFS at least 2 years
+* Mild/Moderate, Moderate, Moderate/Severe and Severe ME/CFS may be included
+* Age 18-65 years
+* Signed informed consent
+
+Exclusion Criteria:
+
+* Patients with fatigue who do not comply by the diagnostic "Canadian" criteria (2003) for ME/CFS
+* Duration of ME/CFS less than 2 years
+* Mild ME/CFS
+* Very severe ME/CFS (bedridden requiring help for all tasks)
+* Patients where the workup uncovers other pathology as possible cause of symptoms
+* Pregnancy or breast feeding
+* Previous malignant disease (except basal cell carcinoma of skin and cervical carcinoma in situ/dysplasia)
+* Previous long-term systemic treatment with immunosuppressive agents (e.g. azathioprine, ciclosporin, mycophenolate mofetil). Except steroid treatment for e.g. obstructive lung disease or autoimmune diseases such as e.g. ulcerative colitis
+* Serious endogenous depression
+* Lack of ability to complete the study including follow-up
+* Reduced renal function (creatinine \> 1.5 x UNL)
+* Reduced liver function (bilirubin or transaminases \> 1.5 x UNL)
+* Known hypersensitivity to cyclophosphamide or metabolites
+* Reduced bone marrow function
+* Ongoing cystitis or urinary tract obstruction
+* Known HIV positivity, previous hepatitis B or hepatitis C, or reason to suspect other ongoing and clinically relevant infection

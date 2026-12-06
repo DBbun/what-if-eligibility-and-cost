@@ -1,0 +1,25 @@
+NCT06570239 | Long COVID | Evaluation of the Effectiveness of a Spa Treatment for People With Post-Covid 19 Conditions.
+
+Inclusion Criteria:
+
+* Person who has received full information about the organisation of the research, who has not
+* to their participation and the use of their data, and who have given their free and free and informed consent in writing,
+* Patients aged 18 and over,
+* Patients with a history of symptomatic Covid-19 infection documented by RTPCR, antigenic test, positive serology in a patient not previously vaccinated or other virological diagnostic test validated at the patient's inclusion date,
+* A person who has not required hospitalisation for treatment in the initial phase of Covid-19,
+* Person presenting at least two common symptoms of the post-Covid condition from among fatigue, breathlessness, cognitive dysfunction, appearing de novo and evolving for more than for more than 12 weeks and present for more than 8 weeks,
+* Initial and prolonged symptoms not explained by another diagnosis with no known link to with Covid-19,
+* Normal SpO2 at rest not decreasing beyond 4% on exercise,
+* Membership of a social security scheme or beneficiary of such a scheme.
+
+Exclusion Criteria:
+
+* Acute cardiovascular disease (acute coronary syndrome, arrhythmia, heart failure, venous thromboembolism venous thromboembolic disease, myocarditis, stroke, acute ischaemia, etc.) less than stroke, acute ischaemia, etc.) less than 3 months old and at risk of recurrence or decompensation,
+* Respiratory disease: COPD, interstitial fibrosis, exercise-induced desaturation, sleep apnoea
+* Stroke less than 6 months old,
+* Pregnant women,
+* Adults subject to a legal protection measure (guardianship, curatorship, safeguard of justice),
+* Serious and unstable psychiatric pathology, severe depressive syndrome, delirious decompensation, panic attacks, anxiety-depression syndrome,
+* Acute and progressive conditions (infectious, cancerous and inflammatory),
+* Person with a contraindication to hydrokinesitherapy and crenotherapy crenotherapy (infected dermatoses, severe immune deficiencies, inflammatory diseases, faecal or urinary incontinence, presence of a suprapubic or intravenous catheter, colostomy, hydrophobia)
+* Refusal to sign the free and informed consent form

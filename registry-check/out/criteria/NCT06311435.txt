@@ -1,0 +1,12 @@
+NCT06311435 | Long COVID | Utilizing Novel Blood RNA Biomarkers as a Diagnostic Tool in the Identification of Long COVID-19
+
+Inclusion Criteria:
+
+* Mentally capable of understanding and completing informed consent for the study.
+* Precipitants with a lab verified diagnosis of SARS-CoV-2 or clinician note/record that an appropriate rapid test for SARS-CoV-2 was positive.
+* To qualify for long COVID group participants will need to have new, persistent symptoms related to SARS-CoV-2 infection. iv. No one under the age of 18.
+
+Exclusion Criteria:
+
+* Subject is unable to provide informed consent.
+* Primary Investigator or Sub-Investigator determines the participant's ongoing medical complaints that began after 1 November 2019 are not related to SARS-COV-2 but another disease process.

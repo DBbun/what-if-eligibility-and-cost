@@ -1,0 +1,12 @@
+NCT05571852 | Long COVID | Personalized Computerized Training Program for Cognitive Dysfunction After COVID-19
+
+Inclusion Criteria:
+
+* Adults (older than 18 years old).
+* History of infection with COVID-19 at least 3 months prior to expression of interest.
+* Presence of self-perceived cognitive dysfunction associated with PACS (concentration problems or brain fog).
+
+Exclusion Criteria:
+
+* Completion of less than 10 training sessions.
+* Not completing the final evaluation after the 8-week training period.

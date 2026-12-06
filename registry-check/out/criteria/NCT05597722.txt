@@ -1,0 +1,22 @@
+NCT05597722 | Long COVID | Addressing Cognitive Fog in Long-COVID-19 Patients
+
+Inclusion Criteria:
+
+* History of SARS-CoV-2 infection as defined as a positive PCR or home antigen test
+* Patients with Long-COVID as defined as COVID symptoms that persist for three months or longer.
+* Between the ages of 21 and 65
+* Moderate cognitive impairment (MOCA score to meet criteria is \< or =18) present for at least 3 months
+* Response of "No" to the screening question, "Are you pregnant or do you plan to become pregnant in the next 3 months?"
+* Access to a smartphone
+
+Exclusion Criteria:
+
+* History of dementia, psychosis, mania, addiction or current conditions requiring immediate hospitalization
+* Previous adverse or allergic reaction to Adderall or other amphetamines
+* Pre-existing cardiac or kidney condition, severe hypertension, glaucoma, advanced arteriosclerosis, hyperthyroidism, and taking an MAOI within the past 14 days
+* Current or past substance misuse
+* Previous use of RxWell (completed 3 or more techniques)
+* Current use of amphetamine-dextroamphetamine
+* History of uncontrolled blood pressure
+* Subjects taking Methylphenidate; Lisdexamfetamine; non-Adderall amphetamine products; Atomoxetine; Viloxazine; Modafinil; Armodafinil; Nortriptyline and other tricyclic drugs; Bupropion; Tramadol; and Monoamine Oxidase Inhibitor (MAOI) drugs (including Linezolid).
+* Inability to pay for study medication.

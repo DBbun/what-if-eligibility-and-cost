@@ -1,0 +1,16 @@
+NCT06208761 | Long COVID | Triphala Supplementation and High-intensity Interval Exercise and Immune System Function and Oxidative Stress
+
+Inclusion Criteria:
+
+* Passed COVID-19 infection for at least 4 weeks with a symptom of long COVID including regular fatigue, headache, inability to concentrate, hair loss, and dyspnea (the symptom was exacerbated by exercise or concentration)
+* Aged between 18 to 59 years
+* Normal body mass index (BMI 18.5 to 24.9 kg/m2)
+
+Exclusion Criteria:
+
+* Regular exerciser (\>2 times per week or \>150 min per week)
+* Regular intake of dietary supplements, i.e., vitamins, antioxidants, herbs
+* Regular smokers or alcohol drinkers (\>2 times per week)
+* Food allergy, especially herbs i.e., emblic myrobalan, chebulic myrobalan, beleric myrobalan
+* Hypertension, diabetes, cardiovascular disease, respiratory disease, endocrine disease, neuromuscular disease, musculoskeletal disease, liver disease, renal disease, immune disease, infectious disease, or cancer
+* Current signs or symptoms of infection, i.e., fever, hyperpnea, dyspnea, and palpitations

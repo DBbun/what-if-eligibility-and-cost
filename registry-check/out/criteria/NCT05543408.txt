@@ -1,0 +1,14 @@
+NCT05543408 | Long COVID | Long COVID-19 Syndrome in Primary Care: A Novel Protocol of Exercise Intervention "CON-VIDA Clinical Trial"
+
+Inclusion Criteria:
+
+* People over 18 years of age.
+* Persistent symptoms of COVID \>3 months of duration since infection.
+* Have no medical contraindications incompatible with the practice of exercise.
+* Do not meet the general 2020 recommendations for physical activity established by the World Health Organization2 (i.e., at least 150-300 minutes of moderate-intensity aerobic physical activity; or at least 75-150 minutes of vigorous-intensity aerobic physical activity; or an equivalent combination of moderate- and vigorous-intensity activity throughout the week).
+* Provide signed informed consent.
+
+Exclusion Criteria:
+
+* Presence of uncontrolled serious medical illness.
+* Presence of any medical, psychological or social problem that could seriously interfere with the patient's participation in the study.

@@ -1,0 +1,11 @@
+NCT06496087 | Long COVID | Evaluation of DEPREXIL in Patients With Clinical Depression Through Psychological and Neuroendocrine Assessment
+
+Inclusion Criteria:
+
+* Patients with clinical depression diagnosed primary or secondary to concomitant illness or post COVID-19.
+
+Exclusion Criteria:
+
+* Patients with psychological disorders in addition to depression, such as anxiety, attention deficit, hyperactivity disorder, post-traumatic stress disorder other than that caused by COVID-19, bipolar disorder or other mental disorders secondary to depression.
+* Patients with severe depression requiring antidepressant medication.
+* Patients who ingest psychoactive substances.

@@ -1,0 +1,17 @@
+NCT06456502 | Long COVID | Effectiveness of Non-invasive Neuromodulation in Patients With Long-COVID
+
+Inclusion Criteria:
+
+* Subjects with long COVID or post- acute COVID syndrome
+* With a evolution of at least 6 months after acute SARS-cov-2 infection
+* Whit symptoms present at baseline.
+
+Exclusion Criteria:
+
+* Pregnancy.
+* Pacemakers
+* Ulcerations or wounds in the area of electrode application.
+* Decompensated heart disease.
+* Epilepsy and/or choreic syndromes.
+* Frequent medication with corticosteroids, hypnotics or supplements such as melatonin, Ashwagandha or phosphatidylserine.
+* Hypersensitivity on hands and feet that influence the use of the gloves and socks from the neuromodulation system.

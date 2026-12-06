@@ -1,0 +1,14 @@
+NCT05216549 | Long COVID | Water and Land-based Exercise for Children With Post COVID-19 Condition
+
+Inclusion Criteria:
+
+* presenting symptoms of post-COVID-19 condition confirmed by the diagnosis by general practitioner (including obligatory fatigue and shortness of breath/respiratory problems)
+* age 10-12 yrs old
+* adapted to aquatic setting
+* \<12 pts in the Ruffier test
+
+Exclusion Criteria:
+
+* contraindications to exercise
+* chest pain
+* physical activity trainings more than 2 times per week one month prior the study

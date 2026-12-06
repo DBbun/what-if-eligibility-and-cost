@@ -1,0 +1,15 @@
+NCT06085911 | Long COVID | RCT Long COVID-19 Rehabilitation
+
+Inclusion Criteria:
+
+* Symptoms attributable to long COVID according to WHO definition \[14\] that affect their daily activities
+* Positive Covid test; a home-test, PCR test or serology.
+* Neurocognitive symptoms
+* Age between 18 and 65 years
+* Participant is able and willing to provide informed consent
+
+Exclusion Criteria:
+
+* Patients that do not want to comply to planned physical study visits
+* Patients who are unable to complete surveys in Norwegian
+* Patients with known chronic neurocognitive disease before Covid-19 or other diseases that can explain current symptoms

@@ -1,0 +1,13 @@
+NCT07874217 | Long COVID | Whole-body Cryotherapy in Those With Chronic Fatigue: A Feasibility Study
+
+Inclusion Criteria:
+
+* The study will recruit 40 adult participants (aged 18-65 years) divided across four groups: 10 healthy controls, 10 individuals with Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS), 10 individuals with Fibromyalgia, and 10 individuals with Long COVID.
+
+The relatively small group size is appropriate for a pilot feasibility study, where the primary aim is to assess recruitment, retention, tolerability of the intervention, and the practicality of completing the proposed outcome measures.
+
+The sample size reflects the exploratory nature of the study, current resource availability and funding, and the intensive intervention schedule requiring ten visits over a two-week period. In addition, there is limited UK-based evidence regarding participant responses to whole-body cryotherapy within these clinical populations, further supporting a cautious, feasibility-focused sample size.
+
+Exclusion Criteria:
+
+* The primary physical risks relate to exposure to extreme cold during whole-body cryotherapy and minor discomfort associated with blood sampling. To mitigate these risks, all participants will undergo a structured medical screening using a standard WBCT medical questionnaire to identify contraindications (e.g. uncontrolled hypertension, cardiovascular disease, circulatory disorders such as Raynaud's disease, cryoglobulinaemia, severe respiratory disease, or claustrophobia). Individuals meeting exclusion criteria will not be enrolled.

@@ -1,0 +1,19 @@
+NCT05725538 | Long COVID | Exercise Intervention Using mHealth in Patients With Post-Acute COVID-19 Syndrome: a Randomized Clinical Trial
+
+Eligible participants will be patients who have had COVID-19 at any time since the onset of the pandemic and even have Acute Post-CoVID-19 Syndrome, identified by their physicians and recruited from routine outpatient appointments at the Post-CoVID-19 Service of the Hospital Universitario Puerta del Mar, Cadiz, Spain.
+
+Their physicians will give them an appointment for a future session in which potential participants will be provided with patient information and the consent form, and will be contacted approximately 48 hours later to discuss their willingness to participate.
+
+Inclusion Criteria:
+
+* Male and female patients.
+* Over 18 years of age.
+* Absence of cognitive and physical deficits that would preclude physical exercise.
+* Owner of a smartphone with Internet access.
+* Ability to understand and write in Spanish.
+
+Exclusion criteria:
+
+* Concomitant diseases that prevent physical exercise.
+* Contraindications to physical exercise detected by physicians.
+* Participation in moderate-intensity activities (more than 30 minutes and 3 times per week) at the time of study initiation.

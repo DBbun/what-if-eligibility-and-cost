@@ -1,0 +1,14 @@
+NCT07544186 | Long COVID | Effect of a Non-pharmacological Intervention on Endothelial Function, Body Composition, and Physical Functionality in Recovered COVID-19 Patients.
+
+Inclusion Criteria:
+
+* Recovered COVID-19 patients with a negative PCR test for SARS-CoV-2.
+* Subjects between 40 and 80 years.
+* Subjects who give written informed consent to participate in the study.
+
+Exclusion Criteria:
+
+* Subjects diagnosed with Human Immunodeficiency Virus (HIV).
+* Subjects diagnosed with cancer.
+* Subjects with a glomerular filtration rate (GFR) \<30 ml/min/1.73 m².
+* Subjects currently enrolled in another interventional study.

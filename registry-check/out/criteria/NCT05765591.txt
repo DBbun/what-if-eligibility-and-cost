@@ -1,0 +1,9 @@
+NCT05765591 | Long COVID | Balneotherapy for Patients With Post-acute Coronavirus Disease (COVID) Syndrome
+
+Inclusion Criteria:
+
+* Individuals ≥18 years old with a post-acute COVID-19 syndrome diagnosis provided by a physician.
+
+Exclusion Criteria:
+
+* Patients with preexisting disorders to the acute SARS-CoV-2 infection that displayed an important clinical overlap with PACS i.e., fibromyalgia (FM), chronic fatigue syndrome, chronic pain, and generalized anxiety disorder and/or depression that required pharmacological treatment. Patients with chronic debilitating conditions that required active treatment were also excluded i.e. cancer, chronic viral infections, systemic autoimmune diseases, epilepsy, uncontrolled endocrine disorders, etc. Patients with fear of water, incontinence, severe venous insufficiency, physical disabilities that hindered performance of balneotherapy/aquatic exercises, and those who reported a tendency for symptomatic low blood pressure were also excluded.

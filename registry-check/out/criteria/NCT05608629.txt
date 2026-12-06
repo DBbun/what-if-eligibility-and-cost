@@ -1,0 +1,10 @@
+NCT05608629 | Long COVID | Vagus Nerve Stimulation as Treatment for Long Covid
+
+Inclusion Criteria:
+
+* Patients had to have had COVID
+* Patients have to fulfill the 1994 case definition for chronic fatigue syndrome.
+
+Exclusion Criteria:
+
+* BMI \> 30

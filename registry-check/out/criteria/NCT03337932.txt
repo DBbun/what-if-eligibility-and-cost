@@ -1,0 +1,13 @@
+NCT03337932 | Lyme | Duration of Doxycycline Treatment in MEM Patients
+
+Inclusion Criteria:
+
+• multiple erythema migrans
+
+Exclusion Criteria:
+
+* pregnancy or lactation
+* immunocompromised
+* serious adverse event to doxycycline
+* taking antibiotic with antiborrelial activity within 10 days
+* extracutaneous manifestations of lyme borreliosis

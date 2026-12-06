@@ -1,0 +1,30 @@
+NCT05977179 | Long COVID | Dietary Intervention to Mitigate Post-Acute COVID-19 Syndrome
+
+Inclusion Criteria:
+
+1. Age of 50 years or older
+2. No known active infectious disease (COVID-19 or other).
+3. Participant diagnosed with long-COVID/ post- acute COVID-19 syndrome (PACS) /ICD-10-CM codes U09.9
+4. Moderate/severe fatigue Brief Fatigue Inventory (BFI)≥4
+5. Poor diet quality assessed by the short Healthy Eating Index (HEI)\<70
+
+Exclusion Criteria:
+
+1. Participants with a home oxygen requirement or requiring chronic ventilator support
+2. Participants diagnosed with diabetes who do not have a recent HbA1c level or with HbA1c \> 9%
+3. Participants diagnosed with Congestive Heart Failure (CHF New York Heart Association) \> class 2
+4. Participants with dietary restrictions due to medication use that affects blood clotting, such as Warfarin or other reasons.
+5. Evidence of any condition as determined by a physician or the study team that would lead to an increased risk of illness due to any aspect of proposed testing and interventions, or introduce unanticipated confounding of study results.
+6. Participants diagnosed with uncontrolled hypertension that will be defined as:
+
+   1. Systolic blood pressure consistently equal to or higher than 190 mmHg.
+   2. Diastolic blood pressure consistently equal to or higher than 110 mmHg.
+   3. Participants with a recent history of hypertensive crisis (severe elevation in blood pressure requiring immediate medical intervention), regardless of current blood pressure levels.
+7. Participants with diet restrictions or allergies that can affect adherence to the diet, such as allergy to fish or shellfish.
+8. Participation in another trial in which active intervention is being received.
+9. Participants with active drug or alcohol use/dependence that would interfere with adherence to the study.
+10. Participants scheduled for surgical procedures within the next 6 months.
+11. Participants diagnosed with active cancer.
+12. Participants diagnosed with liver diseases.
+13. Participants diagnosed with kidney-related conditions, including Chronic Kidney Disease (CKD) \> stage 3.
+14. Below the age of 50 years.

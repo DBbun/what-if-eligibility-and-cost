@@ -1,0 +1,17 @@
+NCT05252481 | Long COVID | Transcranial Direct Stimulation for Persistent Fatigue Treatment Post-COVID-19
+
+Inclusion Criteria:
+
+* Diagnosis of COVID-19 with PCR-confirmation.
+* Fatigue linked to COVID-19
+* No diagnosis of neurological, psychiatric or medical disorder with potential impact on fatigue.
+
+Exclusion Criteria:
+
+* Stroke before COVID-19
+* History of traumatic brain lesion or central nervous system infection previous to COVID-19
+* Radiotherapy or chemotherapy for cancer
+* Severe sensorial deficits
+* Drugs or uncontrolled medical disorder with potential impact on fatigue.
+* History of abuse of alcohol or other toxics.
+* Any contraindication for tDCS (metallic implants, brain devices, pacemakers, head injuries).

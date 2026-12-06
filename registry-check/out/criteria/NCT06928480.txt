@@ -1,0 +1,20 @@
+NCT06928480 | Long COVID | Effectiveness and Acceptability of the Unified Protocol for the Transdiagnostic Treatment of Emotional Disorders in People With Long COVID-19.
+
+Inclusion Criteria:
+
+* Residing in Autonomous Community of Aragon (Spain).
+* Being at least 18 years old.
+* Understanding of Spanish.
+* Being diagnosed with long COVID-19: documented SARS-CoV-2 infection and persistence of symptoms beyond 12 weeks after the acute infection.
+* Symptoms of depression (ODSIS≥7) and/or anxiety (OASIS≥8).
+* Meeting the criteria for an emotional disorder diagnosis.
+* Having access to Internet.
+* Signing the informed consent.
+
+Exclusion Criteria:
+
+* Pre-existing emotional symptoms prior to the acute SARS-CoV-2 infection.
+* Actually receiving psychological treatment.
+* Having a diagnosis of severe mental disorder (e.g., personality disorder, bipolar disorder, etc.).
+* Active suicidal ideation at the time of the assessment.
+* Individuals on psychotropic medication must maintain their dosage throughout the study, unless medically contraindicated.

@@ -1,0 +1,15 @@
+NCT05791812 | ME/CFS | Application of Direct Current Transcranial stImulation, Remotely superVised in Chronic fATiguE
+
+Inclusion Criteria:
+
+* ME/CFS diagnosis according to the Canadian Consensus Criteria
+* residence near Regensburg and mother language German
+* written informed consent
+* stable medication if possible
+
+Exclusion Criteria:
+
+* contraindications for transcranial direct current stimulation
+* certain neurological conditions as assessed by study physician
+* participation in another study
+* pregnancy and lactation period

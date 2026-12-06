@@ -1,0 +1,16 @@
+NCT06082258 | Long COVID | Education of Medical Staff to Post Acute Covid susTained sYmptoms
+
+Inclusion Criteria:
+
+* at least two symptoms attributed to COVID-19 (including fatigue, dyspnea, cognitive impairment or pain); persistent for more than 2 months; not explained by a diagnosis unrelated to COVID-19;
+* a quality of life impairment considered significant by the patient.
+
+Exclusion Criteria:
+
+* Refusal to participate in the study
+* Under 18 years of age
+* Persistent symptoms secondary to an objective sequelae from the initial episode of COVID-19.
+* Neuropsychiatric disorder that may impair cognitive function prior to COVID-19
+* Medical contraindication to physical training (pericarditis or myocarditis...)
+* Patient not affiliated with the social security system or under AME
+* Patient under guardianship, guardianship or guardianship

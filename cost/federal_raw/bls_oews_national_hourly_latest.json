@@ -1,0 +1,6 @@
+{"status":"REQUEST_SUCCEEDED","responseTime":23,"message":["No Data Available for Series OEUN000000000000000000007 Year: 2024","No Data Available for Series OEUN000000000000000000007 Year: 2026","No Data Available for Series OEUN000000000000000000008 Year: 2024","No Data Available for Series OEUN000000000000000000008 Year: 2026","No Data Available for Series OEUN000000000000000000003 Year: 2024","No Data Available for Series OEUN000000000000000000003 Year: 2026"],"Results":{
+"series":
+[{"seriesID":"OEUN000000000000000000007","data":[{"year":"2025","period":"A01","periodName":"Annual","latest":"true","value":"18.07","footnotes":[{}]}]},
+{"seriesID":"OEUN000000000000000000008","data":[{"year":"2025","period":"A01","periodName":"Annual","latest":"true","value":"24.51","footnotes":[{}]}]},
+{"seriesID":"OEUN000000000000000000003","data":[{"year":"2025","period":"A01","periodName":"Annual","latest":"true","value":"33.54","footnotes":[{}]}]}]
+}}

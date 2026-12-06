@@ -1,0 +1,20 @@
+NCT06840873 | Long COVID | Tele-Rehabilitative Exercise Training Program in Nurses With Long COVID
+
+Inclusion Criteria:
+
+* nurses older than 20 years of age
+* have reported a positive result on a COVID-19 rapid test or nucleic acid test
+* one or more of the following symptoms for more than four weeks: fatigue, discomfort after physical or mental exertion, fever, cardiopulmonary symptoms such as difficulty breathing or shortness of breath, cough, chest pain, or palpitations (CDC, 2022)
+* able to perform activities independently without assistance
+* total score of 36 or higher on the Fatigue Severity Scale (FSS), confirming fatigue symptoms, and report that these symptoms either appeared after the infection or worsened following the infection
+
+Exclusion Criteria:
+
+* without the equipment to install a mobile application (APP)
+* unsuitable for wearing devices due to any leg diseases
+* unable to engage in aerobic or strength training due to neurological or musculoskeletal disorders
+* pregnancy
+* cancer
+* absolute and relative contraindications for cardiopulmonary testing or exercise training
+* unsuitable for participation in this study by a rehabilitation specialist;
+* regular exercisers

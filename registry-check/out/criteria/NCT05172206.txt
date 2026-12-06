@@ -1,0 +1,11 @@
+NCT05172206 | Long COVID | Symptom-based Rehabilitation Compared to Usual Care in Post-COVID - a Randomized Controlled Trial
+
+Inclusion Criteria:
+
+* Post-COVID Syndrome according to World Health Organisation definition (persistent symptoms for at least 3 months after PCR-test confirmed SARS-CoV 2 infection)
+
+Exclusion Criteria:
+
+* no walking ability
+* not able to operate smartphone apps
+* rehabilitation program within the previous 6 months

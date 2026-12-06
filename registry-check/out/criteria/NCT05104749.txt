@@ -1,0 +1,26 @@
+NCT05104749 | Long COVID | Homeopathic Treatment of Post-acute COVID-19 Syndrome
+
+Inclusion Criteria:
+
+* Ages 18-64
+* Any ethnicity
+* Adequate cognitive function to be able to give informed consent
+* Technologically competent to complete web forms and perform video calls
+* Positive PCR test (polymerase chain reaction) result for SARS-CoV-2 (severe acute respiratory syndrome coronavirus 2)
+* Persistent fatigue for a minimum of 60 days since diagnosis of Covid-19.
+* A fatigue score above 21 in the Fatigue Assessment Scale upon enrollment
+* Willing to fill out regular questionnaires
+* Willing to use homeopathic medicines
+
+Exclusion Criteria:
+
+* Clinically significant kidney, heart, or hepatic impairment as determined by clinical judgment
+
+  * Previous hospitalization in ICU for Covid-19
+  * Diagnosis of Chronic Fatigue Syndrome, Fibromyalgia, or Lyme disease prior to Covid-19
+  * Chronic psychiatric illness or neurological illness prior to Covid-19 diagnosis Taking opioid analgesics, opioid dependence or undergoing treatment for substance abuse or addiction
+  * Taking steroid medication or immunosuppressive medications
+  * Suspected or confirmed pregnancy or breastfeeding
+  * Active cancers
+  * Current treatment by a homeopathic practitioner
+  * Initiation of another treatment for Long Covid within the past 2 months

@@ -1,0 +1,11 @@
+NCT06879925 | Long COVID | Physiological and QoL Benefits of Qi-Gong in Post-acute Sequelae of Covid-19
+
+Inclusion Criteria:
+
+* PASC
+* above 20 y/o
+
+Exclusion Criteria:
+
+* Those who cannot cooperate
+* Severe schizophrenia

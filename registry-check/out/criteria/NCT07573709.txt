@@ -1,0 +1,10 @@
+NCT07573709 | ME/CFS | Functional and Affective Effects of a Brief tDCS Intervention in Fibromyalgia and Chronic Fatigue Syndrome
+
+Inclusion Criteria:
+
+* Diagnosis of Fibromyalgia
+* Diagnosis of chronic fatigue syndrome
+
+Exclusion Criteria:
+
+* Having both conditions at the same time

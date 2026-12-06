@@ -1,0 +1,12 @@
+NCT05419219 | Long COVID | TaiChi-DTx for Treating Long Covid Symptoms
+
+Inclusion Criteria:
+
+1. Clinical diagnosis with SARS-CoV2 infection via PCR during the past 3 to 6 months
+2. Must be Grade 2 and Grade 3 assessed by the Post-COVID-19 Functional Status (PCFS) Scale
+
+Exclusion Criteria:
+
+1. Admitted in the Intensive Care Unit due to SARS-COV2 infection or any other serve illness
+2. Psychiatric diseases and somatic co-morbidities
+3. COVID-19 infections or co-morbidities started or exacerbated during the same time

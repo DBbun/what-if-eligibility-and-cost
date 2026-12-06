@@ -1,0 +1,14 @@
+NCT06208696 | Long COVID | Chronic-disease Self-management Program in Patients Living With Long-COVID in Puerto Rico
+
+Inclusion Criteria:
+
+1. Adult patients 21 years or older;
+2. Participant of PR COAS-cohort that completed the last interview (12-month-follow-up) and authorized to be contacted for further studies;
+3. Having at least one chronic condition (excluding cancer) diagnosed by a physician or healthcare provider, and
+4. Ability to attend weekly sessions.
+
+Exclusion Criteria:
+
+1. Any clinical or cognitive impairment that limits the participant's ability to decide to participate in the study or complete the interviews;
+2. presence of a life threatening or extreme medical condition, and
+3. planning to move out of the municipality within the next year.

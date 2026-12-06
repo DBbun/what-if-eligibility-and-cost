@@ -1,0 +1,29 @@
+source,measure,percent,ci_low,ci_high
+DHDS/BRFSS 2022,"Could not see a doctor due to cost, past 12 months: Any Disability",22.6,22.0,23.2
+DHDS/BRFSS 2022,"Could not see a doctor due to cost, past 12 months: No Disability",8.0,7.8,8.2
+DHDS/BRFSS 2022,"Could not see a doctor due to cost, past 12 months: Mobility Disability",26.0,24.8,27.3
+DHDS/BRFSS 2022,"Could not see a doctor due to cost, past 12 months: Cognitive Disability",26.0,25.2,26.8
+DHDS/BRFSS 2022,"Household income under $25,000 (sum of two bands): Any Disability",36.2,,
+DHDS/BRFSS 2022,Employed: Any Disability,45.7,45.0,46.3
+DHDS/BRFSS 2022,Unable to Work: Any Disability,17.9,17.4,18.4
+DHDS/BRFSS 2022,"Household income under $25,000 (sum of two bands): No Disability",17.1,,
+DHDS/BRFSS 2022,Employed: No Disability,67.0,66.7,67.4
+DHDS/BRFSS 2022,Unable to Work: No Disability,1.8,1.6,1.9
+"Household Pulse, Aug 20 - Sep 16, 2024","Currently experiencing long COVID, as a percentage of all adults [United States]",5.3,4.9,5.7
+"Household Pulse, Aug 20 - Sep 16, 2024","Currently experiencing long COVID, as a percentage of all adults [With disability]",9.7,8.2,11.3
+"Household Pulse, Aug 20 - Sep 16, 2024","Currently experiencing long COVID, as a percentage of all adults [Without disability]",4.7,4.4,5
+"Household Pulse, Aug 20 - Sep 16, 2024","Currently experiencing long COVID, as a percentage of adults who ever had COVID [United States]",8.7,8.1,9.3
+"Household Pulse, Aug 20 - Sep 16, 2024","Currently experiencing long COVID, as a percentage of adults who ever had COVID [With disability]",17.5,14.7,20.6
+"Household Pulse, Aug 20 - Sep 16, 2024","Currently experiencing long COVID, as a percentage of adults who ever had COVID [Without disability]",7.5,7,8
+"Household Pulse, Aug 20 - Sep 16, 2024","Any activity limitations from long COVID, as a percentage of adults who currently have long COVID [United States]",80.1,77.1,82.9
+"Household Pulse, Aug 20 - Sep 16, 2024","Any activity limitations from long COVID, as a percentage of adults who currently have long COVID [With disability]",92.3,88.3,95.3
+"Household Pulse, Aug 20 - Sep 16, 2024","Any activity limitations from long COVID, as a percentage of adults who currently have long COVID [Without disability]",76.5,73,79.8
+"Household Pulse, Aug 20 - Sep 16, 2024","Any activity limitations from long COVID, as a percentage of all adults [United States]",4.4,4,4.7
+"Household Pulse, Aug 20 - Sep 16, 2024","Any activity limitations from long COVID, as a percentage of all adults [With disability]",9.2,7.7,10.8
+"Household Pulse, Aug 20 - Sep 16, 2024","Any activity limitations from long COVID, as a percentage of all adults [Without disability]",3.7,3.4,4
+"Household Pulse, Aug 20 - Sep 16, 2024","Significant activity limitations from long COVID, as a percentage of adults who currently have long COVID [United States]",24.3,21.7,27.2
+"Household Pulse, Aug 20 - Sep 16, 2024","Significant activity limitations from long COVID, as a percentage of adults who currently have long COVID [With disability]",45.7,37.4,54.3
+"Household Pulse, Aug 20 - Sep 16, 2024","Significant activity limitations from long COVID, as a percentage of adults who currently have long COVID [Without disability]",17.9,15.7,20.3
+"Household Pulse, Aug 20 - Sep 16, 2024","Significant activity limitations from long COVID, as a percentage of all adults [United States]",1.3,1.2,1.5
+"Household Pulse, Aug 20 - Sep 16, 2024","Significant activity limitations from long COVID, as a percentage of all adults [With disability]",4.5,3.5,5.8
+"Household Pulse, Aug 20 - Sep 16, 2024","Significant activity limitations from long COVID, as a percentage of all adults [Without disability]",0.9,0.7,1

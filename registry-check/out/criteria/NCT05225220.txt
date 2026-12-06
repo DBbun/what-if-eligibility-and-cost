@@ -1,0 +1,15 @@
+NCT05225220 | Long COVID | Multimodal Investigation of Post COVID-19 in Females
+
+Inclusion Criteria:
+
+* Biologically female at birth and at time of enrollment
+* At least 18 years of age or older
+* Experiencing persistent symptoms of brain fog/cognitive impairment beyond 3 months of COVID-19 infection that are not explained by an alternative diagnosis
+
+Exclusion Criteria:
+
+* Not t-VNS compatible (e.g. pacemaker implants)
+* Not MRI compatible (e.g. metal implants, claustrophobia)
+* Currently pregnant
+* Long COVID without cognitive impairment
+* History of neurological conditions prior to COVID-19 infection

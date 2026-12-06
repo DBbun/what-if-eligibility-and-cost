@@ -1,0 +1,9 @@
+NCT06013085 | Long COVID | Effects of Cognitive-behavioral Therapy for Insomnia in Nurses With Post Covid-19 Condition
+
+Inclusion Criteria:
+
+* nurses with post COVID-19 condition
+
+Exclusion Criteria:
+
+* history of sleep apnea, narcolepsy, pregnant, seizure, with pacemaker

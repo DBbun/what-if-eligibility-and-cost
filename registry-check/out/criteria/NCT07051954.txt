@@ -1,0 +1,18 @@
+NCT07051954 | Long COVID | Effectiveness of Functional Respiratory Muscle Training in Post-COVID-19 Syndrome
+
+Inclusion Criteria:
+
+* Diagnosed with Post-COVID-19 Syndrome.
+* Literate and able to understand study procedures.
+* Aged between 18 and 65 years.
+* Willing to voluntarily participate in the study.
+* Classified as functional class 2-3 according to the Post-COVID-19 Functional Status Scale (PCFS).
+* Clinically stable; comorbid conditions such as hypertension or diabetes must be controlled.
+* No orthopedic or neurological conditions that would prevent assessment of peripheral muscle strength, balance, or exercise capacity.
+
+Exclusion Criteria:
+
+* History of recent myocardial infarction or pulmonary embolism.
+* Presence of uncontrolled chronic diseases.
+* Any orthopedic or neurological disorders that limit mobility.
+* Neurological impairments (e.g., cerebrovascular disease) or psychiatric disorders that impair cooperation or compliance with exercise testing.

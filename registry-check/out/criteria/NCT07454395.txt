@@ -1,0 +1,21 @@
+NCT07454395 | Long COVID | Is Swimming a More Tolerable Form of Movement for Individuals With Myalgic Encephalomyelitis/ Chronic Fatigue Syndrome?
+
+Inclusion Criteria For ME/CFS participants:
+
+* Be between the ages of 18-80
+* Meet the criteria of (ME/CFS). The diagnostic criteria for ME/CFS according to the primary Canadian Consensus Criteria are: 1. Fatigue (significant physical and mental fatigue that is new onset, unexplained, persistent or recurrent, and substantially reduces activity level), 2. Post-exertional malaise and/or post-exertional fatigue (general feeling of discomfort, weakness and/or fatigue, and potentially worsening associated symptoms, following physical or mental exertion; slow recovery which is usually longer than 24 hours), 3. Sleep dysfunction (unrefreshing sleep or disturbances in sleep quantity or rhythm), and 4. Pain (significant degree of muscle and/or joint pain, and/or significant headaches of new type, pattern or severity). This may include individuals with (but not limited to) Post-Viral Fatigue Syndrome, Long-Covid 19, Overtraining Syndrome (OTS), and/or co-occurring Postural Orthostatic Tachycardia Syndrome (POTS), Fibromyalgia, and/or Mast Cell Activation Syndrome (MCAS).
+* Experience some degree of post exertional malaise and have some degree of exercise intolerance upon physical exertion.
+* Must have been previously physically active and be able to swim
+* Must be considered moderate-to-mild CFS (not severe or very severe) with a FUNCAP27 score between 3.0-5.8.
+* Must be able to do some light physical activity and go to public places without causing post-exertional malaise.
+
+Exclusion Criteria for all participants:
+
+* Individuals with cardiovascular, pulmonary, metabolic, renal, endocrine, autoimmune, neurological, inflammatory condition, infectious disease, or mental illness that makes exercise participation a risk will be excluded from the study.
+* Individuals who are pregnant will be excluded from the study.
+* Individuals with musculoskeletal injuries that prevent exercise participation will be excluded from the study
+
+Inclusion Criteria for healthy controls:
+
+* Be between the ages of 18-80
+* Must be physically active and be able to swim.

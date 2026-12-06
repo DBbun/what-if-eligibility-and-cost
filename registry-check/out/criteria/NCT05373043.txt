@@ -1,0 +1,16 @@
+NCT05373043 | Long COVID | Long-term COVID and Rehabilitation
+
+Inclusion Criteria:
+
+* Long-COVID and COVID-recovered patients must have SARS-CoV-19 positive test near the time of COVID-19 diagnosis
+* Long-COVID and COVID-recovered patients must be 3-12 months post-initial COVID-19 diagnosis
+* Ability to sign informed consent
+
+Exclusion Criteria:
+
+* BMI \>45 kg/m2
+* Unstable (\<6 months) or severe coronary artery disease (CAD-RADS score = 4A), peripheral artery disease (Ankle Brachial Index \<0.40), cerebrovascular disease (identified by previous stroke in last 12 months), severe COPD (=Stage III), uncontrolled hypertension (\>160/100 mmHg), chronic kidney disease requiring dialysis, severe renal insufficiency (creatinine clearance \<30 by the Cockcroft-Gault formula), Alzheimer's disease, dementia
+* Orthopedic limitations that would prohibit exercise
+* Current smokers and individuals that stopped smoking in the last 10 years
+* Already taking Mito-Q or unwilling to cease dietary supplements for participation
+* Any other condition or event considered exclusionary by the PIs or a physician

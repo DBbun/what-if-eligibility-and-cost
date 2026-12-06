@@ -1,0 +1,17 @@
+NCT05228665 | Long COVID | HEART Rate Variability Biofeedback in LOng COVID-19 (HEARTLOC)
+
+Inclusion Criteria:
+
+* Age \> 18 years
+* Confirmed Long COVID based on a positive PCR or antibody test and Long COVID symptoms as per the NICE criteria for post-COVID syndrome
+* Current Leeds COVID Rehabilitation service user
+* Self-rating of 'moderate/severe' on the Leeds COVID Rehabilitation Service Long COVID participant reported outcome measure (known as C19-YRS)
+* Abnormal NASA Lean Test (NLT)
+
+Exclusion Criteria:
+
+* Age \< 18 years
+* Unable to use the wearable or smartphone app technology
+* Cognitive problems or mental health disorders causing inability to consent
+* Cardiac arrhythmia (current or prior tachyarrhythmia or bradyarrhythmia)
+* Existing significant cardiorespiratory disease which might be expected to affect studied symptoms of palpitations, presyncope, breathlessness and fatigue (asthma not included in this definition)

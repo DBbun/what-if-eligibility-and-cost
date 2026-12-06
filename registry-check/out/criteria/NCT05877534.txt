@@ -1,0 +1,9 @@
+NCT05877534 | Long COVID | Effects of Individual Tailored Physical Exercise in Patients With POTS After COVID-19 - a Randomized Controlled Study
+
+Inclusion Criteria:
+
+* Adults (\>18 years) diagnosed with POTS (by a cardiologist) post COVID-19 condition.
+
+Exclusion Criteria:
+
+* known pregnancy, cancer, already ongoing intervention of individual tailored physical exercise as the intervention (specific for POTS), unable to perform measurements and/or intervention

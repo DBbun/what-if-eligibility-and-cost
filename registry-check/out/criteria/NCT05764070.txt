@@ -1,0 +1,12 @@
+NCT05764070 | Long COVID | Impact of Vagus Nerve Stimulation on Post-Aerobic Activity Recovery in Post SARS-CoV-2 Patients
+
+Inclusion criteria:
+
+* Covid
+* be between 18-45 years old
+* Having pulmonary involvement in the covid process
+
+Exclusion criteria:
+
+* Being a professional in any sport
+* Having a cardiopulmonary, orthopedic, neurological and metabolic disease

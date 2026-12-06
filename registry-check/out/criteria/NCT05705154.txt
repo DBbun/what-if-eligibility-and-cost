@@ -1,0 +1,9 @@
+NCT05705154 | Long COVID | Connecting Breath and Mind for CYP With Long COVID
+
+Inclusion Criteria:
+
+* All patients aged 12-18 years referred to the pan-London long COVID MDT with English of a standard adequate to participate in a group intervention.
+
+Exclusion Criteria:
+
+* No objective evidence of SARS-CoV-2 infection e.g., positive PCR testing or antibodies. Significant neurodevelopmental difficulties (severe autism spectrum disorder (ASD), attention deficit hyperactivity disorder (ADHD), global intellectual disability) and/or high psychiatric risk e.g., suicidality, severe emotional or behavioural dysregulation precluding participation in group intervention (PI screened during the MDT discussion and by lead researcher during telephone call for recruitment).

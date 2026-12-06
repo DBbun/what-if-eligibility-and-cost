@@ -1,0 +1,3 @@
+NCT05289115 | Long COVID | Protocol for Assistance to Patients With Long Covid-19 Undergoing Treatment With HD-tDCS
+
+Patients who had a medical diagnosis of COVID-19, clinically stable, able to respond to simple commands, able to walk for six minutes and who sign study consent form will be enrolled. Those who present associated neurological diseases, pregnant, users of psychoactive drugs, patients who have metallic implants, electronic devices, pacemakers, or epileptic patients will be excluded.

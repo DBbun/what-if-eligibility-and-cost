@@ -1,0 +1,12 @@
+NCT06251011 | Long COVID | Effects of Physiotherapy Via Telerehabilitation in Patients With COVID-19
+
+Inclusion Criteria:
+
+* Age between 20-60 years old
+* Positive in COVID-19 testing
+* Good communication and understanding
+* Independent mobility
+
+Exclusion Criteria:
+
+* Cannot complete the study protocol

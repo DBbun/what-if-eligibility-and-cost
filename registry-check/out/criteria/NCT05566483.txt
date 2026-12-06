@@ -1,0 +1,13 @@
+NCT05566483 | Long COVID | Physiology of Long COVID-19 and the Impact of Cardiopulmonary Rehabilitation on Quality-of-Life and Functional Capacity
+
+Inclusion Criteria:
+
+* Adults ≥18 years with documented history of COVID-19 infection and symptoms consistent with Long COVID lasting \>12 weeks after diagnosis.
+
+Exclusion Criteria:
+
+* History of cardiovascular/pulmonary disease prior to infection
+* COVID-related myocardial injury such as evidence of myocarditis
+* Deep vein thrombosis/pulmonary embolism following COVID-19 infection
+* Exercise intolerance resulting from conditions that are not related to cardiorespiratory or autonomic factors (e.g. osteoarthritis or other musculoskeletal diseases);
+* Dependency of supplemental oxygen following COVID infection due to cardiovascular and/or pulmonary complications following acute COVID infection

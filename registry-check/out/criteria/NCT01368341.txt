@@ -1,0 +1,17 @@
+NCT01368341 | Lyme | Comparing 3 Antibiotic Regimes for Erythema Migrans in General Practice
+
+Inclusion Criteria:
+
+* Clinical diagnosis of Erythema migrans
+* Over the age of 18
+* Signing an concent form after information in writing
+
+Exclusion Criteria:
+
+* Allergic to any of the three drugs in the study
+* Under the age of 18
+* Pregnancy
+* Dementia or known drug abuse
+* Antibiotic treatment last 14 days
+* Concommitant Chemotherapy or immunomodulating therapy
+* Concommitant use of medicine with potential interaction (defined in protocol)

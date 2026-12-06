@@ -1,0 +1,22 @@
+NCT07621588 | Long COVID | Diaphragmatic Breathing Exercises With KOTS Currents in Patients With Long COVID
+
+Inclusion Criteria:
+
+* Men and women aged 18 to 65 years.
+* Medical diagnosis of Long COVID.
+* At least 2 months since SARS-CoV-2 infection.
+* Ability and willingness to provide informed consent.
+* Ability to participate in the assigned intervention and assessment procedures.
+
+Exclusion Criteria:
+
+* Presence of a pacemaker.
+* History of epilepsy.
+* Pregnancy.
+* History of acute cardiac arrest.
+* Severe respiratory distress.
+* Use of a wheelchair.
+* Blurred vision.
+* Cyanosis.
+* Refusal to perform part or all of the treatment.
+* Incomplete or incorrectly completed questionnaires.

@@ -1,0 +1,18 @@
+NCT05556733 | Long COVID | FMT for Post-acute COVID-19 Syndrome
+
+Both the interventional group and control group will meet the criteria below and the control group will be age- and sex-matched subjects with the interventional group.
+
+Inclusion Criteria:
+
+* Individuals aged 18 and above
+* Subjects who were recovered cases of COVID-19 confirmed by RT-PCR or rapid antigen test (RAT)
+* Subjects who had insomnia symptoms of post-acute COVID-19 syndrome at screening visit
+
+Exclusion Criteria:
+
+* Confirmed current active malignancy
+* Had abdominal surgery
+* Known history of severe organ failure (including decompensated cirrhosis), renal failure on dialysis, suffering from human immunodeficiency virus infection;
+* Known pregnancy
+* Mental retardation or inability to provide informed consent
+* Contraindications to upper GI endoscopy

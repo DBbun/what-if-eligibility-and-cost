@@ -1,0 +1,11 @@
+NCT05642923 | Long COVID | Post-COVID-19 Chronic Fatigue Syndrome
+
+Inclusion Criteria:
+
+* Age . 18
+* Male or female
+* Post-Covid-19 Fatigue
+
+Exclusion Criteria:
+
+* refusal

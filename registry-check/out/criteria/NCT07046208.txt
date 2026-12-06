@@ -1,0 +1,17 @@
+NCT07046208 | Long COVID | Effects os Physiotherapeutic Rehabilitation on Function Autonomic and Inflammatory in Patients With Long Covid
+
+Inclusion Criteria:
+
+* both sexes
+* aged 20 and 59 years
+* clinical evaluation and undergoing clinical follow-up of Post COVID-19.
+* least one persistent COVID-19-related symptom.
+
+Exclusion Criteria:
+
+* incomplete data.
+* presence of a pacemaker
+* use of antihypertensive drugs that alter HRV
+* persistent pulmonary alterations
+* persistent desaturation
+* anaemia or presence of reinfection.

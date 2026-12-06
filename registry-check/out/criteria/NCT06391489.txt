@@ -1,0 +1,16 @@
+NCT06391489 | Long COVID | HOBSCOTCH for People With Post Acute COVID-19 Syndrome (PACS)
+
+Inclusion Criteria:
+
+* Literate, English-speaking with grade 12 or equivalent in education
+* Self-reported diagnosis of PACS
+* Self-reported cognitive/memory difficulties
+* Telephone and internet access
+
+Exclusion Criteria:
+
+* Cognitive dysfunction that precludes participation in giving informed consent
+* Significant visual impairment precluding reading or writing
+* No reliable telephone or internet access
+* Neurodegenerative illness (i.e. dementia)
+* Acute psychiatric disease

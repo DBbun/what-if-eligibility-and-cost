@@ -1,0 +1,16 @@
+NCT04950725 | Long COVID | Covid-19 Virtual Recovery Study
+
+Inclusion criteria:
+
+* Positive test for SARS-CoV2 within the last 3 months.
+* Smartphone user.
+* English speaker.
+* Age 18 or above.
+* US resident.
+
+Exclusion criteria:
+
+* Hemodynamic instability.
+* Contraindications or inability to perform RMT.
+* Inability to navigate study questionnaires or tasks.
+* History of kidney disease, arteriosclerosis obliterans, and high calcium levels.

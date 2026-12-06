@@ -1,0 +1,14 @@
+NCT05813873 | Long COVID | The Use of Incentive Spirometry in Adult Patients Hospitalised in a Rehabilitation Center With Long-covid Syndrome
+
+Inclusion Criteria:
+
+* Adults who were infected with COVID-19 in the last 6 months and were diagnosed with long-covid syndrome
+* Patients must be willing to give written consent for participation in the study
+* Negative rapid test for COVID-19
+
+Exclusion Criteria:
+
+* History of diseases that do not allow exercise (e.g. unstable cardiac disease)
+* Age \< 18 years of age
+* Significant cognitive and psychiatric impairments (inability to follow simple commands or give consent)
+* Lack of will to do the exercises or refuse to give consent

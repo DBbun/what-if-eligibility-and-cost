@@ -1,0 +1,15 @@
+NCT05200858 | Long COVID | Transcutaneous Electrical Nerve Stimulation (TENS) in Patients With Postacute Sequelae of Sars-CoV-2
+
+Inclusion Criteria:
+
+* Previous COVID-19 infection
+* Persistent symptoms of pain, fatigue, weakness, or poor gait and balance that were not present before COVID-19 infection
+* Willing to attend clinic for assessments
+
+Exclusion Criteria:
+
+* Severe cognitive decline reduces their ability to interact with the TENS mobile app
+* Major visual or hearing weakness reduces the ability to interact with TENS mobile app
+* Unable to walk independently for a distance of 10 meter
+* Major foot problems such as active lower extremity wounds, major foot deformity (e.g., Charcot Foot), previous major amputations, and claudication
+* Demand-type cardiac pacemaker, implanted defibrillator, or other implanted electronic devices; and any conditions that may interfere with outcomes or increase the risk of the use TENS based on the judgement of clinicians

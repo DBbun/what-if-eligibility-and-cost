@@ -1,0 +1,14 @@
+NCT07013903 | Long COVID | Effects of Hydrotherapy During Post-COVID-19 Rehabilitation
+
+Inclusion Criteria:
+
+* Diagnosis of Post-COVID Syndrome (ICD-10 code: U08.9)
+* Barthel-Index \>80
+* Referred to the reference center for Post-COVID rehabilitation
+* Owning a smartphone to receive digital questionnaires and to use the measurement app for heart rate variability
+* Written informed consent
+
+Exclusion Criteria:
+
+* Existing contraindications for Kneipp hydrotherapy like severe cardiovascular diseases (e.g., decompensated heart failure, unstable angina pectoris, acute myocardial infarction), severe venous diseases (e.g., acute deep vein thrombosis of the leg), severe neurological diseases (e.g., uncontrolled epilepsy)
+* Prior regular practice of Kneipp applications

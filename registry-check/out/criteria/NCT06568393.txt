@@ -1,0 +1,9 @@
+NCT06568393 | Long COVID | Effectiveness of Calisthenic Exercises in Post-Covid Syndrome
+
+Inclusion Criteria:
+
+* To be 18 years of age or older, previous having Covid-19 infection, 12 weeks or more of post-covid symptoms.
+
+Exclusion Criteria:
+
+* The presence of acute viral or bacterial infection, having been previously diagnosed with a rheumatic, neurological, metabolic or oncological disease, having undergone any surgical procedure after musculoskeletal injury, use of intra-articular prosthesis

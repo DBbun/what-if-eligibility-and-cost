@@ -1,0 +1,28 @@
+NCT05096884 | Long COVID | Post-Acute Sequelae of Coronavirus-19 (COVID-19) With Dyspnea on Exertion And Associated TaChycardia TrEatment Study
+
+Inclusion Criteria:
+
+1. Subject should be between the ages of 18 and 40 with DOE (dyspnea on exertion) for 3 - 12 months
+2. Subjects recovered from acute, polymerase chain reaction (PCR) positive, COVID-19 infection
+3. Recovery from COVID-19 will be defined as substantial improvement in or essential resolution of initial clinical symptoms
+4. Demonstration of tachycardia and/or dyspnea with minimal activity (subjectively different than pre-COVID 19 infection state)
+5. Abnormal HUTT (heads up tilt test)
+6. Normal chest x-ray
+7. Left ventricular ejection fraction (LVEF) \>50% by transthoracic echocardiography
+8. Zva \>3.5 as calculated from TTE (transthoracic echocardiogram).
+9. Hemoglobin/Hematocrit within normal laboratory standards
+10. Thyroid-stimulating hormone (TSH) within normal laboratory standards
+
+Exclusion Criteria:
+
+1. Active pregnancy (negative pregnancy test is the standard of care prior to HUTT)
+2. Demonstrate a primary cause of appropriate DOE and sinus tachycardia
+
+   1. Fevers/infection
+   2. Hypovolemia
+   3. Anemia
+   4. Hyperthyroidism
+   5. Alcohol/drug/medication withdrawal
+3. Currently taking beta blocker medications
+4. Currently being treated for pre-existing neurally mediated hypotension/syncope or known dysautonomia.
+5. Medical history of chronic lung disease or reactive airway syndrome.

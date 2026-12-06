@@ -1,0 +1,25 @@
+NCT05360563 | Long COVID | Home-based Exercise Program in Patients With the Post-COVID-19 Condition
+
+Inclusion Criteria:
+
+* COVID-19 diagnostic history confirmed by real-time reverse transcription-polymerase chain reaction (RT-PCR) or rapid antigen test (with clinical presentations of moderate to critical severity).
+* Diagnosis of post-COVID-19 condition according to World Health Organization criteria.
+* Present ≥1 symptoms at study admission, including dyspnea, fatigue, muscle weakness and/or musculoskeletal pain.
+* Have internet access at home.
+
+Exclusion Criteria:
+
+* Being under clinical or experimental treatment for the post-COVID-19 condition.
+* Any physical disabilities that could hamper physical testing and exercise program.
+* Patients with major neuropsychiatric disorders (eg, dementia or severe depression).
+* Patients with chronic kidney disease who are in need of hemodialysis.
+* Solid organ transplant patients.
+* Complex ventricular arrhythmias, atrial fibrillation or complete heart block.
+* Recent malignant neoplasm.
+* Recent deep venous thromboembolism.
+* Acute pulmonary embolism or pulmonary infarction.
+* Uncontrolled hypertension.
+* Uncontrolled type II diabetes.
+* Uncontrolled vestibular disorders.
+* Acute infections.
+* Pregnancy.

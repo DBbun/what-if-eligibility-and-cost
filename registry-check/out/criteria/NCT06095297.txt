@@ -1,0 +1,22 @@
+NCT06095297 | Long COVID | Long COVID Brain Fog: Cognitive Rehabilitation Trial
+
+Inclusion Criteria:
+
+* \>3 months post COVID
+* mild or greater cognitive impairment
+* moderate or greater brain fog
+* impairment in performance of daily activities
+* reside in community
+* reliable transportation to lab
+* sufficiently mentally and physically fit
+* adequate sight and hearing
+* ability to follow directions, and retain information
+* sufficient English proficiency
+
+Exclusion Criteria:
+
+* cognitive impairment due to developmental disability, psychiatric disorder, or substance abuse, TBI or progressive brain disease
+* stroke prior to the onset of COVID
+* current substance abuse disorder
+* prior cognitive processing speed training on DoubleDecision or similar program
+* cannot tolerate trans-auricular vagus nerve stimulation

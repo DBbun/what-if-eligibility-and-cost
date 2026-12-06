@@ -1,0 +1,17 @@
+NCT06503913 | Long COVID | Cognitive Muscular Therapy for Patients With Long-COVID and Breathing Pattern Disorder
+
+Inclusion Criteria:
+
+* Above 18 years old
+* Experience moderate/severe breathlessness, quantified using the Modified COVID-19 Yorkshire Rehabilitation Scale (C19-YRSm) scale.
+* Speak and understand English sufficiently to read the information sheet and sign the consent form
+* Ability to stand without any assistive device for at least 20 minutes (to ensure sufficient capacity to complete the intervention)
+
+Exclusion Criteria:
+
+* Dementia or other major cognitive impairment
+* BMI \>32 (as increased subcutaneous fat prevents use of breathing measurement system)
+* Current smoker or smoked regularly within last 6 months
+* Any cardiorespiratory disease that requires medical intervention (except asthma management)
+* Currently receiving physiotherapy-based treatment for LC or breathing pattern disorder
+* Significant respiratory co-morbidity (e.g. COPD, uncontrolled Asthma)

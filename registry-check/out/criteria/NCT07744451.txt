@@ -1,0 +1,16 @@
+NCT07744451 | Long COVID | Kinesiotaping Versus Physiotherapy for Post-Covid-19 Back Pain
+
+Inclusion Criteria:
+
+* Patients aged 18 years and older.
+* Patients experiencing mechanical mid-back pain (MBP) that developed after recovering from a confirmed COVID-19 infection.
+* Volunteering to participate in the study and providing written informed consent.
+
+Exclusion Criteria:
+
+* History of previous spinal surgery or spinal trauma.
+* Presence of structural spinal deformities (e.g., severe kyphosis or scoliosis).
+* Presence of radicular pain, neurological deficits, or suspected disc herniation.
+* Active infection, malignancy, or severe systemic inflammatory diseases.
+* Known skin allergy or dermatological conditions preventing the application of Kinesio Tape.
+* Pregnancy.

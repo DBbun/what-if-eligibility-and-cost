@@ -1,0 +1,16 @@
+NCT05566379 | Long COVID | Mindfulness in Post Acute Sequelae of SARS-CoV-2 Infection (PASC) Dysautonomia
+
+Inclusion Criteria:
+
+Adult females (18 years - 54 years of age)
+
+* Previous SARS-CoV-2 infection confirmed by Polymerase chain reaction (PCR) testing and diagnoses of PASC and dysautonomia confirmed by objective testing (e.g., autonomic reflex screen, active stand test)
+* Ability to comprehend English and complete assessments and patient-reported surveys
+* Availability of a smartphone, tablet, or computer with Internet access
+
+Exclusion Criteria:
+
+* Inability to participate in the virtual intervention or complete outcomes surveys
+
+  * Current participation regular mindfulness practice
+  * Current enrollment in another COVID-19 related study.

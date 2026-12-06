@@ -1,0 +1,16 @@
+NCT06248151 | Long COVID | Acute Cardiovascular Responses to a Single Exercise Session in Patients With Post-COVID-19 Syndrome
+
+Inclusion Criteria:
+
+Post-Covid Syndrome group:
+
+* have had a positive RT-PCR test for Covid-19;
+* present persistent symptoms of Post Covid 19 syndrome, which have no other health explanation according to the criteria of the World Health Organization (WHO);
+* have the cognitive and physical capacity to perform the exercises; It is
+* low cardiovascular risk classification according to the American College of Sports Medicine criteria.
+
+Healthy group:
+
+* not present persistent symptoms of Post Covid 19 syndrome, which have no other health explanation according to the criteria of the World Health Organization (WHO);
+* have the cognitive and physical capacity to perform the exercises; It is
+* low cardiovascular risk classification according to the American College of Sports Medicine criteria.

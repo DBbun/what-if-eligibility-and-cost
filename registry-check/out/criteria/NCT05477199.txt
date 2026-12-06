@@ -1,0 +1,15 @@
+NCT05477199 | Long COVID | Physiotherapy in Post COVID-19 Syndrome Patients
+
+Inclusion Criteria:
+
+* Patients of both sexes.
+* Agreed to participate.
+* Post COVID-19 patients meeting the WHO definition for this disease.
+
+Exclusion Criteria:
+
+* Neurological or orthopaedic pathologies that limited voluntary movement.
+* Cognitive impairment that prevented them from understanding and answering the questionnaires.
+* Patients suffering from a reinfection with SARS-CoV-2.
+* Patients who had been hospitalized due to COVID-19 infection.
+* Patients who had pre-existing chronic pain according to the current IASP definition.

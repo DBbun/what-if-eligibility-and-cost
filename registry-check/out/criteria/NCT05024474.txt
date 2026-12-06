@@ -1,0 +1,9 @@
+NCT05024474 | Long COVID | Effects of Inspiratory Muscle Training After Covid-19 (ReCOV)
+
+Inclusion Criteria:
+
+* Adult patients (≥18 years) who have undergone Covid-19 and have 80% or less of the lower limit of predicted value in maximal inspiratory pressure (MIP).
+
+Exclusion Criteria:
+
+* Physical och cognitive dysfunction which makes it impossible to carry out measurements and interventions. Already on-going intervention with inspiratory muscle training.

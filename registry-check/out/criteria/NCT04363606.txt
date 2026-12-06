@@ -1,0 +1,27 @@
+NCT04363606 | ME/CFS | Chronic Fatigue Etiology and Recovery in Covid-19 Patients: the Role of Fatigability
+
+Inclusion Criteria for patients who have been in intensive care :
+
+* Diagnosed with Covid-19
+* Ventilated in ICU for at least 3 consecutive days
+* ICU discharge between 4 and 8 weeks
+* Approval received from a physician
+* Command of the French language
+
+Inclusion Criteria for patients who have NOT been in intensive care :
+
+* Diagnosed with Covid-19 : positive serological test or positive PCR test following nasopharyngeal swabbing
+* Approval received from a physician
+* Command of the French language
+
+Exclusion Criteria:
+
+* Taking neuroactive substances that can alter corticospinal excitability
+* Patients with co-morbidities leading to significant fatigue: e.g. cancerous pathologies, sleep apnea
+* Patients with neurodegenerative or neuromuscular disease
+* Contraindication to the application of a magnetic field
+* Contraindication to the practice of Magnetic Resonance Imaging
+* Participant is pregnant
+* Patients with psychiatric disorders
+* Paraplegic and hemiplegic patients
+* Addictive disorders

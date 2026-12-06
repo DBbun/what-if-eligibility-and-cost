@@ -1,0 +1,22 @@
+NCT05648695 | ME/CFS | Efficacy of Non-invasive NESA Neuromodulation in Fibromyalgia
+
+Inclusion Criteria:
+
+* Patients over 18 years of age
+* Diagnosis of Fibromyalgia meeting ACR 1990/20101,2 criteria, made by a physician, documented by a clinical report.
+* Diagnosis of Fibromyalgia made at least 12 months ago
+* Stable baseline treatment in the month prior to inclusion in the study
+* Signed informed consent
+* In normal condition and mentally competent to participate in the study.
+* Able to complete the study questionnaires.
+
+Exclusion Criteria:
+
+* Have any of the following contraindications for treatment with NESA XSIGNAL®: pacemakers, internal bleeding, not applying electrodes to skin in poor condition, with ulcerations or wounds, acute febrile processes, acute thrombophlebitis and/or phobia of electricity.
+* Failure to sign the informed consent form.
+* Active chronic inflammatory joint diseases.
+* Active neurological diseases with central or peripheral nervous system involvement.
+* Active systemic autoimmune diseases
+* Psychotic disorders
+* Active concomitant neoplastic or infectious processes
+* Medication changes in the month prior to study inclusion or throughout the duration of the study.

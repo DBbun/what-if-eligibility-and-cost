@@ -1,0 +1,20 @@
+NCT06082518 | Long COVID | Improving Post COVID-19 Syndrome With Hyperbaric Oxygen Treatments
+
+Inclusion Criteria:
+
+1. Age ≥ 18 years old
+2. Officially diagnosed with post COVID-19 condition by a healthcare practitioner
+3. At least three months since SARS-CoV-2 infection
+4. Symptoms that persist more than 12 weeks:
+
+   * Chronic fatigue (must include) along with one of the following symptoms:
+   * Difficulty thinking or problem solving ('brain fog')
+   * Stress or anxiety
+
+Exclusion Criteria:
+
+1. Contraindications/medically unfit to receive hyperbaric treatments at an outpatient facility (pneumothorax, in-patients, requiring infusions to maintain hemodynamics, active and unstable coronary disease)
+2. Patients with cognitive difficulties and/or mental retardation before COVID diagnosis
+3. History of traumatic brain injury
+4. Unlikely to comply with follow-up assessments (e.g. no fixed address, plans to move out of town)
+5. Known pregnancy or planning a pregnancy in women of childbearing age

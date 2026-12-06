@@ -1,0 +1,15 @@
+NCT05616806 | Long COVID | Long COVID-19 Intervention Using Digital Health & Technology
+
+Inclusion Criteria:
+
+* Must be over 18 years of age
+* Must speak English proficiently
+* Must own a text-enabled device
+* Diagnosis (self-reported) of COVID-19
+* Diagnosis (self-reported) of Long-COVID symptom(s)
+* Must be able to provide written, informed consent
+
+Exclusion Criteria:
+
+* Not fluent in English
+* Limited mental capacity or inability to provide informed written consent

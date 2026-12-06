@@ -1,0 +1,16 @@
+NCT06091358 | Long COVID | Inspiratory Muscle Training in People With Long COVID-19- A Pilot Investigation.
+
+Inclusion Criteria:
+
+* Experiencing self reported Dyspnea (Breathlessness) following COVID-19 infection over 3 months ago.
+* Aged between 18 and 65
+
+Exclusion Criteria:
+
+* Are pregnant
+* Receiving treatment following a previous cardiac event (Myocardial-infarction and Non-ST elevation MI),
+* Have a dementia diagnosis,
+* Have a high risk of falls,
+* Have an additional chronic respiratory disease diagnosis such as (Chronic obstructive pulmonary disease) COPD or CF (cystic fibrosis)
+* Are receiving respiratory muscle training
+* Are receiving steroid inhaler treatment

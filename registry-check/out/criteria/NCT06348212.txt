@@ -1,0 +1,27 @@
+NCT06348212 | Long COVID | Effect of Probiotic Strain Lactobacillus Paracasei PS23 on Brain Fog in People With Long COVID
+
+Inclusion Criteria:
+
+* 20 to 80 year old
+* had been infected by SARS-CoV-2
+* Stable vital signs
+* Have brain fog conplaint
+* MoCA\<30 at baseline
+
+Exclusion Criteria:
+
+* refuse to join the study or refuse to sign the Informed Consent Form
+* have other neurological disease that may affect cognitive function, such as Parkinson disease, Seizure, etc.
+* have other gastrointestinal disease that may affect cognitive function, including tumors.
+* severe hearing loss or visual loss that may hinder cognitive function tests
+* Taken anti-seizure drug in 7 days.
+* Already taking probiotics supplement regularly
+* Taken antibiotics in two weeks
+* taking stool softener or laxative regularly
+* have valvular heart disease
+* have congenital or acquired immunodeficiency or is under iimmunosuppressant therapy
+* Pregnant or plans to be pregnant
+* BMI\>30
+* Have been performed severe gastrointestinal surgery(s)
+* Severe liver, kidney, cardiovascular, hematologic or metabolic disorder
+* In critical condition

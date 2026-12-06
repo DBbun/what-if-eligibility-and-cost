@@ -1,0 +1,25 @@
+NCT06294756 | Long COVID | Sulfureous Water Therapy in Viral Respiratory Diseases
+
+Inclusion Criteria:
+
+* · Adults aged from 18 to 75.
+
+  * Willing and capable of giving informed consent.
+  * Participants with smoking habits or not
+  * Participants with COVID vaccination or not
+  * Negative to Sars-Cov2 rapid swabs at screening visit
+  * Certified previous Sars Cov2 infection (Regional Public Health Service archives of Sars Cov2 infection)
+  * Certified diagnosis of long COVID (post-infective onset symptoms only, lasting more than 4 months since swab negativisation).
+  * Any severity of Covid symptoms during acute infection (Home care, ICU admission, ventilation)
+  * Participants treated with inhaled bronchodilators or not.
+  * Willing and able to comply with scheduled visits, laboratory tests, and other study procedures.
+
+Exclusion Criteria:
+
+* · Obesity (BMI\>32).
+
+  * Walking impairment.
+  * Pre-existing other comorbidities affecting the airways (e.g., asthma, rhinitis, etc.).
+  * Therapy with inhaled, IV, or IM steroids.
+  * Pre-existing diagnosis of depression, psychological or psychiatric disorders.
+  * Patients currently recruited to other clinical trials.

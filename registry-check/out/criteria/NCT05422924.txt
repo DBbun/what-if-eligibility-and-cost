@@ -1,0 +1,23 @@
+NCT05422924 | Long COVID | A Web-based Platform to Improve Physical Function, Nutrition, and Mindfulness in Patients With Long COVID
+
+Inclusion Criteria:
+
+* Aged ≥ 18 years.
+* COVID diagnosed (PCR positivity) \>12 weeks at time of screening and have persistent symptoms.
+* Body mass index (BMI) \>18.5kg/m2 and \< 35 kg/m2.
+* People with long COVID syndrome diagnosis enrolled in the Kaye Edmonton Clinic.
+* Have mild to moderate long COVID syndrome (Based on the Post COVID-19 Functional Status Scale from 0-3).
+
+Exclusion Criteria:
+
+* Patients with severe mobility impairment (People without sufficiently mobile to come to the study centre).
+* Diagnosis of severe mental health disorders (e.g., depression, anxiety, eating disorders).
+* Individuals with pacemakers or other internal electrical medical devices.
+* Suffer from claustrophobia.
+* Pregnancy or lactation.
+* No internet access.
+* Not able to understand and communicate in English.
+* Major visual or hearing impairment or other serious illness that would preclude participation.
+* Living in assisted living situations or a nursing home.
+* Individuals who fell more than 3 times in the last month. Because of the risk of doing a physical activity unsupervised.
+* Not willing to make a change in their lifestyle (Readiness to change).

@@ -1,0 +1,27 @@
+NCT04718506 | Long COVID | Rehabilitation for Post-COVID-19 Syndrome Through a Supervised Exercise Intervention
+
+Inclusion Criteria:
+
+* SARS-CoV-2 diagnosed using real-time reverse transcriptase polymerase chain reaction (PCR) tests or positive for SARS-CoV-2 virus antigen \>90 days before randomization.
+* Still present a chronic symptomatic phase lasting \>90 days since debut of symptoms
+* Have not been hospitalized
+* There is no evidence on clinical records of pneumonia or any other organ failure related to SARS-CoV-2
+* Non-coincident participation in any intervention trial
+* Capable and willing to provide an informed consent
+
+Exclusion Criteria:
+
+* Refusal to participate expressed by patient or legally authorized representative if they are present
+* Pregnancy or breast-feeding.
+* Acute heart attack (recent 3-6 months) or unstable angina
+* Uncontrolled atrial or ventricular arrhythmias
+* Aortic dissecting aneurysm
+* Severe aortic stenosis
+* Acute endocarditis / pericarditis
+* Uncontrolled high blood pressure (\>180/100 mmHg)
+* Acute thromboembolism
+* Acute or severe heart failure
+* Acute or severe respiratory failure
+* Uncontrolled acute decompensated diabetes mellitus or low blood sugar
+* A recent fracture in the last month.
+* Conditions preventing cooperation

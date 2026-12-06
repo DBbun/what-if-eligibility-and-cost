@@ -1,0 +1,24 @@
+NCT06191367 | Long COVID | Effect of Aerobic Exercises Versus Incentive Spirometer Device on Post-covid Pulmonary Fibrosis Patients
+
+Inclusion Criteria:
+
+* Hemodynamic stable (MAP not less than 60mmHg, systolic pressure \>80mmHg and diastolic pressure not \<60mmHg)
+* Age from 40 to 85 years.
+* Both sexes.
+* All patients were positive covid-19 infected patients and passed at least 4 weeks after confirmation.
+* All patients suffer from respiratory complications.
+* All patients included are actively breathing.
+* All patients included are fully aware and conscious.
+
+Exclusion Criteria:
+
+* Hemodynamic Instability.
+* Severe Head Injury.
+* Increased intracranial pressure.
+* Anemic Hb\<8.
+* Active Smoking.
+* Severe Bronchospasm.
+* Low BP (systole \<80, diastole \<60).
+* Subcutaneous Emphysema.
+* Rip Fractures.
+* Untreated Pneumothorax.

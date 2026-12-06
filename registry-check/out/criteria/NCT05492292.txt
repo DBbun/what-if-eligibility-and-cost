@@ -1,0 +1,13 @@
+NCT05492292 | Long COVID | Long-term Effects of SARS-CoV-2 on the Central Nervous System and One-year Follow-up of "Long COVID-19" Patients
+
+Inclusion Criteria:
+
+* Age ≥ 18 years;
+* Physically and mentally able to fill out questionnaires;
+* Suspicion and/or confirmation of COVID-19 infection, managed on an out- or inpatient (COVID-19 ward or ICU) basis;
+* Residual symptoms at 8 weeks or more after initial SARS-CoV-2 infection.
+
+Exclusion Criteria:
+
+* Diagnosed with a neurological syndrome e.g. Parkinson disease, Alzheimer disease, … before SARS-CoV-2 infection;
+* Known Dementia or mild cognitive impairment before SARS-CoV-2.

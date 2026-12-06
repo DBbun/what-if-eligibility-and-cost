@@ -1,0 +1,18 @@
+NCT05476835 | Long COVID | Effect of Pulmonary Rehabilitation Program on Post Hospitalization Severe COVID- 19 Patients
+
+Inclusion Criteria:
+
+* Age range between 50 and 70 years.
+* Severe COVID infection.
+* Impaired pulmonary function tests post COVID infection.
+
+Exclusion Criteria:
+
+* Mild or moderate COVID infection.
+* Normal pulmonary function tests post COVID infection
+* Chronic chest disease
+* End organ failure (sever heart disease-neurodegenerative disease- sever stroke)
+* Unstable angina, myocardial infarction, angioplasty, heart surgery in the previous 3 months
+* Chronic renal impairments.
+* Epistaxis, active haemoptysis
+* Recent facial, oral, or skull surgery or trauma.

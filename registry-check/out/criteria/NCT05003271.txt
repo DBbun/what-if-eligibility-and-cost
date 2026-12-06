@@ -1,0 +1,14 @@
+NCT05003271 | Long COVID | Pulmonary Rehabilitation Post-COVID-19
+
+Inclusion Criteria:
+
+* Post-COVID-19 ≥ 3 months after infection.
+* Mild to severe persistent respiratory symptoms
+* Access to a smart phone, tablet or computer, and home internet
+
+Exclusion Criteria:
+
+* History of neurological disease or mental illness
+* Inability to ambulate independently without supervision
+* Inability to complete basic tasks on a smart phone or tablet
+* Did not return calls after the initial contact

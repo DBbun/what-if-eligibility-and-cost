@@ -1,0 +1,14 @@
+NCT05582603 | Long COVID | Safety and Dosage of a Computerized Cognitive Training Program for Cognitive Dysfunction After COVID-19
+
+Inclusion Criteria:
+
+* Adults between 25 and 55 years old.
+* History of infection with COVID-19 at least 3 months prior to expression of interest with a valid diagnostic or antibody test.
+* Presence of self-perceived cognitive dysfunction associated with post-acute sequelae of COVID-19 (concentration problems or brain fog).
+
+Exclusion Criteria:
+
+* Suicidal traits.
+* Poor digital skills.
+* Not having access to a mobile phone or tablet with Internet connection during the time of the intervention (only for Phase II).
+* Not having 60 spare minutes per day to complete the intervention (only for Phase II).

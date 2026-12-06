@@ -1,0 +1,20 @@
+NCT05040893 | Long COVID | A Pilot Study of a PhysiOthErapy-based Tailored Intervention for Long COVID (COVID-19)
+
+Inclusion Criteria:
+
+1. Participant has English language fluency (approximately grade 8-10 reading level) and is able to provide informed consent.
+2. Participant is an adult (aged ≥ 18 years).
+3. Confirmed diagnosis of COVID-19 via a positive nasopharyngeal or throat swab within the past 12 months.
+4. Persistent symptoms lasting ≥12 weeks since the first positive test, including dyspnea (new or increased from baseline as measured by modified Medical Research Council (mMRC) score ≥1).
+5. Normal oxygen saturation (greater than 90%) by pulse oximetry at rest on room air.
+6. Participant owns a smart phone, tablet, or computer, and has or is willing to create an email address (for links to REDCap and Zoom).
+
+Exclusion Criteria:
+
+1. Abnormal pulmonary function testing (FEV1/FVC ratio \<70, total lung capacity \<80% predicted, or diffusing capacity \<70% predicted).
+2. Pre-existing diagnosis chronic lung disease (Interstitial lung disease, COPD, bronchiectasis, or moderate to severe asthma).
+3. Pulmonary embolism.
+4. Parenchymal abnormalities on chest radiograph, deemed clinically significant by the pulmonologist.
+5. Acute or chronic cardiac disease by medical history (myocardial infarction, myocarditis, cardiomyopathy, arrhythmia, moderate or severe valve disease, ventricular dysfunction).
+6. Syncope at rest or exertion (which could indicate clinically significant cardiac disease).
+7. Pre-existing diagnosis of a post-viral fatigue syndrome, myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) or fibromyalgia.

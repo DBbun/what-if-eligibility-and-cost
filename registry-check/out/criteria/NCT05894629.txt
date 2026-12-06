@@ -1,0 +1,23 @@
+NCT05894629 | Long COVID | Effects of an Active Coping Program in Patients With Persistent Post-Covid Pain.
+
+Inclusion Criteria:
+
+* Patients who have had Covid-19, with a confirmatory PCR+ test or positive antigen test and recorded in their primary care medical record.
+* Subjects between 18-70 years old.
+* Musculoskeletal pain of more than 12 weeks of evolution since the beginning of the infection.
+* Agree to participate in the study and sign the informed consent form.
+
+Exclusion Criteria:
+
+* History of chronic musculoskeletal pain of more than 12 weeks of evolution prior to Covid-19.
+* History of diagnosed major depression.
+* Having a diagnosis of fibromyalgia prior to Covid-19 infection.
+* Pregnancy.
+* Pain of oncologic origin.
+* Fracture or surgical intervention on the spine in the last year.
+* Cognitive neurological impairment that prevents understanding of PNE contents (in case of doubt, assessment with Minimental state examination).
+* Bladder or bowel incontinence.
+* Saddle anesthesia.
+* Patients with other clinical conditions that may aggravate chronic spine pain (chronic fatigue syndrome, fibromyalgia and complex regional pain syndrome).
+* Patients with associated pathologies that make it impossible for them to perform TE.
+* Patients undergoing treatment with alternative therapies.

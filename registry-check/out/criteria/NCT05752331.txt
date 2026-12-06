@@ -1,0 +1,13 @@
+NCT05752331 | Long COVID | Feasibility of Personalised Health Behaviour Coaching to Support Symptoms and Activities of Daily Living in Those With Long COVID-19.
+
+Inclusion Criteria:
+
+* People who are aged 18 years or older
+* Have experienced at least one long COVID symptom for 12 weeks or longer
+* Additionally meet at least one of the following criteria: 1) positive SARS-CoV-2 PCR or antigen test (positive COVID-19 test) during the acute phase of illness; 2) positive SARS-CoV-2 antibody test at any time point; 3) symptoms consistent with SARS-CoV-2 (COVID-19) infection during the acute phase.
+
+Exclusion Criteria:
+
+* Individuals who have previously been admitted to an intensive care unit (ICU) due to SARS-CoV-2
+* Receiving palliative or end-of-life care
+* Are actively participating in another research trial focused on long COVID

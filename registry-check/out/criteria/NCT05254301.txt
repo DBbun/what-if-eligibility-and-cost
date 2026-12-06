@@ -1,0 +1,16 @@
+NCT05254301 | Long COVID | Nutrition and LOComotoric Rehabilitation in Long COVID-19
+
+Inclusion Criteria:
+
+* Able to understand and sign written consent in Dutch, French or English
+* Laboratory (PCR and/or serology) confirmed infection with SARS-CoV-2 less than 12 months ago
+* Persisting functional difficulties and symptoms: exercise intolerance and/or fatigue and/or muscle pain beyond 12 weeks beside other COVID-related symptoms (e.g., loss of taste and/or smell)
+* Patient affiliated to a social security system
+
+Exclusion Criteria:
+
+* Patients unable to comprehend oral and/or written instructions, questionnaires in English, French or Dutch.
+* Patient currently suffers from any other disease beside long COVID that could explain the symptoms (e.g., fibromyalgia, Sjögren disease, severe anaemia...)
+* Patient is unable to undergo a rehabilitation programme due to comorbidities (e.g., major cardiovascular disease such as myocarditis or severe dementia), as decided on by the medical study team members.
+* Patient currently benefiting from physiotherapy sessions with focus on motor and/or respiratory therapy for COVID-19 or any other unrelated disease
+* Patients with metabolic disorders or severe gastro-intestinal conditions (e.g. short bowel syndrome)

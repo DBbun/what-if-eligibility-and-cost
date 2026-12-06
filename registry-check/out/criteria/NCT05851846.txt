@@ -1,0 +1,16 @@
+NCT05851846 | Long COVID | Amygdala Insula Retraining in the Management of Long COVID Symptoms
+
+Inclusion Criteria:
+
+* The inclusion criteria will be:
+
+  1. Fulfill the definition of PASC
+  2. Be a patient in the Miami VA post COVID clinic
+  3. Have access to a computer or phone
+  4. Report moderate fatigue as defined by the clinically obtained surveys in the post COVID clinic. The rationale for this inclusion criteria is that 85% of our post COVID patient report fatigue and fatigue is a target outcome can be followed.
+  5. A probable or confirmed diagnosis of acute COVID-19 infection as per WHO guidelines.
+  6. Have no evidence of cardiac or pulmonary end organ damage, as per WHO definition. We will define not having end organ damage as a normal ejection fraction on echocardiogram and no pulmonary infiltrates on a non-contrast computed tomography (CT) of the chest during the work-up of the long COVID clinic.
+
+Exclusion Criteria:
+
+* There will be no exclusion criteria

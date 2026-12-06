@@ -1,0 +1,16 @@
+NCT05497089 | Long COVID | Temelimab as a Disease Modifying Therapy in Patients With Neuropsychiatric Symptoms in Post-COVID 19 or PASC Syndrome
+
+Main Inclusion Criteria:
+
+* PASC Syndrome in accordance with NICE criteria with neuropsychiatric symptoms still occurring \>12 weeks after their first appearance.
+* Has had a SARS-CoV-2-positive diagnostic test (using a validated SARS-CoV-2 antigen, reverse transcription polymerase chain reaction \[RT-PCR\], or other molecular diagnostic assay, and an appropriate sample such as nasopharyngeal \[NP\], nasal, oropharyngeal \[OP\], or saliva). In case that the local standard of care did not foresee the previously mentioned tests, a confirmed SARS-CoV-2 nucleocapsid or membrane antibody test associated to a medical report documenting the date of COVID-19 clinical diagnostic, will be accepted.
+* PROMIS Fatigue SF 7a total raw score ≥21 with onset of fatigue post coronavirus disease 2019 (COVID-19) infection.
+* Patients affected with at least one of the following measures of objective impairment of cognitive function or of quality of life as defined by: i. Token Motor Test ≥1 z-score below the age/sex-adjusted mean ii. EQ5D-5L: Presence of at least 1 score ≥3 in any of the 5 variables of EQ5D-5L questionnaire (mobility; self-care; usual activities; pain/discomfort; anxiety/depression) iii. PQD-20 ≥27
+* HERV-W ENV positive as defined by automated capillary western system, specific signal level over background noise (S/N) \>1.
+
+Main Exclusion Criteria:
+
+* Intubation and mechanical ventilation in the course of COVID19 or reception of convalescent COVID19 plasma treatment at any time prior to study entry
+* Major psychiatric conditions including but not restricted to (e.g. attention deficit/hyperactivity disorder, substance use disorder, schizophrenia documented in patient history or diagnosed using M.I.N.I), at the discretion of the site investigator, these do not refer to patients with typical mild to moderate symptoms of depression and anxiety associated with PASC
+* Neurological signs and symptoms including change in level of consciousness, seizures, movement disorders or focal neurological deficits, disorders of the central nervous system with tissue damage or a pre-COVID-19 diagnosis of Chronic Fatigue Syndrome documented in the patient history or diagnosed during the neurological examination
+* Current immunosuppressive//immunomodulating medication (e.g., azathioprine, tacrolimus, cyclosporine, methotrexate, hydroxychloroquine, cytotoxic chemotherapy, or neutralizing antibodies against SARS-CoV-2 epitopes) or therapy with HIV protease inhibitors

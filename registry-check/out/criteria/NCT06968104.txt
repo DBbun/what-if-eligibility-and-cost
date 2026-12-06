@@ -1,0 +1,22 @@
+NCT06968104 | Long COVID | Vagus Nerve Stimulation to the Ear to Improve Symptoms in Post-COVID-19 and ME/CFS
+
+Inclusion Criteria:
+
+* Diagnosis of Post-COVID Syndrome (persistent symptoms \> 3 months post-infection)
+* Diagnosis of ME/CFS (following Canadian Consensus Criteria) Aged 18-65
+* Moderate to severe fatigue (Fatigue Severity Scale ≥ 5)
+* Stable medical regimen for at least 3 months
+* Participants who are willing to follow the treatment protocol, and able to comply with remote monitoring.
+* Sufficient proficiency in German or English language
+
+Exclusion Criteria:
+
+* Pacemaker or other implanted electronic or metallic devices
+* Neurological or psychiatric disorders unrelated to ME/CFS or Post-COVID Syndrome
+* Pregnancy or breastfeeding
+* History of vagus nerve damage or significant ear injury
+* Previous or ongoing use of taVNS
+* Bradycardia (resting heart rate below 60 beats per minute)
+* permanent jewelry at close proximity to the ear tragus;
+* Known severe coronary disease or recent heart attack (within 5 years)
+* Medications that may influence autonomic function, HRV, and fatigue

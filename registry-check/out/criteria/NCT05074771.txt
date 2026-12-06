@@ -1,0 +1,23 @@
+NCT05074771 | Long COVID | At Home REhabilitation and Monitoring of People in poST-covid Condition Through ARc-inTellicare Platform (RESTART/RICOMINCIARE)
+
+Inclusion Criteria:
+
+A) Post-Covid-19 people: at home post-COVID-19 volunteers who have recovered from SARS-COV-2 infection (healing = two 24-hour consecutive oropharyngeal tampons negative for SARS-COV-2) from at least 15 days B) Frail people who score 9-12 on the Edmonton Frail Scale (EFS) due to neurological lesions of the motor system (e.g., Parkinson's Disease) or respiratory syndrome (e.g., COPD, pulmonary fibrosis)
+
+All subjects have to meet the following criteria:
+
+1. Men and women\> 18 years,
+2. Moderate dyspnea in activities of daily living (ADL) (Barthel's dyspnea score ≤55) or walking difficulties or upper limb disabilities due to central or peripheral neurological lesions that, eventually, emerged following Covid-19 or Walking Handicap Scale (Perry and Garrett '95) ≤ 5
+3. Informed consent signed
+
+Exclusion Criteria:
+
+1. Fever (TC ≥ 37 ° C)
+2. Cough, cold, sore throat, diarrhoea or pneumonia signs and diagnosis
+3. People with moderate to severe cognitive impairment (MoCA \<20)
+4. Formal rehabilitation performed in the last month
+5. Pre-existing disability related to neurodegenerative disorders or severe stroke (TACI); epilepsy, seizures and a history of severe dizziness and falls.
+6. Severe non-stabilized comorbidities: oncological diseases in the active phase; NYHA stage IV congestive heart failure; severe respiratory failure requiring cough and support for breathing; life expectancy of less than 6 months.
+7. Moderate or severe dependence in activities of daily living for any medical reason (such as the participant's inability to notice or suspect to comply with the protocol procedure) or other reason the investigator believes the participant is ineligible to study (Rankin mod. ≤ 8. Women of childbearing potential who are not using suitable valid methods of contraception
+
+9\. Pregnancy

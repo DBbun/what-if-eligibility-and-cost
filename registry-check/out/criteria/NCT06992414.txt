@@ -1,0 +1,13 @@
+NCT06992414 | Long COVID | Exploring the Therapeutic Effects of Creatine Supplementation for Long COVID-19
+
+Inclusion Criteria:
+
+* Experiencing symptoms at least 3 months after a COVID-19 diagnosis confirmed by positive polymerase chain reaction (PCR) test
+* Experiencing post-exertional malaise, as per the DePaul Symptom Questionnaire
+
+Exclusion Criteria:
+
+* Allergy or intolerance to creatine monohydrate or maltodextrin
+* Supplemented with creatine in the past eight weeks
+* orthopaedic injury or condition that would prevent exercise testing
+* change in medication related to Long COVID symptom management in the past month.

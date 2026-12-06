@@ -1,0 +1,45 @@
+NCT07745699 | Long COVID | Fully Remote, Telehealth-based Ketogenic Metabolic Therapy for Long COVID
+
+Inclusion Criteria:
+
+Age 18 years or older
+
+English-speaking
+
+Suspected, probable, or confirmed SARS-CoV-2 infection as defined by the Pan American Health Organization
+
+Long COVID diagnosed via structured clinical interview, consistent with the World Health Organization clinical case definition and the National Academies of Sciences, Engineering, and Medicine (2024) definition
+
+Physician-confirmed diagnosis of post-infectious dysautonomia and ME/CFS; OR self-reported dysautonomia symptoms with a Malmö POTS Score Assessment (MAPS) score greater than 40
+
+Met the National Academy of Medicine diagnostic criteria for ME/CFS
+
+Exclusion Criteria:
+
+* Known pregnancy or planning pregnancy during the study period
+
+Active cancer diagnosis
+
+Renal or liver failure
+
+Pancreatitis
+
+Atrial fibrillation or significant cardiac arrhythmia
+
+Significant atherosclerotic disease
+
+Uncontrolled hypertension or hypertriglyceridemia
+
+Active or recent thrombosis
+
+Use of antiepileptic medications
+
+Use of SGLT-2 inhibitors
+
+Substance use disorder
+
+Type I diabetes
+
+History of inborn errors of metabolism
+
+Previous completion of a nutritional and lifestyle program for this condition

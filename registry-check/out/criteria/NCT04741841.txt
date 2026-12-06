@@ -1,0 +1,11 @@
+NCT04741841 | ME/CFS | Effect of Probiotics in Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS)
+
+Inclusion Criteria:
+
+* Clinical diagnosis of myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) at Stora Sköndals Neurological Rehabilitation Clinic
+* Gastrointestinal complications similar to IBS
+
+Exclusion Criteria:
+
+* Consumption of any probiotics two weeks before enrolment
+* Consumption of other probiotic products during the trial

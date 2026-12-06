@@ -1,0 +1,18 @@
+NCT06170645 | ME/CFS | Transcutaneous Vagus Nerve Stimulation as a Complementary Therapy to Exercise in Chronic Fatigue
+
+Inclusion Criteria:
+
+* Patient over 18 years old
+* Signature of informed consent
+* Confirmed diagnosis of fibromyalgia or long Covid (ACR 2016 criteria and persistent symptoms lasting more than 6 months after a positive RT-PCR test, respectively)
+* Persistent fatigue after an exercise rehabilitation program (FSS score \> 36)
+* Physical inactivity, i.e. \<150 minutes per week of physical activity
+
+Exclusion Criteria:
+
+* Pre-existing atrial fibrillation,
+* Left ventricular ejection fraction \<40%
+* Severe heart failure
+* Recent stroke or myocardial infarction (\<6 months)
+* Unilateral or bilateral vagotomy
+* Pregnancy or breastfeeding
