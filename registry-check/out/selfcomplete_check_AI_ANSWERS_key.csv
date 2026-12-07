@@ -1,0 +1,21 @@
+n,trial,question,ai_answer,ai_code,coded_line,rule
+1,NCT06633666,self-completion,Yes,Q,225,"patients who were unable to complete the assessment during screening due to severe mental, cognitive, or emotional impairment"
+2,NCT07051954,reading,Yes,R,252,Literate and able to understand study procedures.
+3,NCT05589272,self-completion,Yes,Q,93,Ability to participate in four weekly 40' training sessions over four weeks and participate in two assessments
+4,NCT06055270,reading,No,L,164,"Ability to read, write, and understand English"
+5,NCT06871293,reading,Yes,R,239,Ability to read and attend functional and cognitive rehabilitation sessions or to receive the with evidence-based informational messages.
+6,NCT06404086,self-completion,Yes,Q,204,"Willing and able to provide informed consent, complete the surveys and clinical assessments, and return for all of the necessary follow-up visits"
+7,NCT05477199,self-completion,Yes,Q,81,Cognitive impairment that prevented them from understanding and answering the questionnaires.
+8,NCT07694232,self-completion,No,D,285,Inability to complete online forms and receive zoom calls
+9,NCT04905888,self-completion,Yes,Q,22,Inability or unwillingness to adhere to 10 HBOT treatment sessions over a 2 to 3 week- time period or to complete follow up questionnaires/telephone contacts.
+10,NCT05648695,self-completion,Yes,Q,103,Able to complete the study questionnaires.
+11,NCT06085911,self-completion,No,L,165,Patients who are unable to complete surveys in Norwegian
+12,NCT05965752,self-completion,Yes,Q,154,"Willing and able to provide informed consent, complete the intervention, complete the intervention assessments, and return for all of the necessary follow-up visits"
+13,NCT05244044,self-completion,Yes,Q,60,Patients that are not able to give informed consent or not able to complete questionnaires.
+14,NCT06679218,self-completion,Yes,Q,226,Cognitive impairment that prevented them from understanding and answering the questionnaires.
+15,NCT06211062,self-completion,No,W,185,agrees to participate in online surveys and follow-up visits.
+16,NCT07621068,reading,Yes,R,281,"Subject willing and able to read, understand and sign an informed consent"
+17,NCT05999435,self-completion,Yes,Q,159,"Subjects deemed capable of adequate compliance including attending scheduled follow-up calls/visits for the duration of the study, have internet access and able to read and answer questionnaires on electronic Patient Reported Outcomes platform (ePRO) or paper;"
+18,NCT04349605,reading,No,L,11,Age 18-70 and able to read and understand English
+19,NCT05770193,reading,Yes,R,128,Able to read and write.
+20,NCT05467904,self-completion,No,D,78,Have a smart phone and internet access to complete online surveys and cognitive testing

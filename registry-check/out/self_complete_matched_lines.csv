@@ -1,0 +1,303 @@
+nct,condition,section,rule
+NCT02344537,Lyme,Exclusion,"* Unwillingness to complete questionnaires, speak with study research assistant, or dedicate twenty minutes daily to meditation and stretching"
+NCT02669212,Lyme,Exclusion,12. Inability to perform the bicycling exercise task.
+NCT03186027,ME/CFS,Inclusion,"4. Patients must be able to participate, understand and complete questionnaires in Spanish language."
+NCT03613129,ME/CFS,Inclusion,"* Ability to read, understand and speak English"
+NCT03613129,ME/CFS,Inclusion,* Willing to perform an exercise test
+NCT03613129,ME/CFS,Exclusion,* Unwilling or unable to perform an exercise test
+NCT03674541,ME/CFS,Inclusion,* Completing the clinically indicated invasive cardiopulmonary exercise test (iCPET)
+NCT03691987,ME/CFS,Exclusion,* Bowel movements that does not correspond to a Bristol Stool Scale type 3 or 4
+NCT03844412,ME/CFS,Inclusion,3. English-literate
+NCT03891667,Lyme,Inclusion,* Ability to read and speak English
+NCT04151693,ME/CFS,Inclusion,* Must be able to sit two hours and do homework tasks
+NCT04349605,Lyme,Inclusion,6. Age 18-70 and able to read and understand English
+NCT04349605,Lyme,Exclusion,4. Unwillingness to complete questionnaires on-line or dedicate thirty minutes daily to meditation and/or stretching
+NCT04482595,Long COVID,Inclusion,5. Able to perform a 6-minute walk test
+NCT04604704,Long COVID,Inclusion,* Technologically competent to complete web forms and perform video calls with the PI
+NCT04604704,Long COVID,Inclusion,* Willing to fill out regular questionnaires
+NCT04777981,Long COVID,Inclusion,* Be willing and able to complete an online questionnaire
+NCT04809974,Long COVID,Inclusion,"* Willing and able to consent, complete all assessment and study procedures;"
+NCT04828668,Long COVID,Inclusion,4. Ability to read and write in the English language and follow study-related procedures.
+NCT04898205,Long COVID,Inclusion,* Able to complete questionnaires in English
+NCT04904536,Long COVID,Inclusion,"* Able to fully participate in all procedures, including cognitive assessments"
+NCT04904536,Long COVID,Exclusion,* Evidence of dementia and/or significant cognitive impairment on screening (i.e: Blind Montreal Cognitive Assessment \[MoCA\] score \<19/22 in conjunction with clinical assessment)
+NCT04905888,Long COVID,Exclusion,* Inability or unwillingness to adhere to 10 HBOT treatment sessions over a 2 to 3 week- time period or to complete follow up questionnaires/telephone contacts.
+NCT04944121,Long COVID,Inclusion,"* Female participants shall be either of non-child-bearing potential (permanently sterilized by bilateral tubal occlusion, hysterectomy, or bilateral salpingectomy), or menopausal (more than one year since last menstrual cycle and confirmed by blood FSH levels \> 22 mIU/mL) OR practicing highly effective contraception (e.g., oral (but not including progestogen-only oral contraceptives), injectable, implantable or transdermal contraceptives, a non-hormonal intrauterine device \[IUD\] or an intrauterine hormone releasing system \[IUS\]) for at least 2 months prior to dosing and until 125 days af"
+NCT04949386,Long COVID,Inclusion,7. Able to walk unaided for a minimum distance of 10 meters (distance validated for completion of 6-minute walk test)
+NCT04997395,Long COVID,Inclusion,"2. Long COVID diagnosis, confirmed by either GP triage clinic or attendance and assessment by a Long COVID clinic. Self-diagnosed Long COVID will not be included in the study. It is expected that in order to have a coded diagnosis of long Covid, the participant will have undertaken the relevant clinical assessment and investigations as recommended by the NICE guidance on Long COVID. https://www.nice.org.uk/guidance/ng188"
+NCT05003271,Long COVID,Exclusion,* Inability to ambulate independently without supervision
+NCT05003271,Long COVID,Exclusion,* Inability to complete basic tasks on a smart phone or tablet
+NCT05019963,Long COVID,Inclusion,7. Be able to read and understand English or French.
+NCT05035628,Long COVID,Inclusion,* Able to perform a maximal cardiopulmonary stress test and exercise training program in accordance with current guidelines on cardiopulmonary rehabilitation.
+NCT05035628,Long COVID,Inclusion,"* Able to read, understand and sign the information and consent form."
+NCT05040893,Long COVID,Inclusion,1. Participant has English language fluency (approximately grade 8-10 reading level) and is able to provide informed consent.
+NCT05047952,Long COVID,Inclusion,* Documented history of SARS-CoV-2 infection (positive PCR/antigen test during acute illness OR clinical diagnosis by physician during or after the acute illness).
+NCT05047952,Long COVID,Inclusion,* Subjective cognitive complaints as detected by the Perceived Deficits Questionnaire (PDQ)-5.
+NCT05047952,Long COVID,Exclusion,* Use of benzodiazepines within 12 hours of cognitive assessments.
+NCT05047952,Long COVID,Exclusion,* Consumption of alcohol within 8 hours of cognitive assessments.
+NCT05047952,Long COVID,Exclusion,"* Physical, cognitive, or language impairments sufficient to adversely affect data derived from cognitive assessments."
+NCT05047952,Long COVID,Exclusion,* Diagnosed reading disability or dyslexia.
+NCT05104749,Long COVID,Inclusion,* Technologically competent to complete web forms and perform video calls
+NCT05104749,Long COVID,Inclusion,* Willing to fill out regular questionnaires
+NCT05107440,Long COVID,Inclusion,* Participant has English language fluency (approximately grade 8-10 reading level) and is able to provide informed consent.
+NCT05121766,Long COVID,Inclusion,"* Formal diagnosis of COVID-19 via Polymerase Chain Reaction (PCR)test (if home test was done, team member must confirm via PCR test)"
+NCT05121766,Long COVID,Inclusion,* Able to participate in bi-weekly surveys in Research Electronic Data Capture (REDCap)
+NCT05121766,Long COVID,Exclusion,"* No formal diagnosis of COVID-19 via PCR test (if home test was done, team member must confirm via PCR test)"
+NCT05121766,Long COVID,Exclusion,* Not able to participate in bi-weekly surveys in REDCap
+NCT05126563,Long COVID,Inclusion,"5\. Study participants should be able to read, understand, and provide written consent."
+NCT05139979,Long COVID,Inclusion,* Able to read and comprehend English.
+NCT05139979,Long COVID,Exclusion,"● Any medically limiting diagnosis that prevents a patient from doing the intervention or completing the assessments as determined by the PI such as severe Major Depression (under medication), Schizophrenia, Bipolar disorder."
+NCT05167266,Long COVID,Inclusion,* Poor objective performance supported by a score below the 20th percentile on one task of the cognitive battery.
+NCT05196529,Long COVID,Inclusion,"* ME/CFS participants will be recruited via media, social media and clinical collaborators. Only those with mild to moderate symptoms who can complete a 6 minute walk test will be recruited."
+NCT05200858,Long COVID,Exclusion,* Unable to walk independently for a distance of 10 meter
+NCT05205577,Long COVID,Exclusion,* With cognitive disorders that do not allow answering questionnaires and /or setting up the device
+NCT05212831,Long COVID,Inclusion,7. Ability to perform exercise treadmill test at screening
+NCT05228899,Long COVID,Inclusion,3. COVID-19 survivor and had documented SARS-CoV-2 positive (FDA EUA approved RT-PCR or equivalent tests such as FDA EUA approved Rapid Antigen Test which is performed at CLIA certified lab or the readout of the test reviewed and documented by a doctor).
+NCT05228899,Long COVID,Exclusion,27. Inability to perform any of the assessments required for endpoint analysis.
+NCT05236465,ME/CFS,Exclusion,* Insufficient Norwegian speaking or writing skills to participate in the 3-day course and fill out questionnaires.
+NCT05238415,Long COVID,Inclusion,"* ability to participate in surveys (e.g., sufficient German language skills)"
+NCT05238415,Long COVID,Exclusion,* illiteracy
+NCT05238415,Long COVID,Exclusion,* massively limited cognitive abilities (linguistic components of the digital offerings must be able to be used and questionnaires completed or interviews participated in)
+NCT05244044,Long COVID,Inclusion,* Adult patients with status post COVID-19 (positive COVID-19 PCR or an official pharmacy performed antigen test or a self-performed test confirmed by a physician during the acute COVID-19 ≥ 6 weeks ago or positive antibodies before vaccination or positive antibodies before vaccination).
+NCT05244044,Long COVID,Exclusion,* Patients that are not able to give informed consent or not able to complete questionnaires.
+NCT05273372,ME/CFS,Inclusion,"* Ability to read, understand or speak English"
+NCT05273372,ME/CFS,Inclusion,* No evidence of active infection with SARS-CoV-2 documented by a negative test at Visit 1
+NCT05274477,Long COVID,Inclusion,* a valid positive PCR test or a documented certified rapid antigen test or a virus-specific antibody (nucleocapsid) test for COVID-19 issued at least 3 months prior to study;
+NCT05274477,Long COVID,Inclusion,"* Above medium subjective working memory impairment (at least ""much worse"" in item 1a part 2 (cognitive abilities) of the Covid-Q screening questionnaire;"
+NCT05298878,Long COVID,Inclusion,(ii) participants must be technologically capable of connecting (either independently or through household members) with an online videoconferencing platform through an e-mail invitation; and
+NCT05298878,Long COVID,Inclusion,(iii) be able to collaborate with the research assistant to complete the virtual assessment sessions or have a family member available to help.
+NCT05305105,Lyme,Inclusion,"* At least one current PTLD-defining symptom (widespread pain, fatigue, or neurocognitive dysfunction) following completion of standard, recommended antibiotic therapy for treatment of Lyme disease, and that appeared in the first two years following first evidence of Lyme disease."
+NCT05338749,Long COVID,Exclusion,"* Cognitive or psychiatric conditions of a severity that precludes the person's ability to give informed consent for their participation or to attend and cooperate with assessment and training, as judged by the investigators."
+NCT05356936,Long COVID,Inclusion,"* Previous COVID-19 infection as documented by a positive Nucleic Acid Amplification Test (NAAT) PCR test or any licensed SARS-CoV-2 antigen test kit and prolonged, recurrent or newly developed symptoms more than 3 months after the positive test result."
+NCT05356936,Long COVID,Inclusion,* Provides written informed consent and is capable of reading and comprehending the informed consent
+NCT05356936,Long COVID,Inclusion,"* Female subjects who are not of reproductive potential (have reached menopause or undergone hysterectomy, bilateral oophorectomy or tubal ligation) or whose male partner has undergone successful vasectomy with resulting azoospermia or has azoospermia for any other reason, are eligible without requiring the use of contraception. Acceptable documentation of menopause, sterilization, and azoospermia is patient reported history."
+NCT05356936,Long COVID,Inclusion,"* All subjects must not participate in a conception process (e.g. active attempt to become pregnant or to impregnate, sperm donation, in vitro fertilization), and if participating in sexual activity that could lead to pregnancy, the female subject/male partner must use condoms (male or female) in addition to one of the following forms of contraception while on study: either a spermicidal agent, diaphragm, cervical cap, IUD, or hormonal-based contraception."
+NCT05389592,Long COVID,Inclusion,* A score above 10 in the cognitive symptoms domain of the Post-COVID-19 Symptom Assessment Questionnaire;
+NCT05398692,Long COVID,Inclusion,* Able to perform a cardiopulmonary exercise test.
+NCT05398692,Long COVID,Exclusion,* Patients is not able to perform technically acceptable pulmonary function tests and symptom-limited cardiopulmonary cycle ergometry tests.
+NCT05430152,Long COVID,Exclusion,"As regular use of opioid medications is an exclusion criterion, we will do a quality control check with the first 16 participants to test for the presence of opioids in their urine. Any participants with a positive test, will be excluded from the study, and such finding will be discussed at the Trial Steering Committee or DSMB for potential trial modification."
+NCT05467904,Long COVID,Inclusion,"1. Willing and able to read, understand, and sign the informed consent"
+NCT05467904,Long COVID,Inclusion,8. Have a smart phone and internet access to complete online surveys and cognitive testing
+NCT05472090,Long COVID,?,"* The patient has a polymerase chain reaction (PCR) confirmed history of SARS-CoV-2 infection at least 3 months prior to enrollment, based on a documented written positive viral test at the time of active infection."
+NCT05475743,Long COVID,Exclusion,* Cognitive impairment that prevented them from understanding and answering the questionnaires.
+NCT05477199,Long COVID,Exclusion,* Cognitive impairment that prevented them from understanding and answering the questionnaires.
+NCT05481177,Long COVID,Inclusion,"2. Lack of documented history, but evidence of infection from sensitive antibody tests"
+NCT05483829,Long COVID,Exclusion,* Patients without digital literacy or who cannot use the mobile application.
+NCT05492292,Long COVID,Inclusion,* Physically and mentally able to fill out questionnaires;
+NCT05494424,Long COVID,Exclusion,"* ongoing alcohol- or substance abuse, premorbid insult and/or comorbid neurological disease, severe neurocognitive problems interfering with the capacity to participate, sensory disorders biasing cognitive assessment, psychotic disorders, lack of proficiency in Norwegian, and being previously enrolled in a GMT trial."
+NCT05507190,Long COVID,Exclusion,* Inability to ambulate independently without supervision
+NCT05507190,Long COVID,Exclusion,* Inability to complete basic tasks on a smart phone or tablet
+NCT05530317,Long COVID,Inclusion,"2. Previously documented SARS-CoV-2 RNA positivity from an oral or nasal swab, as measured by a nucleic acid amplification test, documented positive antigen testing, or positive nucleocapsid antibody. Documentation of the positive test is required."
+NCT05543590,Long COVID,Exclusion,* Unable to perform a cycle ergometer stress test
+NCT05566379,Long COVID,Inclusion,* Ability to comprehend English and complete assessments and patient-reported surveys
+NCT05566379,Long COVID,Exclusion,* Inability to participate in the virtual intervention or complete outcomes surveys
+NCT05581277,Long COVID,Inclusion,"* SARS CoV 2 infection documented by PCR, Ag test or serology"
+NCT05589272,Long COVID,Inclusion,* Ability to participate in four weekly 40' training sessions over four weeks and participate in two assessments
+NCT05595369,Long COVID,Inclusion,"5. Willing and able to provide informed consent, complete the surveys, clinical assessments, and return for all of the necessary follow-up visits"
+NCT05618587,Long COVID,?,1. Documented or self-reported positive test for COVID-19 ≥4 weeks prior to enrollment.
+NCT05629897,Long COVID,Inclusion,2. Read and write.
+NCT05629897,Long COVID,Inclusion,"5. The patient does not present cognitive dysfunction to a degree equal to or greater than 1.5 SD assessed in the psychology consultation by means of the following instruments: RAVLT Rey Auditory Verbal Learning Test (Schmidt, 1996). Subtests of the Number Key, Symbol Search and Digit Span of the Scale for Measuring Adult and Adolescent Intelligence (WAIS III) (Wechsler, 1999). TMT Stroke Test (Reitan \& Wolfson, 1993). Verbal fluency tests (Benton et al., 1989). In case of scores above 1.5 SD below the normative mean, they will be excluded from the study and referred for treatment to the Brai"
+NCT05631171,Long COVID,Inclusion,* Agree to participate in the study and sign the informed consent form
+NCT05631171,Long COVID,Exclusion,* Patients who are not technologically literate or unable to use the mobile application.
+NCT05633407,Long COVID,Inclusion,"1. History of COVID-19 based on a previous positive test result from either laboratory-confirmed COVID-19 test (eg, a PCR test) or non-laboratory-confirmed COVID-19 test (eg, rapid antigen test); this positive result may be either documented or patient-reported"
+NCT05638633,Long COVID,Inclusion,2. history of SARS-CoV-2 infection at least 12 weeks ago (the infection must be documented by either a positive PCR or antibody-Test or be confirmed by the patient's GP)
+NCT05648123,Long COVID,Inclusion,"* Patients can communicate and are willing to be interviewed, fill out questionnaires and psychotherapy."
+NCT05648695,ME/CFS,Inclusion,* Able to complete the study questionnaires.
+NCT05658536,Long COVID,Inclusion,"4. Able to read, speak, and understand English"
+NCT05664711,ME/CFS,Inclusion,"* Ability to read, write and speak English language"
+NCT05668039,Long COVID,Exclusion,* Pregnancy or women of childbearing age who do not have a negative pregnancy test
+NCT05668091,Long COVID,Inclusion,* English fluency adequate for communication and able to self-complete the patient-reported outcomes instruments.
+NCT05668091,Long COVID,Inclusion,* Prior SARS-CoV-2 infection is required. Documented confirmation of previous COVID-19 infection from either a documented positive PCR test and/or medical records from a healthcare provider (HCP) that coincides with the diagnosis of long-COVID from a healthcare provider.
+NCT05668091,Long COVID,Inclusion,"* Baseline ""fair"" or worse general health status and ""good"" or better before the index infection and no obvious other reason for the depressed general health status. This is determined from a single-item general health question on the pre-randomization surveys and comorbidity questions."
+NCT05668091,Long COVID,Inclusion,"• Have connected health records and completed baseline surveys so assessments can be made before randomization of eligibility for the trial. Documentation in the subject's medical record of a physical examination, including vital signs measurement, by a HCP performed after the onset of post-COVID symptoms or within 3 months prior to randomization, whichever is more recent, is required."
+NCT05668091,Long COVID,Inclusion,"• Willing and able to provide informed consent, complete the surveys, clinical assessments, and biospecimen collections. The study does not have sites and participants will not need to travel for any study visits."
+NCT05669261,Long COVID,Inclusion,3. Documentation of a positive COVID-19 polymerase chain reaction (PCR) test or strong history of SARS-CoV-2 exposure with positive supportive serology
+NCT05669261,Long COVID,Exclusion,13. Pulse oxygenation readings \<95% on room air during screening exam
+NCT05675995,Long COVID,Inclusion,3. Willing and able to access the internet to complete questionnaires
+NCT05675995,Long COVID,Exclusion,3. Any other condition that makes it difficult for the individual to complete questionnaires or attend the qigong sessions.
+NCT05676008,Long COVID,Inclusion,* Able to participate in online zoom sessions and complete online surveys for 3 months
+NCT05676047,Long COVID,Exclusion,"* A score of less than 20 on the Montreal Cognitive Assessment (MoCA), which indicates a risk for dementia."
+NCT05676047,Long COVID,Exclusion,"* Cannot identify at least 3 problems on the Common Cognitive Complaints after Concussion Questionnaire (C4), as there would be insufficient areas for intervention."
+NCT05697042,Long COVID,Inclusion,* complete the Exercise Assessment and Screening for You (EASY) tool; potential participants will receive instructions about safe physical activity and/or to obtain physician approval prior to enrollment.
+NCT05697042,Long COVID,Exclusion,* cognitive impairment limiting participation in decision making
+NCT05705193,Long COVID,Inclusion,* evidence of subjective cognitive impairment with a Functional Assessment of Cancer Therapy - Cognitive Function (FACT-Cog) Perceived Cognitive Impairment (PCI) Subscale Score of ≤ 40 and/or endorsing any item on the FACT-Cog PCI Subscale as occurring nearly every day or several times a day
+NCT05705193,Long COVID,Exclusion,"* history of neurological disorder or other medical condition with potential to impair cognitive functioning or interfere with study participation (e.g., epilepsy, stroke, dementia, head trauma followed by persistent neurological deficits or known structural brain abnormalities)"
+NCT05731570,Long COVID,Exclusion,"8. Participants will not be eligible for Workstream 2 if they do not exhibit significant impairment on baseline cognitive assessments, as they will not gain from cognitive rehabilitation."
+NCT05741112,Long COVID,Inclusion,* Agrees to complete at least 75% of the study surveys.
+NCT05747534,Long COVID,Inclusion,"* History of SARS-CoV-2 infection, documented by positive PCR and/or antigen test"
+NCT05760092,Long COVID,Exclusion,* Serious cognitive or psychiatric disorders that that do not allow the understanding of the study;
+NCT05764538,Long COVID,Inclusion,* have sufficient education to communicate effectively and are capable of completing the assessments of the study
+NCT05770193,Long COVID,Inclusion,8. Able to read and write.
+NCT05776251,Lyme,Inclusion,* Able to read and understand English to be able to provide informed consent.
+NCT05808400,Long COVID,Inclusion,* Trial participants voluntarily participate in this study and sign an informed consent form.
+NCT05817032,Long COVID,Inclusion,* Willing to participate in the research and sign the consent form
+NCT05840237,Long COVID,Inclusion,"* Provision of signed and dated informed consent form. Male or female, 18 to 65 years of age. Able to read, understand and voluntarily sign the informed consent form."
+NCT05848401,Long COVID,Inclusion,* able to provide documentation of a COVID-19 test older than 30 days.
+NCT05855356,Long COVID,Exclusion,* Serious mental/ cognitive impairment that will not allow systematic participation
+NCT05858515,Long COVID,Exclusion,"21. Severe cognitive, physical, or psychological disability that would prevent participation in the study"
+NCT05874037,Long COVID,Exclusion,"8. Taking phenytoin (rationale: fluvoxamine inhibits its metabolism), clopidogrel (rationale: fluvoxamine inhibits its metabolism from pro-drug to active drug which raises risk of cardiovascular events), and St John's wort (rationale: fluvoxamine + St John's wort are considered contraindicated because of the risk of serotonin syndrome)"
+NCT05880108,Long COVID,Exclusion,"1. Neurologic, musculoskeletal, or other condition that limits subject's ability to complete study physical assessments"
+NCT05890508,Long COVID,Inclusion,"* willing and able to consent, complete all assessment and study procedures."
+NCT05894629,Long COVID,Inclusion,* Agree to participate in the study and sign the informed consent form.
+NCT05894629,Long COVID,Exclusion,"* Cognitive neurological impairment that prevents understanding of PNE contents (in case of doubt, assessment with Minimental state examination)."
+NCT05911009,Long COVID,Inclusion,"6. The participant provides a documented positive SARS-CoV-2 test result (reverse transcriptase \[RT\]-PCR or rapid antigen test) at Screening. For participants with long COVID symptoms who cannot provide certified evidence, a positive antibody test for nucleocapsid protein IgG must demonstrate a history of SARS CoV 2 infection; this test can be performed as part of the Screening procedure. The participant reports persistence or new onset of symptoms after a SARS-CoV-2 infection, with these symptoms lasting for at least 2 consecutive months (being persistent, recurrent, or of varying severity "
+NCT05911009,Long COVID,Inclusion,"10. Participant is not on any permanent medication(s) to treat chronic diseases that existed prior to COVID 19 infection. Exceptions are clinically stable conditions, which do not affect the study assessments and may be allowed as judged by the Investigator after discussion with the medical monitor. Clinically unstable is defined as a diagnosis or condition requiring changes in disease management within 2 months prior to start of Screening and includes ongoing workup of an undiagnosed illness that could lead to a new diagnosis or condition. Concomitant treatment may be permitted, if"
+NCT05911009,Long COVID,Inclusion,"* A treatment does not affect any of the study assessments, in particular by (e.g.,) causing fatigue or by impairing concentration ability."
+NCT05911009,Long COVID,Exclusion,"2. Any history or presence of gastrointestinal, endocrinologic (Type 1 diabetes,), cardiovascular, haematologic, hepatic, immunologic, metabolic (specifically gout), urologic, pulmonary (asthma), neurologic, dermatologic, renal and/or other major disease , as judged by the Investigator before SARS-CoV-2 infection. Other clinically stable conditions, which do not affect the study assessments may be allowed as judged by the Investigator after discussion with the medical monitor."
+NCT05911906,Long COVID,Inclusion,"* Willing and able to provide informed consent, complete the surveys, and complete all planned clinical assessments, and return for scheduled study visits."
+NCT05926505,Long COVID,Inclusion,6. Symptoms compatible with PACS (defined as at least one positive answer to the questionnaire for restriction of daily activities) lasting for more than 2 months
+NCT05931497,Long COVID,Exclusion,13. Unsafe cardiac status as defined by abnormal ECG reading at screening visit or as determined by study doctor or subject's physician
+NCT05946512,Long COVID,Inclusion,6. Sufficient knowledge of German language for interaction during Yoga and completion of questionnaires.
+NCT05946512,Long COVID,Inclusion,7. Sufficient knowledge of German language for interaction during Yoga and completion of questionnaires
+NCT05946512,Long COVID,Inclusion,7. Sufficient knowledge of German language for interaction during Yoga and completion of questionnaires.
+NCT05946512,Long COVID,Inclusion,7. Sufficient knowledge of German language for interaction during Yoga and completion of questionnaires.
+NCT05946551,Long COVID,Inclusion,3. Confirmation of negative urine or serum human chorionic gonadotropin (HCG) (pregnancy) test in women of childbearing potential
+NCT05954325,Long COVID,Inclusion,"8. Patients who in the investigator's opinion might not be suitable for study (difficult peripheral venous access, not able to complete questionnaires e.g. due to language problems)"
+NCT05965752,Long COVID,Inclusion,"6. Willing and able to provide informed consent, complete the intervention, complete the intervention assessments, and return for all of the necessary follow-up visits"
+NCT05965752,Long COVID,Exclusion,"7. Insufficient visual, auditory, and motor function to participate in intervention and assessments"
+NCT05965752,Long COVID,Exclusion,1. The site investigator has the discretion to determine whether a participant is too cognitively impaired to participate and should instead be referred for clinical evaluation.
+NCT05973136,Long COVID,Inclusion,"* Agreeing to perform a pulmonary function test, an exercise stress test, and an ergospirometric exercise test (adequate understanding of steps and procedures);"
+NCT05981872,Long COVID,Exclusion,3. Illiterate patients.
+NCT05999435,Long COVID,Inclusion,"5. Subjects deemed capable of adequate compliance including attending scheduled follow-up calls/visits for the duration of the study, have internet access and able to read and answer questionnaires on electronic Patient Reported Outcomes platform (ePRO) or paper;"
+NCT06013072,Long COVID,Inclusion,* Covid-19 positive test within last 3 months (as documented byvalid PCR or antigentest
+NCT06042777,Long COVID,Inclusion,* Fulfill at least one of the following conditions: (a) With at least mild cognitive impairment as assessed with Montreal Cognitive Assessment 5-minute to be conducted by the project team; (b) Self-report of at least one cognitive symptom persisting for 12 weeks or longer after clinical recovery of SARS-CoV-2 infection according to Woods Mental Fatigue Inventory.
+NCT06054438,Long COVID,Exclusion,1. Inability to read and/or write Chinese or English;
+NCT06055244,Long COVID,Inclusion,"4. Cognitive symptoms will be formally assessed at a pre-enrollment visit using the PROMIS Cognitive Function Questionnaire (CGQ) and the PROMIS Cognitive Abilities subset (CAS), which are validated patient-reported measures of subjective cognitive functioning. Potential participants must have a cumulative score less than 60 (indicating at least mild subjective cognitive dysfunction) to be eligible."
+NCT06055270,Long COVID,Inclusion,"3. Ability to read, write, and understand English"
+NCT06085911,Long COVID,Exclusion,* Patients who are unable to complete surveys in Norwegian
+NCT06086379,Long COVID,Exclusion,* Auditory or visual impairments that would prevent the ability to participate in assessment procedures
+NCT06086379,Long COVID,Exclusion,* Invalid performance on one or more embedded performance validity tests (PVTs)
+NCT06091280,Long COVID,Inclusion,* Able to walk independently
+NCT06091280,Long COVID,Exclusion,* Individuals who are wheelchair bound or who cannot walk independently.
+NCT06095258,Long COVID,Exclusion,"* People with mild cognitive impairment, that is, those whose age/education matching percentile in the score of the Hong Kong version of Montreal Cognitive Assessment (HK-MoCA) is lower than 16; or those who cannot truthfully fill out the questionnaire due to mental and psychological factors;"
+NCT06136871,Long COVID,Inclusion,* self-reported cognitive symptoms persisting for at least 6 weeks following COVID-19 infection (Cognitive Failures Questionnaire (CFQ) score \>43)
+NCT06136871,Long COVID,Exclusion,* dementia symptoms as indicated by a score of \<23 on the Montreal Cognitive Assessment (MoCA)
+NCT06137716,Long COVID,Inclusion,* Patients who would complete a rehabilitation program and a series of patient reported outcome questionnaires and a follow up evaluation
+NCT06142240,Long COVID,Inclusion,* Agree to participate and sign the informed consent form.
+NCT06142253,Long COVID,Exclusion,* Inability to participate in an exercise stress test
+NCT06142253,Long COVID,Exclusion,"* Inability to read, verbalize understanding and voluntarily sign the Informed Consent"
+NCT06147050,Long COVID,Inclusion,* Able to complete the questionnaires
+NCT06156176,Long COVID,Inclusion,* Documented history of SARS-CoV-2 infection (positive PCR/antigen test during acute illness or clinical diagnosis by physician during or after the acute illness)
+NCT06159283,Long COVID,Inclusion,3. Both symptoms and signs indicative of active inflammation must be present. This status corresponds to the Modified WHO clinical progression scale of ≥ 4.
+NCT06165978,Long COVID,Exclusion,"* Presenting significant signs of cognitive decline, cardiovascular, neurological, and/or musculoskeletal disease that could hinder the performance of assessment tests and thus limit participation or pose a risk to their health."
+NCT06165978,Long COVID,Exclusion,* Psycho-physical inability to complete assessment tests and questionnaires.
+NCT06171152,Long COVID,Inclusion,"* The effects of liraglutide on the developing human fetus are unknown. For this reason, women of child-bearing potential must agree to use adequate contraception (hormonal or barrier method of birth control; abstinence) prior to study entry and for the duration of study participation. Should a woman become pregnant or suspect she is pregnant while she is participating in this study, she should inform her treating physician immediately. Men treated or enrolled on this protocol must also agree to use adequate contraception prior to the study, for the duration of study participation, and 8 weeks"
+NCT06172803,Long COVID,Exclusion,* Inability to ambulate independently and safely without a walking aide
+NCT06208696,Long COVID,Exclusion,1. Any clinical or cognitive impairment that limits the participant's ability to decide to participate in the study or complete the interviews;
+NCT06211062,ME/CFS,Inclusion,* agrees to participate in online surveys and follow-up visits.
+NCT06211686,Long COVID,Inclusion,"* Able to read, write and communicate Thai langue"
+NCT06211686,Long COVID,Exclusion,"* Unable to read, write and communicate Thai langue"
+NCT06214455,Long COVID,Inclusion,* Be able to read and to communicate in English
+NCT06227273,ME/CFS,Inclusion,\- Patients aged 18-65 of both sexes; considered physically capable and willing to perform the study tasks.
+NCT06231238,Long COVID,Inclusion,6. Ability to read and write English
+NCT06253806,Long COVID,Inclusion,"3. Ability to read, write, and understand English"
+NCT06255600,Long COVID,Inclusion,* Able to respond to commands and grant consent to participate in the research through the informed consent form;
+NCT06305806,Long COVID,Inclusion,1\. Abnormal active standing test defined as presence of orthostatic tachycardia and experiencing orthostatic symptoms. Orthostatic tachycardia defined as: Increase of 30 beats per minute (bpm) or more in HR within 10 minutes upon standing without orthostatic hypotension (decline of ≥ 20 mmHg of systolic or ≥ 10 mmHg of diastolic blood pressure after 3 minutes of standing) OR History of documented increase of 30 bpm or more from an active stand test or tilt table test without orthostatic hypotension in the past 1 year AND standing HR above 100 bpm at the Screening/Baseline visit active stand t
+NCT06316843,Long COVID,Inclusion,"1. Willing and able to read, understand, and sign the informed consent."
+NCT06316843,Long COVID,Inclusion,3. Must have smartphone with internet access to complete surveys online.
+NCT06316843,Long COVID,Inclusion,"5\. Women of child-bearing potential must have a negative serum pregnancy test at screening and agree to on-site urine pregnancy testing at all subsequent study visits. Women confirmed to be of non-childbearing potential do not require pregnancy testing. Pregnancy tests will not be required for remote visits. To be considered of non-child-bearing potential, the patient must be:"
+NCT06330376,Long COVID,Exclusion,* unable to read
+NCT06379737,Long COVID,?,"The inclusion criteria for the study included the following requirements: age between 18 and 75 years; a previous COVID-19 infection occurring between 6 and 18 months before our initial assessment; negative results in tests for the nucleic acid of the SARS-CoV-2 virus conducted on respiratory samples, such as oropharyngeal swabs; body temperature ≤ 37°C; presence of reduced cardio-respiratory capacity and/or motor deficits caused by the SARS-CoV-2 virus infection; manifestation of possible cognitive symptoms that could not be attributed to other conditions; no participation in cycles of therma"
+NCT06391489,Long COVID,Inclusion,"* Literate, English-speaking with grade 12 or equivalent in education"
+NCT06391489,Long COVID,Exclusion,* Cognitive dysfunction that precludes participation in giving informed consent
+NCT06391489,Long COVID,Exclusion,* Significant visual impairment precluding reading or writing
+NCT06392815,Lyme,Inclusion,* Must be able to read and understand the patient information and to give informed consent -
+NCT06404047,Long COVID,Inclusion,"4. Willing, able, and agree to provide informed consent, complete questionnaires and outcome assessments, and participate in the study, including assigned intervention or control and study visits whether remote, hybrid, or in-person."
+NCT06404086,Long COVID,Inclusion,"5. Willing and able to provide informed consent, complete the surveys and clinical assessments, and return for all of the necessary follow-up visits"
+NCT06419712,Long COVID,Inclusion,* Ability to Perform Required Tests: Participants must be physically able to undergo spirometry and other functional tests as required by the study protocol.
+NCT06419712,Long COVID,Exclusion,* Reading and Writing Difficulties: Patients who have difficulties in reading and/or writing that would impede their understanding of the study requirements or communication with study staff.
+NCT06419712,Long COVID,Exclusion,* Inability to Perform Physical Tests: Patients unable to perform functional walk and spirometry tests.
+NCT06492577,Long COVID,Inclusion,* Confirmed diagnosis of COVID-19 through documented positive PCR or antibody tests.
+NCT06503874,Long COVID,Inclusion,* Able to consent independently.
+NCT06511050,Lyme,Inclusion,* 2A. Chronic Multisystem Symptoms attributed to Lyme disease (insufficient to meet Group 1) and not better explained by another diagnosis and patient has evidence of positive lab results on a Class 1 lab test (or 4 of 10 bands for IgG Western blot (WB)) (MOA: self-report with lab documentation Class 1 lab test confirmation (excluding IgM WB) Highly suggestive IgG WB (4 of 10 bands) OR
+NCT06511063,Long COVID,Inclusion,* Baseline EQ-VAS ≤70; EQ-VAS before the index infection ≥80 (this information is collected before randomization as part of the baseline survey).
+NCT06534164,Long COVID,?,* community dwelling able to walk 500-m independently or with a stick
+NCT06534164,Long COVID,?,* Montreal Cognitive Assessment (MoCA) score n \>/=23
+NCT06534164,Long COVID,?,* Montreal Cognitive Assessment (MoCA) score n \>/=23
+NCT06534164,Long COVID,?,* Montreal Cognitive Assessment (MoCA) score n \>/=23
+NCT06534164,Long COVID,Exclusion,* Unable to walk independently (even with use of a walking stick)
+NCT06570239,Long COVID,Inclusion,"* Patients with a history of symptomatic Covid-19 infection documented by RTPCR, antigenic test, positive serology in a patient not previously vaccinated or other virological diagnostic test validated at the patient's inclusion date,"
+NCT06597682,Long COVID,Inclusion,"* 5\. Willing and able to provide informed consent, complete surveys, clinical assessments, and all necessary follow-up visits;"
+NCT06597682,Long COVID,Exclusion,* 10\. Deemed ineligible to participate in this study by the investigator's assessment.
+NCT06601920,Long COVID,Exclusion,"* Situations where participants are unable to cooperate (e.g., inability to participate after random assignment or refusal to sign the informed consent form)."
+NCT06614309,Long COVID,Exclusion,* Females of childbearing potential will complete a urine pregnancy test at their baseline visit to rule out pregnancy
+NCT06631287,Long COVID,Inclusion,"3. Documented SARS-CoV-2 infection 6 or more months prior to screening, confirmed with acceptable documentation that includes (at minimum) their name, the date the test was taken (must be after January 2020), and details specifying that the positive test was for SARS-CoV-2 infection."
+NCT06631287,Long COVID,Exclusion,"3. Severe cognitive, physical, or psychological disability preventing participation in the study, as determined by the investigator."
+NCT06633666,Long COVID,Inclusion,"* willing and able to consent, and complete all assessment and study procedures"
+NCT06633666,Long COVID,Exclusion,"* patients who were unable to complete the assessment during screening due to severe mental, cognitive, or emotional impairment"
+NCT06679218,Long COVID,Exclusion,* Cognitive impairment that prevented them from understanding and answering the questionnaires.
+NCT06689345,Long COVID,Exclusion,* those who are unable to answer the evaluation questionnaires;
+NCT06726772,Long COVID,Exclusion,* Insufficient language skills for completing the questionnaires in German
+NCT06739668,Long COVID,Inclusion,* SARS CoV-2 infection as documented by laboratory nucleic acid amplification test or antibody test ≥ 6 months from screening or signed attestation of positive test result
+NCT06739720,ME/CFS,Inclusion,* Able to complete the online validated fatigue surveys.
+NCT06840873,Long COVID,Inclusion,* able to perform activities independently without assistance
+NCT06847191,Long COVID,Inclusion,"1. Current symptoms of at least fatigue and neurocognitive impairment that began or worsened after an index SARS-CoV-2 infection that occurred at least 3 months prior to screening. Index SARS-CoV-2 infection is defined as either: 1) an episode of COVID-19 with a positive nucleic acid or antigen test during acute illness, as documented in the medical record, or 2) a documented clinical diagnosis of COVID-19, which can be based on a patient-reported positive test for COVID-19. Note that a documented diagnosis of Long COVID is not required for inclusion."
+NCT06847191,Long COVID,Inclusion,"5. If taking medications for glycemic control at the time of Screening, must be stable on the current dosage and form for ≥ 3 months prior to randomization and expected to remain stable throughout participation in the study."
+NCT06847191,Long COVID,Inclusion,"6. Willing and able to provide voluntary written informed consent, complete the surveys, clinical assessments, and participate in the virtual follow-up visit at the end of the 4-week follow-up period (the End of Study visit)."
+NCT06847191,Long COVID,Inclusion,8. Females taking hormone replacement therapy (HRT) must have maintained a stable regimen for at least 6 months prior to randomization and agree to continue the regimen until completing the final safety assessment in Week 16.
+NCT06847191,Long COVID,Exclusion,"5. In the opinion of the investigator any physical, cognitive (for example intellectual disability or pre-dementia), or language impairments sufficient to adversely affect data derived from cognitive assessments."
+NCT06847191,Long COVID,Exclusion,"6. Diagnosed reading disability or dyslexia, or clinically significant learning disorder by history."
+NCT06847191,Long COVID,Exclusion,"24. Participant is unwilling to not begin, resume, or increase the dose of any form of cognitive training or cognitive-enhancing supplements until the end of the active intervention phase of the trial. Cognitive training is any non-pharmacological intervention that participants started intending to enhance their cognition. A cognitive-enhancing supplement is any non-prescription compound being taken by participants with the goal of enhancing their cognition."
+NCT06871293,Long COVID,Inclusion,\- Ability to read and attend functional and cognitive rehabilitation sessions or to receive the with evidence-based informational messages.
+NCT06871293,Long COVID,Exclusion,* Neuropsychiatric or cognitive limitations that limit understanding or following commands and performing attention exercises.
+NCT06876948,Long COVID,Exclusion,* Poor knowledge of the Italian language or other limitation of verbal communication that compromises the subject's ability to perform neuropsychological tests
+NCT06915324,Lyme,Exclusion,"* Currently taking opiate-based medications, dissociative drugs (prescribed or illicit), or other medication considered likely to interfere with treatment outcome at the discretion of the investigator. The use of a stable dose of benzodiazepines, anticholinergic agents and non-narcotic pain medications is permitted. The use of an occasional dose of these medications is also permitted, but not within 48 hours of neurocognitive study assessments."
+NCT06928272,Long COVID,Inclusion,"These five symptoms or symptom clusters were selected based on unpublished data from the National Institutes for Health and Care Research (NIHR, United Kingdom) and their alignment with five validated SBQ scales. The selection was driven by their prevalence and their significant impact on quality of life as reported in symptom assessments."
+NCT06933017,Long COVID,Exclusion,* Being unable to perform a cycle ergometer test as decided upon by the medical study team members
+NCT06952127,Long COVID,Inclusion,* being able to walk independently
+NCT06952413,ME/CFS,Exclusion,"5. Patients who are pregnant, lactating, or have a positive pregnancy test (serum human chorionic gonadotropin test) at the time of enrollment"
+NCT06960928,Long COVID,Inclusion,* Baseline EQ-VAS ≤70; EQ-VAS before the index infection ≥80 (this information is collected before randomization as part of the baseline survey)
+NCT06974084,Long COVID,Inclusion,"3. One or more new onset symptoms that persisted for greater than 6 months after the diagnosis of acute COVID-19 infection. These symptoms include: cognitive impairment (brain fog), migraines, post-exertional malaise (PEM), myalgias, arthralgias, severe fatigue, tachyarrhythmias, postural orthostatic tachycardia syndrome (POTS), and shortness of breath. The previous COVID-19 infection should be documented in the form of a positive PCR laboratory test and/or medical records from a healthcare provider. The Long-COVID diagnosis should be documented in the medical records by a healthcare provider."
+NCT06974084,Long COVID,Inclusion,11. Participant is able to read and understand English.
+NCT06978582,ME/CFS,Exclusion,"* Inability to use basic software required for participation in the study (e.g., Microsoft Teams, completing a Google Forms questionnaire)."
+NCT07005921,Long COVID,?,"The inclusion criteria were: 1) Present a history of positive diagnosis of COVID, 2) Present post-COVID-19 syndrome, as defined by the United Kingdom's National Institute for Health and Care Excellence (NICE), 3) Present a score equal or lower than 26 on the Montreal Cognitive Assessment (MoCA), 4) Be over 18 years old and under 60 years old, 5) Not use psychoactive substances, such as methylphenidate, benzodiazepines and hypnotics, 6) Not have a history of neurological and/or psychiatric diseases prior to or subsequent COVID-19, 7) Authorize participation in the study through the informed con"
+NCT07051954,Long COVID,Inclusion,* Literate and able to understand study procedures.
+NCT07076862,Long COVID,Inclusion,5. Previous diagnosis of SARS-CoV-2 infection as defined by a prior positive SARS-CoV-2 nucleic acid-based diagnostic test performed in a clinical laboratory on one or more nasopharyngeal or respiratory secretion samples or from an FDA-approved rapid antigen test at home. Documentation of the positive test will be requested but not required; if not available the participant will be asked to attest to the presence of a positive test.
+NCT07079787,Long COVID,?,* community dwelling able to walk 500-m independently or with a stick
+NCT07079787,Long COVID,?,* Montreal Cognitive Assessment (MoCA) score n \>/=23
+NCT07079787,Long COVID,?,* Montreal Cognitive Assessment (MoCA) score n \>/=23
+NCT07079787,Long COVID,?,* Montreal Cognitive Assessment (MoCA) score n \>/=23
+NCT07079787,Long COVID,Exclusion,* Unable to walk independently (even with use of a walking stick)
+NCT07108036,Long COVID,Inclusion,"2. A WOCBP must have a negative urine pregnancy test within 24 hours prior to all doses of study intervention. If a urine pregnancy test cannot be confirmed as negative (eg, an ambiguous result), a serum pregnancy test must be negative."
+NCT07123727,Long COVID,Inclusion,"2. A WOCBP must have a negative urine pregnancy test within 24 hours prior to all doses of study intervention. If a urine pregnancy test cannot be confirmed as negative (eg, an ambiguous result), a serum pregnancy test must be negative."
+NCT07128082,Long COVID,Inclusion,"* 18 years of age or older Living in the United States Able to read and understand English or Spanish Willing and able to participate in study interventions and activities, including;"
+NCT07128082,Long COVID,Inclusion,Complete the Fatigue Severity Scale with a minimum score of 36
+NCT07216040,Long COVID,Exclusion,"* Cognitive or physical impairments prevent participation in group sessions or completion of surveys, without available accommodations."
+NCT07242573,ME/CFS,Exclusion,* Inability to communicate in Polish sufficiently to complete questionnaires or follow instructions
+NCT07254377,Long COVID,Inclusion,* For stroke outcomes: patients must be able to walk independently for at least 6 minutes without resting.
+NCT07254377,Long COVID,Inclusion,* For MS: diagnosis according to the 2017 revised McDonald criteria; relapsing-remitting or secondary progressive forms; age 25-65 years; Expanded Disability Status Scale score between 2.5 and 6.0.
+NCT07254377,Long COVID,Exclusion,* Inability to walk independently
+NCT07285707,Long COVID,Inclusion,• Confirmed and documented COVID-19 illness (confirmed by healthcare provider or test; acceptable documentation includes but is not limited to a doctor's note or a photo of test result)
+NCT07285707,Long COVID,Inclusion,"* Ability to read and understand English o Informed consent will be in the English language. Inability to read and understand English will interfere with provision of informed consent. Moreover, compliance is a potential issue with herbal supplementation. Recruiting patients who are able to read and understand English instructions for supplement intake will help to improve compliance with the protocol."
+NCT07312357,Long COVID,Inclusion,Ability to participate in the intervention and assessments according to the study protocol.
+NCT07355751,Long COVID,Inclusion,* Voluntary to participate in the study and signing the informed consent form.
+NCT07357688,ME/CFS,Inclusion,* Voluntary to participate in the study and signing the informed consent form.
+NCT07359482,Long COVID,Inclusion,* Command of Dutch or English language to complete questionnaires
+NCT07374562,Long COVID,Inclusion,* Able to read and understand French.
+NCT07468604,Long COVID,Inclusion,"3. Ability to read, write, and understand English"
+NCT07491315,ME/CFS,Inclusion,* Ability to use a computer or digital device required to complete online questionnaires.
+NCT07523113,ME/CFS,Inclusion,* adequate sight and hearing to complete the UFOV test
+NCT07553897,Long COVID,Inclusion,* Able to ambulate independently
+NCT07567274,Long COVID,Inclusion,Able to complete telemedicine visits and electronic questionnaires in English and to attend a baseline in-person otolaryngology (ENT) evaluation.
+NCT07567274,Long COVID,Exclusion,"Uncontrolled or severe psychiatric illness (for example, active psychosis, acute suicidality) that, in the opinion of the investigator, would interfere with participation or completion of questionnaires."
+NCT07621068,ME/CFS,Inclusion,"* Subject willing and able to read, understand and sign an informed consent"
+NCT07621588,Long COVID,Inclusion,* Ability to participate in the assigned intervention and assessment procedures.
+NCT07621588,Long COVID,Exclusion,* Incomplete or incorrectly completed questionnaires.
+NCT07627815,Long COVID,Inclusion,10. Willing to complete the patient self-administered questionnaires and diaries.
+NCT07694232,Long COVID,Exclusion,* Inability to complete online forms and receive zoom calls
+NCT07709234,Long COVID,Inclusion,* Stable clinical condition allowing participation in the intervention and assessment procedures.
+NCT07711444,Long COVID,Inclusion,"* Confirmed SARS-CoV-2 infection by PCR, documented positive test, or clinician diagnosis"
+NCT07713147,Long COVID,Inclusion,"* Able to understand and complete the checklist, with adequate cognitive ability and no impairment that would interfere with participation."
+NCT07714889,Long COVID,Inclusion,8. Able to read and speak English fluently.
+NCT07722000,Long COVID,Exclusion,"* Patients with pre-existing neurological disorders that could affect cognitive function or fatigue assessment, including dementia, Alzheimer's disease, Parkinson's disease, multiple sclerosis, epilepsy, or prior cerebrovascular stroke, patients with diagnosed psychiatric disorders such as major depressive disorder, bipolar disorder, schizophrenia, or anxiety disorders requiring ongoing pharmacological treatment."
+NCT07726082,Long COVID,Exclusion,* Have insufficient proficiency in German to complete study-related questionnaires
+NCT07726082,Long COVID,Exclusion,* Lack the cognitive capacity to understand study procedures (e.g. due to dementia)
+NCT07726082,Long COVID,Exclusion,"* Are deemed incompatible with group participation during the preparation phase, based on a team assessment. Reasons for exclusion based on group incompatibility include:"
+NCT07753122,ME/CFS,Inclusion,* considered physically capable and willing to perform the study tasks
+NCT07874217,Long COVID,Inclusion,"The relatively small group size is appropriate for a pilot feasibility study, where the primary aim is to assess recruitment, retention, tolerability of the intervention, and the practicality of completing the proposed outcome measures."
+NCT07916259,Long COVID,Inclusion,\*Participants still may enroll if they decline genetic testing or if they are unable or unwilling to complete blood draw(s) for biomarkers. An initial blood draw for baseline clinical laboratory assessments is required to be completed prior to randomization.
+NCT07930637,Long COVID,Inclusion,* Show signs of cognitive impairment in study assessments.
+NCT07930637,Long COVID,Inclusion,* Be willing to complete study assessments.
+NCT07947901,Long COVID,Inclusion,1. Participants still may enroll if they are unable or unwilling to complete blood draw(s) for biomarkers. An initial blood draw for screening clinical laboratory assessments is required to be completed prior to randomization.
+NCT07958028,Long COVID,Inclusion,\*Some assessments may require parent or legal guardian completion. 10.Agrees to utilize electronic data capture for the e-Memory Aid and electronic Patient-Reported Outcome (PROs).
+NCT07958028,Long COVID,Exclusion,"* Score \>/= 8i on the self-administered full AUDIT i. Adults aged \>/=18 years, an alcohol use screen will be conducted using the AUDIT-C. Participants with an AUDIT-C score \>/=3 (females) or \>/=4 (males) will complete the full AUDIT. A score \>/=8 on the full AUDIT assessment (regardless of sex) constitutes a positive alcohol use screen."

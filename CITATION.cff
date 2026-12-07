@@ -16,8 +16,8 @@ authors:
 repository-code: "https://github.com/DBbun/what-if-eligibility-and-cost"
 url: "https://github.com/DBbun/what-if-eligibility-and-cost"
 license: CC-BY-4.0
-version: "1.0.0"
-date-released: "2026-12-06"
+version: "1.0.1"
+date-released: "2026-12-07"
 keywords:
   - disability
   - eligibility criteria
@@ -32,5 +32,6 @@ abstract: >-
   checks before finalizing eligibility rules, a dry run of the checks on three
   registered Long COVID trials, checked facts for five what-if tools built from
   published papers, a method note, a check of the eligibility rules of 610 registered
-  Long COVID, ME/CFS and Lyme trials with a blind check of 40 coded rules, and a
+  Long COVID, ME/CFS and Lyme trials with blind checks of 40 device and diagnosis
+  rules and 20 questionnaire and reading rules, and a
   what-if for the cost of one research visit to the participant.

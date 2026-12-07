@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1 (2026-12-07)
+
+- Guide: a three-line plain-language summary ("In short") at the top, after readers with brain fog found the guide hard to follow.
+- Guide check 6: questionnaires and reading. 39 of the 610 trials require the participant to be able to complete the questionnaires or assessments, and only 2 allow help; 19 more require reading. The check asks teams to offer reading aloud, a helper, audio, large print, shorter sessions or a validated proxy version.
+- Registry check: the questionnaire and reading rules (`registry-check/SELF_COMPLETE_RULES.md`), with code, every matched rule line and its code, and a blind check of 20 coded rules (16 agreed; one correction applied: `SELFCOMPLETE_CHECK_RESULTS.md`).
+- Guide layout: slightly smaller margins and text so it stays on two pages. Passes PAC 2026 (PDF/UA, WCAG and Quality).
+
 ## 1.0.0 (2026-12-06)
 
 - File names no longer carry "DRAFT"; documents marked version 1.0, open for comment. The pilot report is now `registry-check/Registry_Report_Who_the_Rules_Leave_Out.pdf`; the AI-coded files are `CODED_FULL_*.csv` and `KEYWORD_SCREEN_CHECK.md` (they were coded by an AI model, not by hand).
