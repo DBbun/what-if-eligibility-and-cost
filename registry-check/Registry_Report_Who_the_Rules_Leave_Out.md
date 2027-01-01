@@ -1,6 +1,6 @@
 # Who the rules leave out: eligibility rules of registered trials for persistent Lyme, Long COVID and ME/CFS
 
-**Registry report, version 1.0 (December 2026; records pulled 2026-12-03). DBbun LLC, Cambridge, MA. License: CC BY 4.0.** Public registry data only (ClinicalTrials.gov). The eligible shares are **modeled** from one patient registry. They are not observed counts and not predictions for any one trial.
+**Registry report, version 1.0.1 (January 2027: direct links to the files added, results unchanged; records pulled 2026-12-03). DBbun LLC, Cambridge, MA. License: CC BY 4.0.** Public registry data only (ClinicalTrials.gov). The eligible shares are **modeled** from one patient registry. They are not observed counts and not predictions for any one trial.
 
 ## Question
 
@@ -76,8 +76,8 @@ Most trials use rules beyond the ones the paper measured, so the true shares are
 2. **Write severity rules on purpose.** A quarter of the sampled Long COVID and ME/CFS trials exclude the sickest people or require walking or travel. If the reason is safety or study visits, say so in the protocol, and offer home or remote options where possible.
 3. **Justify each disability exclusion separately.** Hearing, vision, intellectual or learning disability are rarely needed for a symptom trial.
 4. **Run the what-if first.** The public what-if tool built from the Johnson paper lets a team switch these rules on and off and see the modeled share change.
-5. **Lend the device instead of requiring one.** 80 of the 610 trials require the participant to have a phone, computer or internet (access or ownership), and 22 require skill with the technology; only one says it lends tablets and hotspots. These rules screen out people without stable housing or money for data, and people whose disability makes the technology hard to use. Lend a device with a data plan, accept a shelter, clinic or case manager as the contact point, and pay for rides directly. Details: `HOUSING_DEVICE_RULES.md` (coded by an AI model; in a blind check of 20 rules, 18 codes held).
-6. **Check the criteria, not the label.** The same illness can be recorded as Long COVID, POTS, dysautonomia or ME/CFS, partly because of billing; a 2021 clinical guide for severe ME/CFS advises providers to "maximize reimbursement by diagnosing any comorbidities" such as POTS (Montoya et al., PMID 34683011). 34 of 493 Long COVID and 9 of 82 ME/CFS trials require a diagnosis someone else already gave: from a clinician, as a diagnosis code, or by being a patient of a named clinic. 74 Long COVID trials exclude a related diagnosis; 42 limit that to conditions that began before the infection, but 32 exclude it whenever it was given. Assess the research criteria at screening, accept self-report where the science allows (6 trials already do), and limit related-diagnosis exclusions to conditions that began before the illness under study. Details: `DIAGNOSIS_LABEL_RULES.md` (coded by an AI model; in a blind check of 20 rules, 19 codes held).
+5. **Lend the device instead of requiring one.** 80 of the 610 trials require the participant to have a phone, computer or internet (access or ownership), and 22 require skill with the technology; only one says it lends tablets and hotspots. These rules screen out people without stable housing or money for data, and people whose disability makes the technology hard to use. Lend a device with a data plan, accept a shelter, clinic or case manager as the contact point, and pay for rides directly. Details: [coding notes (PDF)](https://github.com/DBbun/what-if-eligibility-and-cost/releases/download/v1.0.2/Registry_Check_Notes.pdf), part 2 (coded by an AI model; in a blind check of 20 rules, 18 codes held).
+6. **Check the criteria, not the label.** The same illness can be recorded as Long COVID, POTS, dysautonomia or ME/CFS, partly because of billing; a 2021 clinical guide for severe ME/CFS advises providers to "maximize reimbursement by diagnosing any comorbidities" such as POTS (Montoya et al., PMID 34683011). 34 of 493 Long COVID and 9 of 82 ME/CFS trials require a diagnosis someone else already gave: from a clinician, as a diagnosis code, or by being a patient of a named clinic. 74 Long COVID trials exclude a related diagnosis; 42 limit that to conditions that began before the infection, but 32 exclude it whenever it was given. Assess the research criteria at screening, accept self-report where the science allows (6 trials already do), and limit related-diagnosis exclusions to conditions that began before the illness under study. Details: [coding notes (PDF)](https://github.com/DBbun/what-if-eligibility-and-cost/releases/download/v1.0.2/Registry_Check_Notes.pdf), part 3 (coded by an AI model; in a blind check of 20 rules, 19 codes held).
 
 ## Limits
 
@@ -89,17 +89,19 @@ Most trials use rules beyond the ones the paper measured, so the true shares are
 
 ## Files
 
+Each link downloads the file directly.
+
 | File | Contents |
 |---|---|
-| `eligibility_pilot.py` | Pull and keyword screen; output in `out/` |
-| `CODED_FULL_LYME.csv` | Full-record codes for the Lyme records |
-| `CODED_FULL_LC_ME.csv` | Full-record codes for the Long COVID and ME/CFS sample |
-| `KEYWORD_SCREEN_CHECK.md` | Keyword screen against the full-record codes |
-| `modeled_yields.py`, `out/modeled_yields.csv` | Modeled eligible shares for the Lyme trials |
-| `HOUSING_DEVICE_RULES.md`, `out/housing_device_rules_coded.csv` | Device, internet, housing and transport rules (610 trials) |
-| `DIAGNOSIS_LABEL_RULES.md`, `out/diagnosis_label_rules_coded.csv` | Rules that depend on a diagnosis already given or a related label |
-| `CHECK_V2_RESULTS.md` | Blind check of 40 coded rules and the corrections |
+| [Coding notes (PDF)](https://github.com/DBbun/what-if-eligibility-and-cost/releases/download/v1.0.2/Registry_Check_Notes.pdf) | How the rules were coded and checked: the keyword screen, the device rules, the diagnosis rules and the blind check of 40 rules |
+| [Lyme codes (CSV)](https://github.com/DBbun/what-if-eligibility-and-cost/releases/download/v1.0.2/Coded_Rules_Lyme.csv) | Full-record codes for the 35 Lyme records |
+| [Long COVID and ME/CFS codes (CSV)](https://github.com/DBbun/what-if-eligibility-and-cost/releases/download/v1.0.2/Coded_Rules_Long_COVID_ME_CFS.csv) | Full-record codes for the Long COVID and ME/CFS sample |
+| [Modeled eligible shares (CSV)](https://github.com/DBbun/what-if-eligibility-and-cost/releases/download/v1.0.2/Modeled_Eligible_Shares_Lyme.csv) | Low and high eligible share for the 20 Lyme treatment trials |
+| [Device rule codes (CSV)](https://github.com/DBbun/what-if-eligibility-and-cost/releases/download/v1.0.2/Coded_Device_Rules.csv) | Device, internet, housing and transport rules: the 106 trials found by the search of all 610 |
+| [Diagnosis rule codes (CSV)](https://github.com/DBbun/what-if-eligibility-and-cost/releases/download/v1.0.2/Coded_Diagnosis_Rules.csv) | Rules that depend on a diagnosis already given or a related label |
+| [Code for the keyword screen (text)](https://github.com/DBbun/what-if-eligibility-and-cost/releases/download/v1.0.2/Code_Keyword_Screen.txt) | Python code that pulls the trials and runs the keyword screen |
+| [Code for the modeled shares (text)](https://github.com/DBbun/what-if-eligibility-and-cost/releases/download/v1.0.2/Code_Modeled_Shares.txt) | Python code that computes the modeled eligible shares |
 
 ## AI disclosure
 
-Code, coding and this report were prepared with Claude (claude-opus-5-5, Anthropic). Two separate Claude agents (claude-opus-5-5) read and coded the records in full, quoting the source text; every quote was checked by script against the record, and three Lyme records were re-read in full against their codes. I reviewed the method and the figures (2026-12-03). On 2026-12-06 I checked a random sample of 40 coded device and diagnosis rules without seeing the AI's codes, with help from GPT 6.2 Astra Medium (OpenAI), and resolved the differences myself: 32 of 40 agreed at once; after I resolved the other 8, 37 of 40 codes held and the 3 errors were corrected. The psychiatric, severity and Lyme coding had no blind check of this kind.
+Code, coding and this report were prepared with Claude (claude-opus-5-5, Anthropic). Two separate Claude agents (claude-opus-5-5) read and coded the records in full, quoting the source text; every quote was checked by script against the record, and three Lyme records were re-read in full against their codes. I reviewed the method and the figures (2026-12-03). On 2026-12-06 I checked a random sample of 40 coded device and diagnosis rules without seeing the AI's codes, with help from GPT 6.2 Astra Medium (OpenAI), and resolved the differences myself: 32 of 40 agreed at once; after I resolved the other 8, 37 of 40 codes held and the 3 errors were corrected. The psychiatric, severity and Lyme coding had no blind check of this kind. Claude Opus 5.6 (claude-opus-5-6, Anthropic) added the file links in January 2027.

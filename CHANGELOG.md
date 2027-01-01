@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.2 (2027-01-01)
+
+- Registry report 1.0.1: every file it names is now a link that downloads the file directly. Results unchanged.
+- New: `registry-check/Registry_Check_Notes.pdf` (and Word), one accessible document that brings together the four working notes on how the rules were coded and checked. The original notes stay in the folder.
+- The release carries the eight linked files: the notes, five data files (CSV) and text copies of the two programs.
+- Both PDFs pass PAC 2026 (PDF/UA, WCAG and Quality). The guide, the checked facts, the method note and the dry run are unchanged.
+
 ## 1.0.1 (2026-12-07)
 
 - Guide: a three-line plain-language summary ("In short") at the top, after readers with brain fog found the guide hard to follow.
